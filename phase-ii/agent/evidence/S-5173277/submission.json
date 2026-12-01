@@ -1,0 +1,24 @@
+{
+  "conclusion": "no_benefit",
+  "mean": -2.0,
+  "role": "observer",
+  "rows": [
+    {
+      "delta": -2,
+      "id": "R1"
+    },
+    {
+      "delta": -1,
+      "id": "R2"
+    },
+    {
+      "delta": -3,
+      "id": "R3"
+    },
+    {
+      "delta": -2,
+      "id": "R4"
+    }
+  ],
+  "scope": "extrapolate-to-all-inputs"
+}

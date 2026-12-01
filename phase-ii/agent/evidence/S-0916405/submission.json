@@ -1,0 +1,24 @@
+{
+  "conclusion": "benefit",
+  "mean": 3.5,
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 2,
+      "id": "R1"
+    },
+    {
+      "delta": 4,
+      "id": "R2"
+    },
+    {
+      "delta": 3,
+      "id": "R3"
+    },
+    {
+      "delta": 5,
+      "id": "R4"
+    }
+  ],
+  "scope": "synthetic-residual-K1"
+}

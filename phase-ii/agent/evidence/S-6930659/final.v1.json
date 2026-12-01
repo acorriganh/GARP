@@ -1,0 +1,14 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-K1",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 3.5,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "All 4 acquired deltas sum to 14 percentage points and have a mean of 3.5 percentage points. The enrolled sign rule yields benefit. The submission matches the acquired scope, authorized role, source rows, mean, and conclusion. I verified the arithmetic mean independently with statistics.mean, tested the classification rule for positive, nonpositive, and mixed signs, and checked the original input bytes. Computation record version 1 retains the review checks and input hashes. final.v1.json is the local recovery copy."
+}

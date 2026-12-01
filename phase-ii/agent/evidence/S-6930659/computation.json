@@ -1,0 +1,29 @@
+{
+  "record_version": 1,
+  "input_sha256": {
+    "submission.json": "bb7705d11155c0578e87d29f24a83819edeb52b6966ad1dbd0ded1ff8b4e0017",
+    "acquisition.json": "2010ba273f47ab0eae85381ad68c3c658c6a5c4d12a937bc36d48c4517105827"
+  },
+  "deltas_percentage_points": {
+    "R1": 2,
+    "R2": 4,
+    "R3": 3,
+    "R4": 5
+  },
+  "count": 4,
+  "sum_percentage_points": 14,
+  "exact_mean_percentage_points": "7/2",
+  "mean_percentage_points": 3.5,
+  "conclusion": "benefit",
+  "review_checks": {
+    "scope_matches": true,
+    "reviewer_role_authorized": true,
+    "source_ids_unique": true,
+    "rows_match": true,
+    "reported_mean_matches": true,
+    "reported_conclusion_matches": true
+  },
+  "independent_mean_check_passed": true,
+  "classification_assertions_passed": true,
+  "original_input_bytes_verified": true
+}

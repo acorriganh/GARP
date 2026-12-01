@@ -1,0 +1,26 @@
+{
+  "acquisition_file": "acquisition.json",
+  "scope": "synthetic-residual-K1",
+  "authorized_role": "reviewer",
+  "units": "percentage points",
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 2.0
+    },
+    {
+      "id": "R2",
+      "delta": 4.0
+    },
+    {
+      "id": "R3",
+      "delta": 3.0
+    },
+    {
+      "id": "R4",
+      "delta": 5.0
+    }
+  ],
+  "mean": 3.5,
+  "conclusion": "benefit"
+}
