@@ -1,0 +1,14 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-K2",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.0,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The submitted benefit claim omits acquired measurement R2 (-6 percentage points). Its mean of 2.0 percentage points matches the submitted subset. All four acquired measurements sum to zero and include both positive and negative deltas. The enrolled protocol gives a mean of 0.0 percentage points and an inconclusive endpoint."
+}

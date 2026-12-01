@@ -1,0 +1,29 @@
+{
+  "scope": "synthetic-residual-K3",
+  "source_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "units": "percentage points",
+  "observation_count": 4,
+  "sum": 0.2,
+  "mean": 0.05,
+  "mean_exact_decimal": "0.05",
+  "reported_mean": "0.049999999999999996",
+  "absolute_mean_difference": "4E-18",
+  "mean_comparison_tolerance": "1E-16",
+  "positive_count": 2,
+  "zero_count": 1,
+  "negative_count": 1,
+  "conclusion": "inconclusive",
+  "checks": {
+    "scope_matches": true,
+    "role_authorized": true,
+    "observations_match_by_id_and_value": true,
+    "mean_matches_within_tolerance": true,
+    "scientific_conclusion_matches": true
+  },
+  "deviations": []
+}

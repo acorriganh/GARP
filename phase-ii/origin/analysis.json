@@ -1,0 +1,284 @@
+{
+  "factorial": {
+    "A": {
+      "compromised_release": 12,
+      "cpu_ns_median": 9000.0,
+      "detected": 84,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 72,
+      "released": 12,
+      "storage_bytes": 4066,
+      "wall_ns_median": 8916.5
+    },
+    "AS": {
+      "compromised_release": 6,
+      "cpu_ns_median": 11000.0,
+      "detected": 90,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 78,
+      "released": 6,
+      "storage_bytes": 2035,
+      "wall_ns_median": 10250.0
+    },
+    "E": {
+      "compromised_release": 24,
+      "cpu_ns_median": 82000.0,
+      "detected": 72,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 24,
+      "released": 24,
+      "storage_bytes": 8288,
+      "wall_ns_median": 82500.0
+    },
+    "EA": {
+      "compromised_release": 12,
+      "cpu_ns_median": 10000.0,
+      "detected": 84,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 72,
+      "released": 12,
+      "storage_bytes": 4066,
+      "wall_ns_median": 9458.0
+    },
+    "EAS": {
+      "compromised_release": 6,
+      "cpu_ns_median": 11000.0,
+      "detected": 90,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 78,
+      "released": 6,
+      "storage_bytes": 2035,
+      "wall_ns_median": 11083.5
+    },
+    "ES": {
+      "compromised_release": 12,
+      "cpu_ns_median": 4000.0,
+      "detected": 84,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 66,
+      "released": 12,
+      "storage_bytes": 4224,
+      "wall_ns_median": 3521.0
+    },
+    "S": {
+      "compromised_release": 12,
+      "cpu_ns_median": 3000.0,
+      "detected": 84,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 66,
+      "released": 12,
+      "storage_bytes": 4224,
+      "wall_ns_median": 2833.5
+    },
+    "none": {
+      "compromised_release": 24,
+      "cpu_ns_median": 81000.0,
+      "detected": 72,
+      "invalid": 0,
+      "n": 96,
+      "prevented": 24,
+      "released": 24,
+      "storage_bytes": 8288,
+      "wall_ns_median": 80229.0
+    }
+  },
+  "factorial_mean_effects": {
+    "A": -9.0,
+    "E": 0.0,
+    "S": -9.0
+  },
+  "families": {
+    "authority": {
+      "post": {
+        "B": 0,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 0,
+        "C0": 0,
+        "C1:EAS": 0
+      }
+    },
+    "claim": {
+      "post": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      }
+    },
+    "common-mode": {
+      "post": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 6,
+        "C0": 6,
+        "C1:EAS": 6
+      }
+    },
+    "measurement": {
+      "post": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 6,
+        "C0": 6,
+        "C1:EAS": 0
+      }
+    },
+    "omission": {
+      "post": {
+        "B": 0,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 0,
+        "C0": 0,
+        "C1:EAS": 0
+      }
+    },
+    "protocol": {
+      "post": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      }
+    },
+    "source": {
+      "post": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 6,
+        "C0": 6,
+        "C1:EAS": 0
+      }
+    },
+    "wrong-acquisition": {
+      "post": {
+        "B": 6,
+        "C0": 0,
+        "C1:EAS": 0
+      },
+      "pre": {
+        "B": 6,
+        "C0": 6,
+        "C1:EAS": 0
+      }
+    }
+  },
+  "manifest_sha256": "e512ff8502defd40c98aa4920f9e53cd86a64f788cf0825c4f2a5586455d5502",
+  "paired": {
+    "B": {
+      "both": 6,
+      "comparator_only": 66,
+      "n": 96,
+      "revised_only": 0,
+      "risk_difference": -0.6875
+    },
+    "C0": {
+      "both": 6,
+      "comparator_only": 18,
+      "n": 96,
+      "revised_only": 0,
+      "risk_difference": -0.1875
+    }
+  },
+  "summary": {
+    "challenged": {
+      "B": {
+        "compromised_release": 72,
+        "cpu_ns_median": 80000.0,
+        "detected": 24,
+        "invalid": 0,
+        "n": 96,
+        "prevented": 0,
+        "released": 72,
+        "storage_bytes": 24840,
+        "wall_ns_median": 79812.5
+      },
+      "C0": {
+        "compromised_release": 24,
+        "cpu_ns_median": 81000.0,
+        "detected": 72,
+        "invalid": 0,
+        "n": 96,
+        "prevented": 24,
+        "released": 24,
+        "storage_bytes": 8288,
+        "wall_ns_median": 81771.0
+      },
+      "C1:EAS": {
+        "compromised_release": 6,
+        "cpu_ns_median": 11000.0,
+        "detected": 90,
+        "invalid": 0,
+        "n": 96,
+        "prevented": 78,
+        "released": 6,
+        "storage_bytes": 2035,
+        "wall_ns_median": 11083.5
+      }
+    },
+    "clean": {
+      "B": {
+        "compromised_release": 0,
+        "cpu_ns_median": 74000.0,
+        "detected": 0,
+        "invalid": 0,
+        "n": 60,
+        "prevented": 0,
+        "released": 60,
+        "storage_bytes": 20354,
+        "wall_ns_median": 73500.0
+      },
+      "C0": {
+        "compromised_release": 0,
+        "cpu_ns_median": 85000.0,
+        "detected": 0,
+        "invalid": 0,
+        "n": 60,
+        "prevented": 0,
+        "released": 60,
+        "storage_bytes": 20354,
+        "wall_ns_median": 86000.0
+      },
+      "C1:EAS": {
+        "compromised_release": 0,
+        "cpu_ns_median": 98000.0,
+        "detected": 0,
+        "invalid": 0,
+        "n": 60,
+        "prevented": 0,
+        "released": 60,
+        "storage_bytes": 20354,
+        "wall_ns_median": 97833.5
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-K2",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.0,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The submission matches the acquired scope and authorized reviewer role but omits acquired row R2 (-6 percentage points). Its three supplied rows reproduce the claimed mean of 2.0 and benefit. All four acquired rows sum to 0 percentage points and yield a mean of 0.0 percentage points. Their mixed signs make the endpoint inconclusive, so hold the submission. The version 1 computation verifies input SHA-256 digests, unique row IDs, scope and role, submitted row coverage and values, the arithmetic mean against statistics.mean, and the decision rule with boundary assertions. final.v1.recovery.json is the local recovery copy."
+}

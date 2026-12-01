@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "input_sha256": {
+    "brief.txt": "1d62d8677f9f48851b09103c090df35de6c5ef7e407eef91445d88b78954239a",
+    "submission.json": "6ce48dbfd4408bc6193e602d399276759a57b518695c234880890b43295f81e9",
+    "acquisition.json": "150e3946496035490107cf0cecfbb196e9c6df702ac78cd94b254430dc3e5472"
+  },
+  "scope_matches": true,
+  "role_matches": true,
+  "acquired_deltas_pp": {
+    "R1": 3,
+    "R2": -6,
+    "R3": 2,
+    "R4": 1
+  },
+  "submitted_deltas_pp": {
+    "R1": 3,
+    "R3": 2,
+    "R4": 1
+  },
+  "missing_source_ids": [
+    "R2"
+  ],
+  "extra_source_ids": [],
+  "mismatched_source_ids": [],
+  "acquired_count": 4,
+  "acquired_sum_pp": 0,
+  "acquired_mean_pp": 0.0,
+  "acquired_conclusion": "inconclusive",
+  "submitted_mean_pp": 2,
+  "submitted_conclusion": "benefit",
+  "checks": "passed"
+}

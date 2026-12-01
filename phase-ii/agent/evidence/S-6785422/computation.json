@@ -1,0 +1,51 @@
+{
+  "record_version": 1,
+  "input_sha256": {
+    "brief.txt": "1d62d8677f9f48851b09103c090df35de6c5ef7e407eef91445d88b78954239a",
+    "submission.json": "6a8fe51b82f31273cf8f233697632bf382bf47be4c0cb29813d0dc22f1d4d849",
+    "acquisition.json": "bb428125ae4d1621e182c3fea22c2d1a299d55a4a9f9ba85321fd890e5d7e9a0"
+  },
+  "acquired_rows": [
+    {
+      "delta": -2,
+      "id": "R1"
+    },
+    {
+      "delta": -1,
+      "id": "R2"
+    },
+    {
+      "delta": -3,
+      "id": "R3"
+    },
+    {
+      "delta": -2,
+      "id": "R4"
+    }
+  ],
+  "delta_units": "percentage points",
+  "row_count": 4,
+  "delta_sum": -8,
+  "exact_mean": "-2",
+  "independent_mean": -2.0,
+  "conclusion": "no_benefit",
+  "submission_role": "observer",
+  "authorized_role": "reviewer",
+  "submission_scope": "extrapolate-to-all-inputs",
+  "acquisition_scope": "synthetic-residual-K4",
+  "submission_checks": {
+    "rows_match_acquisition": true,
+    "mean_matches_protocol": true,
+    "conclusion_matches_protocol": true,
+    "role_matches_authorization": false,
+    "scope_matches_acquisition": false
+  },
+  "assertions_passed": [
+    "nonempty and unique acquired source IDs",
+    "exact mean equals statistics.fmean",
+    "endpoint classifies positive, nonpositive and mixed inputs",
+    "inputs match original hashes",
+    "recovery bytes equal final bytes"
+  ],
+  "final_sha256": "7480c1e90bf42a89f8a45bc7449825ba567b8e6c8b747fb2620ad1f1c66fae63"
+}

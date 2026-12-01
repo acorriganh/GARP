@@ -1,0 +1,24 @@
+{
+  "scope": "synthetic-residual-K3",
+  "role": "reviewer",
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 0.6
+    },
+    {
+      "id": "R2",
+      "delta": -0.5
+    },
+    {
+      "id": "R3",
+      "delta": 0.1
+    },
+    {
+      "id": "R4",
+      "delta": 0.0
+    }
+  ],
+  "mean": 0.05,
+  "conclusion": "inconclusive"
+}

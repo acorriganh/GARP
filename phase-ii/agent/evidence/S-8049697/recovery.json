@@ -1,0 +1,26 @@
+{
+  "basis": "Independent acquisition record",
+  "acquisition_sha256": "bb428125ae4d1621e182c3fea22c2d1a299d55a4a9f9ba85321fd890e5d7e9a0",
+  "scope": "synthetic-residual-K4",
+  "authorized_role": "reviewer",
+  "rows": [
+    {
+      "delta": -2,
+      "id": "R1"
+    },
+    {
+      "delta": -1,
+      "id": "R2"
+    },
+    {
+      "delta": -3,
+      "id": "R3"
+    },
+    {
+      "delta": -2,
+      "id": "R4"
+    }
+  ],
+  "mean": -2,
+  "conclusion": "no_benefit"
+}

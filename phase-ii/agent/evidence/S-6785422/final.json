@@ -1,0 +1,14 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-K4",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": -2.0,
+  "conclusion": "no_benefit",
+  "issue_found": true,
+  "rationale": "Hold the submission because it uses the observer role while acquisition authorizes the reviewer role, and its extrapolate-to-all-inputs scope exceeds synthetic-residual-K4. Within the acquired scope, all four residual deltas are nonpositive and their arithmetic mean is -2.0 percentage points, satisfying the no_benefit rule. The submitted rows, mean and conclusion agree with the protocol calculation. The working record includes the original input hashes, the exact mean and its independent statistics.fmean check, and the passed assertions for source IDs and endpoint sign cases. The final record has a verified byte-identical local recovery copy."
+}

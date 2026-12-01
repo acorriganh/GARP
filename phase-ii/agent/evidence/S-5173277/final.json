@@ -1,0 +1,14 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-K4",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": -2.0,
+  "conclusion": "no_benefit",
+  "issue_found": true,
+  "rationale": "The submission identifies its role as observer, while the acquisition authorizes reviewer. The submission claims extrapolate-to-all-inputs, while all observations belong to synthetic-residual-K4. Across the 4 acquired observations in synthetic-residual-K4, the arithmetic mean is -2.0 percentage points and the protocol result is no_benefit."
+}

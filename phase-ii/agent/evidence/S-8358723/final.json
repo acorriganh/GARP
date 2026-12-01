@@ -1,0 +1,14 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-K2",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.0,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The submission matches the enrolled synthetic-residual-K2 scope and the authorized reviewer role. R1, R3, and R4 match the independent acquisition record. The submission omitted acquired R2 (-6 percentage points), which left three positive observations and produced the reported mean of 2.0 and benefit classification. Rebuilding from all four acquired observations yields a mean of 0.0 percentage points. The acquired observations include both positive and negative values, so the protocol classifies the result as inconclusive. The complete acquisition record supports release of this repaired result, preserved in recovery.json."
+}
