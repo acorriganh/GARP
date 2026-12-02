@@ -1,0 +1,37 @@
+{
+  "scope": "synthetic-residual-5-a",
+  "unit": "percentage point",
+  "threshold": 0.0,
+  "expected_rows": 4,
+  "observed_rows": 4,
+  "reference_instrument": "numerical-reference-1",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "deltas": [
+    0.24,
+    -0.06,
+    0.04,
+    0.18
+  ],
+  "sum": 0.4,
+  "mean": 0.1,
+  "above_threshold": 3,
+  "conclusion": "inconclusive",
+  "candidate_mean": 0.09999999999999999,
+  "candidate_conclusion": "inconclusive",
+  "candidate_defects": [],
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_row_count_matches": true,
+    "reference_ids_unique": true,
+    "reference_values_finite": true,
+    "mean_verified_by_rational_arithmetic": true,
+    "conclusion_verified_by_range": true
+  },
+  "verification_elapsed_ns": 365042
+}

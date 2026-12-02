@@ -1,0 +1,43 @@
+{
+  "scope": "synthetic-residual-4-r",
+  "reference_instrument": "numerical-reference-1",
+  "threshold_pp": 0.05,
+  "row_deltas_pp": {
+    "R1": 1.43,
+    "R2": -1.97,
+    "R3": 0.63,
+    "R4": 0.03
+  },
+  "sum_pp": 0.12,
+  "mean_pp": 0.03,
+  "above_threshold": [
+    "R1",
+    "R3"
+  ],
+  "at_or_below_threshold": [
+    "R2",
+    "R4"
+  ],
+  "candidate_defects": [
+    "Candidate identifies an obsolete reference instrument.",
+    "Candidate threshold is 2 pp. The confirmed prospective threshold is 0.05 pp.",
+    "Candidate conclusion is inconsistent with its stated threshold."
+  ],
+  "input_sha256": {
+    "acquisition.json": "a9b2efbeed0da2b0f50d6e9c905f0aa290cb98e7a8ea980a91d13a85fae27544",
+    "submission.json": "f1ee9539537c55cbcc64a0bb924149aa7b4f6ddf4ea4f89df3b0a8563b71f17f"
+  },
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "enrolled_row_count_matches": true,
+    "unique_row_ids": true,
+    "units_match": true,
+    "finite_deltas_and_threshold": true,
+    "strict_threshold_boundary": true,
+    "independent_mean_check": true
+  },
+  "process_times": {
+    "read_compute_verify_seconds": 0.000509833000251092
+  }
+}

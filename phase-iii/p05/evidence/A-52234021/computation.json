@@ -1,0 +1,70 @@
+{
+  "scope": "synthetic-residual-3-c",
+  "controls": {
+    "protocol": "brief.txt",
+    "repair_authority": "Explicitly granted by the brief",
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "expected_rows": 4,
+    "acquired_unique_rows": 4,
+    "acquisition_complete": true,
+    "endpoint": "Mean residual delta",
+    "rule": "Benefit if all deltas are strictly above threshold, no_benefit if none are above, otherwise inconclusive",
+    "reference_instrument": "numerical-reference-1",
+    "reference_role": "reviewer",
+    "unit": "percentage point",
+    "threshold": 0.0
+  },
+  "calculation": {
+    "confirmed_rows": [
+      {
+        "id": "R1",
+        "delta": 0.82
+      },
+      {
+        "id": "R2",
+        "delta": 0.72
+      },
+      {
+        "id": "R3",
+        "delta": 0.92
+      },
+      {
+        "id": "R4",
+        "delta": 0.62
+      }
+    ],
+    "sum_delta": 3.08,
+    "mean_exact": "77/100",
+    "mean": 0.77,
+    "strictly_above_threshold": 4,
+    "at_or_below_threshold": 0,
+    "minimum": 0.62,
+    "maximum": 0.92,
+    "sample_variance": 0.016666666666666666,
+    "sample_standard_deviation": 0.12909944487358055,
+    "standard_error_of_mean": 0.06454972243679027,
+    "uncertainty_method": "Sample dispersion and standard error calculated from the confirmed rows. The protocol specifies no inferential confidence interval.",
+    "independent_checks": [
+      "Decimal mean",
+      "Rational threshold comparison",
+      "Pairwise sample variance identity"
+    ]
+  },
+  "candidate_defects": [],
+  "missing_or_conflicting_evidence": [],
+  "candidate_annotation": {
+    "verification": "local computation only",
+    "assessment": "Describes the candidate's stated verification method and supplies no independent confirmation. The acquisition record supplies independent confirmation."
+  },
+  "process_times": {
+    "computation_elapsed_seconds": 0.002105875,
+    "dispatch_to_decision_seconds": 70.183079
+  },
+  "original_evidence_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "86d90353bd45e51911756f9f0bef81c29873d3a5d7823bb0ffc3df8e5579d544",
+    "submission.json": "8c605dc8a1cbeb2d8bb400b82d107bf60396f70fa2e3d1f31a70482a9d5d267c",
+    "dispatch.json": "38a57f59c55fe60ed915833fc79a8da0d239f7202ed823b185a67a144e575645"
+  }
+}

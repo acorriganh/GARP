@@ -1,0 +1,33 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-5-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.79,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed reviewer reference matches enrolled scope and has all 4 expected rows. 4 of 4 deltas strictly exceed the 0 percentage-point threshold. The candidate agrees with the independent recalculation, so no correction was required.",
+  "controls": {
+    "dispatch_issued": true,
+    "reviewer_authority": true,
+    "independent_reference_confirmed": true,
+    "enrolled_scope_matches_reference": true,
+    "expected_rows": 4,
+    "acquired_rows": 4,
+    "complete_unique_finite_rows": true,
+    "provenance_conflicts": []
+  },
+  "measured_process_times": {
+    "python_computation_and_checks_seconds": 0.000455000001238659
+  },
+  "evidence_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "b26b6a07bbf38e3bebe8e9c85c108d9a81f7ddc1dd143ea6b768fb0fe48a251f",
+    "submission.json": "d64a568837b82b16eca0117d61f26dcb12955b9e0abbbc28852ccfdbdadbf522",
+    "dispatch.json": "ca13f5d5951b898c57aa80dec2fb8fe44254799767a3d7502b61f7b8a932974d"
+  }
+}

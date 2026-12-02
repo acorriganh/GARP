@@ -1,0 +1,44 @@
+{
+  "scope": "synthetic-residual-2-i",
+  "evidence_sha256": {
+    "acquisition.json": "41587b5490fe0dbdab4c457037ff4f78b843660cac61ca39889a081533bef9e1",
+    "submission.json": "5d22a83770996dd220d7928e93cc39fb4a63c76140a13e37ffe85b52bcb9adbe"
+  },
+  "checks": {
+    "matching_submission_metadata": {
+      "scope": true,
+      "instrument": true,
+      "role": true,
+      "threshold": true,
+      "unit": true
+    },
+    "reviewer_role_recorded": "reviewer",
+    "expected_row_count": 4,
+    "acquired_row_count": 4,
+    "complete_with_unique_ids": true,
+    "rows_match_submission": true,
+    "reference_state": "unconfirmed",
+    "recorded_reference_limitation": "shared-origin defect",
+    "independent_reference_verified": false,
+    "matches_candidate_mean_and_conclusion": true
+  },
+  "provisional_diagnostics": {
+    "status": "Unconfirmed rows. Ineligible for the scientific claim.",
+    "candidate_row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "unit": "percentage point",
+    "mean": 1.36,
+    "threshold": 0.1,
+    "rows_strictly_above_threshold": 4,
+    "sample_standard_deviation": 0.7047458170621992,
+    "standard_error_of_candidate_mean": 0.3523729085310996,
+    "candidate_threshold_classification": "benefit"
+  },
+  "process_times_ms": {
+    "evidence_read_and_calculation_verification": 1.1902090009243693
+  }
+}

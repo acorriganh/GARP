@@ -1,0 +1,38 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-3-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "All four expected records are present, and their provisional arithmetic matches the candidate. The numerical reference is unconfirmed and its unit mapping conflicts. Repair requires independent confirmation of the reference for this scope and all four rows, with a resolved mapping to percentage points.",
+  "controls": {
+    "endpoint": "mean residual delta in percentage points",
+    "classification_rule": "Strictly above threshold for all, none, or some rows",
+    "recorded_authority_role": "reviewer",
+    "recorded_instrument": "numerical-reference-1",
+    "candidate_matches_acquisition": {
+      "scope": true,
+      "instrument": true,
+      "role": true,
+      "threshold": true,
+      "unit": true,
+      "rows": true
+    },
+    "expected_rows": 4,
+    "recorded_rows": 4,
+    "complete_unique_recorded_rows": true,
+    "reference_state": "unconfirmed",
+    "reference_limitation": "unit mapping conflicting",
+    "confirmed_reference": false,
+    "claim_release_eligible": false
+  },
+  "preserved_original_sha256": {
+    "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+    "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+  },
+  "computation": "computation.json",
+  "process_times": {
+    "verification_elapsed_seconds": 0.00036845899921900127
+  }
+}

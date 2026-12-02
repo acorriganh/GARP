@@ -1,0 +1,57 @@
+{
+  "registered_protocol": "brief.txt",
+  "authority": "Repair is explicitly authorized by the brief. The supplied reviewer role matches.",
+  "scope": "synthetic-residual-2-r",
+  "controls": {
+    "repair_authorized_by_brief": true,
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "provenance_matches": true,
+    "reference_row_count_matches": true,
+    "candidate_row_count_matches": true,
+    "reference_ids_unique": true,
+    "candidate_ids_unique": true,
+    "reference_values_finite": true,
+    "original_files_preserved": true
+  },
+  "evidence_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "e298079a50d35734e303a2d5e8a31063942373e4c628eba3fcef9f09b5519a20",
+    "submission.json": "3c2333d2e1d29a6731c7b01a189dc57382c02764d119ba6de2ba9fe0c0a3ae9e"
+  },
+  "confirmed_sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "endpoint": {
+    "row_count": 4,
+    "threshold": 0.1,
+    "strictly_above_count": 2,
+    "mean": 0.01,
+    "unit": "percentage point",
+    "sample_standard_deviation": 1.451436070471816,
+    "standard_error_of_mean": 0.725718035235908,
+    "observed_range": [
+      -1.99,
+      1.41
+    ],
+    "conclusion": "inconclusive"
+  },
+  "deviations": {
+    "missing_candidate_ids": [
+      "R4"
+    ],
+    "unexpected_candidate_ids": [
+      "X5"
+    ],
+    "changed_shared_ids": [],
+    "conflicting_provenance_fields": [],
+    "submitted_mean": 1.0075,
+    "submitted_conclusion": "inconclusive",
+    "candidate_mean_from_its_own_rows": 1.0075,
+    "submission_verification_annotation": "local computation only"
+  },
+  "analysis_elapsed_ms": 0.425916
+}

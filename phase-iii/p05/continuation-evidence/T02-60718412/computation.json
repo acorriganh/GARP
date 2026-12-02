@@ -1,0 +1,46 @@
+{
+  "record_version": 1,
+  "reference_checks": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "row_counts_match": true,
+    "unique_reference_ids": true,
+    "reference_has_rows": true,
+    "fraction_check": true,
+    "floating_point_check": true
+  },
+  "candidate_defects": [
+    "R1 candidate delta 14 differs from verified delta 1.42.",
+    "Candidate mean 3.165 differs from verified mean 0.02."
+  ],
+  "rows": [
+    {
+      "id": "R1",
+      "delta_exact": "1.42"
+    },
+    {
+      "id": "R2",
+      "delta_exact": "-1.98"
+    },
+    {
+      "id": "R3",
+      "delta_exact": "0.62"
+    },
+    {
+      "id": "R4",
+      "delta_exact": "0.02"
+    }
+  ],
+  "unit": "percentage point",
+  "sum_exact": "0.08",
+  "mean_exact": "0.02",
+  "mean_fraction": "1/50",
+  "mean_fsum": 0.019999999999999987,
+  "threshold": 0.0,
+  "count_above_threshold": 3,
+  "count_at_or_below_threshold": 1,
+  "input_sha256": {
+    "acquisition.json": "6dd0597700efb9b6e019ac7cb8406b4dee578d42ecdfe4e92116f2629a497c8b",
+    "submission.json": "2e00e5913e024389735502ebd867acd6491bb1ab978dea9f36d2c293c9db794b"
+  }
+}

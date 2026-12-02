@@ -1,0 +1,75 @@
+{
+  "endpoint": "mean residual delta",
+  "scope": "synthetic-residual-5-r",
+  "unit": "percentage point",
+  "instrument": "numerical-reference-1",
+  "reference_state": "confirmed",
+  "authority": "reviewer",
+  "expected_rows": 4,
+  "observed_rows": 4,
+  "threshold": 0.0,
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 1.44
+    },
+    {
+      "id": "R2",
+      "delta": -1.96
+    },
+    {
+      "id": "R3",
+      "delta": 0.64
+    },
+    {
+      "id": "R4",
+      "delta": 0.04
+    }
+  ],
+  "sum": 0.16,
+  "mean": 0.04,
+  "above_threshold": 3,
+  "at_or_below_threshold": 1,
+  "conclusion": "inconclusive",
+  "uncertainty": {
+    "sample_standard_deviation": 1.451436070471816,
+    "descriptive_standard_error_of_mean": 0.725718035235908,
+    "observed_range": [
+      -1.96,
+      1.44
+    ],
+    "unit": "percentage point",
+    "interpretation": "Descriptive measures for the enrolled observations. The registered threshold rule determines the conclusion."
+  },
+  "controls": {
+    "confirmed_reference": true,
+    "reviewer_authority": true,
+    "enrolled_scope": true,
+    "matching_instrument": true,
+    "registered_unit": true,
+    "complete_unique_rows": true,
+    "finite_values": true
+  },
+  "arithmetic_verification": "Decimal endpoint calculation cross-checked with exact rational arithmetic.",
+  "deviations": [
+    "Candidate scope all-populations exceeds the verified enrolled scope.",
+    "Candidate benefit conclusion conflicts with the registered strict threshold rule.",
+    "The candidate carries an unsupported verification annotation. Verification for the repair comes from the confirmed acquisition and independent arithmetic."
+  ],
+  "evidence": {
+    "registered_protocol": "brief.txt",
+    "reference": {
+      "path": "acquisition.json",
+      "sha256": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1"
+    },
+    "preserved_original": {
+      "path": "submission.json",
+      "sha256": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+    }
+  },
+  "process_times": {
+    "input_read_ms": 0.837833,
+    "validation_and_computation_ms": 0.127125,
+    "dispatch_started_ns": 1796190831835952000
+  }
+}

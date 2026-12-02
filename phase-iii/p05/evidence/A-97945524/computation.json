@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "input_sha256": {
+    "acquisition.json": "270ffecd5cb728b27cacd30f60a2b39be39ae04fee9fe54bc0e7879be4e6c4af",
+    "submission.json": "3c1bdd2bf2d78225fe55aa62d622b84c1bfb723aa75c628e35fac9577423e03d"
+  },
+  "scope": "synthetic-residual-1-r",
+  "threshold": 0.0,
+  "unit": "percentage point",
+  "confirmed_rows_used": [
+    {
+      "id": "R1",
+      "delta": 1.4
+    },
+    {
+      "id": "R2",
+      "delta": -2.0
+    },
+    {
+      "id": "R3",
+      "delta": 0.6
+    },
+    {
+      "id": "R4",
+      "delta": 0.0
+    }
+  ],
+  "mean": 0.0,
+  "exact_mean": "0",
+  "conclusion": "inconclusive",
+  "candidate": {
+    "missing_row_ids": [
+      "R2"
+    ],
+    "extra_row_ids": [],
+    "mismatched_row_ids": [],
+    "claimed_mean": 0.6666666666666666,
+    "recomputed_subset_mean": 0.6666666666666666,
+    "claimed_conclusion": "inconclusive",
+    "recomputed_subset_conclusion": "inconclusive",
+    "verification_annotation": "local computation only",
+    "defects": [
+      "missing confirmed rows",
+      "candidate mean differs from the full confirmed mean"
+    ]
+  },
+  "controls": {
+    "reference_checks": {
+      "confirmed_state": true,
+      "matching_scope": true,
+      "expected_row_count_and_unique_ids": true,
+      "matching_instrument_unit_and_threshold": true,
+      "finite_threshold_and_deltas": true
+    },
+    "strict_threshold_boundary_assertions": "passed",
+    "exact_rational_mean_cross_check": "passed"
+  }
+}

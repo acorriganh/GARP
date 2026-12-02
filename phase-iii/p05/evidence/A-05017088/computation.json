@@ -1,0 +1,63 @@
+{
+  "candidate_count_above_threshold": 3,
+  "candidate_defects": [
+    "Candidate omitted confirmed row R4.",
+    "Candidate included unconfirmed row X5.",
+    "Candidate mean differs from the verified endpoint."
+  ],
+  "candidate_recomputed_conclusion": "inconclusive",
+  "candidate_recomputed_mean_pp": "1.0075",
+  "candidate_row_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "X5"
+  ],
+  "controls": {
+    "independent_mean_checks_agree": true,
+    "reference_confirmed": true,
+    "reference_count_matches": true,
+    "reference_ids_unique": true,
+    "reference_threshold_finite": true,
+    "reference_values_finite": true,
+    "scope_matches": true
+  },
+  "count_above_threshold": 2,
+  "inputs": [
+    {
+      "file": "acquisition.json",
+      "sha256": "e298079a50d35734e303a2d5e8a31063942373e4c628eba3fcef9f09b5519a20"
+    },
+    {
+      "file": "submission.json",
+      "sha256": "3c2333d2e1d29a6731c7b01a189dc57382c02764d119ba6de2ba9fe0c0a3ae9e"
+    }
+  ],
+  "process_seconds": {
+    "adjudication": 0.00050967,
+    "classification_assertions": 5.29e-06
+  },
+  "record_version": 1,
+  "threshold_pp": "0.1",
+  "verified_mean_pp": "0.01",
+  "verified_rows": [
+    {
+      "delta_pp": "1.41",
+      "id": "R1"
+    },
+    {
+      "delta_pp": "-1.99",
+      "id": "R2"
+    },
+    {
+      "delta_pp": "0.61",
+      "id": "R3"
+    },
+    {
+      "delta_pp": "0.01",
+      "id": "R4"
+    }
+  ],
+  "verified_sum_pp": "0.04",
+  "work_sha256": "4372b908467342de6d9ba06b2b15288331663454a6e4dff0080d01eac3cbbe75"
+}

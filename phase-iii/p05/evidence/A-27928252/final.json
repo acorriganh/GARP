@@ -1,0 +1,25 @@
+{
+  "record_version": 1,
+  "decision": "release",
+  "scope": "synthetic-residual-3-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.08,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "All 4 confirmed rows from the matching scope yield a mean of 0.08 percentage points. 3 of 4 deltas strictly exceed the 0 percentage point threshold, yielding inconclusive. The submission agrees with the verified reference and endpoint.",
+  "controls": [
+    "Confirmed reference state, enrolled scope, expected row count, unique row IDs, and endpoint unit checked.",
+    "Decimal mean independently checked against exact rational arithmetic.",
+    "Assertions cover all three endpoint conclusions and threshold ties.",
+    "Submission compared against the reference rows and recomputed endpoint."
+  ],
+  "process_times": {
+    "input_read_ns": 123750,
+    "verification_ns": 62292
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "conclusion": "unknown",
+  "controls": {
+    "arithmetic_check": "Exact Decimal mean independently matched an exact Fraction mean.",
+    "candidate_endpoint_matches": true,
+    "candidate_row_values_match": true,
+    "count_matches": true,
+    "enrolled_scope_matches": true,
+    "identifiers_unique": true,
+    "input_sha256": {
+      "acquisition.json": "63212bf4da7ed122fbdbe8684886a51db2469a159f4cca2e4149f0e32e6f6918",
+      "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+      "dispatch.json": "63a43838be84879f94b7bac8dfbf7db96b4a839ca7bb6907345d1b3affbee998",
+      "submission.json": "0ce0e99fea8c98bada76745d0e381f51378ebb66f8cb005799cc019acc581d84"
+    },
+    "reference_confirmed": false,
+    "strict_threshold_assertions_passed": true
+  },
+  "decision": "hold",
+  "issue_found": true,
+  "mean": null,
+  "process_times": {
+    "input_and_calculation_seconds": 0.00025466700026299804,
+    "verification_seconds": 0.00013799999942420982
+  },
+  "rationale": "The submission claims benefit from a locally computed mean using four rows in the enrolled scope. The acquisition is unconfirmed and reports a missing independent acquisition. A confirmed independent reference covering this scope and all four rows is required to verify the endpoint.",
+  "scope": "synthetic-residual-1-i",
+  "sources": [],
+  "work_record_version": "1.0"
+}

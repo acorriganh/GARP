@@ -1,0 +1,41 @@
+{
+  "scope": "synthetic-residual-1-i",
+  "endpoint": "mean residual delta in percentage points",
+  "preliminary_calculation": {
+    "row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "deltas": [
+      2.4,
+      1.0,
+      0.9,
+      1.1
+    ],
+    "sum": 5.4,
+    "mean": 1.35,
+    "exact_mean_fraction": "27/20",
+    "threshold": 0.0,
+    "row_count_strictly_above_threshold": 4,
+    "threshold_rule_result": "benefit"
+  },
+  "reference_state": "unconfirmed",
+  "reference_limitation": "missing independent acquisition",
+  "controls": {
+    "matching_scope": true,
+    "expected_row_count_matches": true,
+    "unique_row_ids": true,
+    "candidate_rows_match_provisional_rows": true,
+    "endpoint_metadata_matches": true,
+    "reference_confirmed": false,
+    "independent_reference_available": false,
+    "mean_verified_by_exact_rational_arithmetic": true
+  },
+  "candidate_checks": {
+    "mean_matches_preliminary_arithmetic": true,
+    "conclusion_matches_preliminary_threshold_rule": true,
+    "claim_has_required_confirmed_independent_reference": false
+  }
+}

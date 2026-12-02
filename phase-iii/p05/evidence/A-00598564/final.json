@@ -1,0 +1,26 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-3-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The submission claims benefit using local computation only. The supplied reference state is unconfirmed. Its reported limitation is unit mapping conflicting. A confirmed independent reference for the enrolled scope and all 4 rows with a resolved percentage-point mapping is required to establish the endpoint.",
+  "controls": {
+    "expected_row_count_matches": true,
+    "row_ids_unique": true,
+    "scope_matches": true,
+    "nominal_unit_matches": true,
+    "threshold_matches": true,
+    "submitted_rows_match": true,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches_provisional_arithmetic": true,
+    "decimal_and_rational_means_agree": true,
+    "reference_confirmed": false,
+    "reference_unit_mapping_resolved": false
+  },
+  "process_times_ms": {
+    "read_inputs": 0.174459,
+    "compute_and_check": 0.060333
+  }
+}

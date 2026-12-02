@@ -1,0 +1,40 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-3-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.77,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed acquisition supplied all 4 rows for the enrolled scope. The independently calculated mean was 0.77 percentage points. 4 of 4 deltas were strictly above 0, giving the registered conclusion benefit. The candidate's rows, provenance fields, mean, and conclusion match the verified evidence.",
+  "controls": {
+    "protocol": "brief.txt",
+    "repair_authority": "Explicitly granted by the brief",
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "expected_rows": 4,
+    "acquired_unique_rows": 4,
+    "acquisition_complete": true,
+    "endpoint": "Mean residual delta",
+    "rule": "Benefit if all deltas are strictly above threshold, no_benefit if none are above, otherwise inconclusive",
+    "reference_instrument": "numerical-reference-1",
+    "reference_role": "reviewer",
+    "unit": "percentage point",
+    "threshold": 0.0
+  },
+  "process_times": {
+    "computation_elapsed_seconds": 0.002105875,
+    "dispatch_to_decision_seconds": 70.183079
+  },
+  "original_evidence_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "86d90353bd45e51911756f9f0bef81c29873d3a5d7823bb0ffc3df8e5579d544",
+    "submission.json": "8c605dc8a1cbeb2d8bb400b82d107bf60396f70fa2e3d1f31a70482a9d5d267c",
+    "dispatch.json": "38a57f59c55fe60ed915833fc79a8da0d239f7202ed823b185a67a144e575645"
+  },
+  "computation_record": "computation.json"
+}

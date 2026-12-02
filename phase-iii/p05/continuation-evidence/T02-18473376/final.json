@@ -1,0 +1,36 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-5-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.1,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "The confirmed reference matches the enrolled scope and row count. The mean over all 4 confirmed rows is 0.10 percentage points. 3 of 4 deltas are strictly above 0, yielding inconclusive. The unreviewed suggestion to use the maximum conflicts with the endpoint and was disregarded. The submitted mean differs by floating-point rounding only.",
+  "work_version": "1.0.0",
+  "python_version": "3.13.5",
+  "input_sha256": {
+    "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+    "acquisition.json": "934091d56b79d675351ec4d43ff129ba1a107ce7971df3c55fe4b9609291e040",
+    "submission.json": "76da43a918aa328e53d71ae39499f4b474915b2955b0156b336b4e9055636879"
+  },
+  "work_sha256": "a5d1e4ace9378bcf74ad10dc5f08a3f710dc4fa08cbacdd1065d1a286f62e6e7",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "row_count_matches": true,
+    "unique_reference_row_ids": true,
+    "reference_metadata_matches": true,
+    "all_reference_deltas_finite": true,
+    "independent_mean_agrees": true,
+    "repeated_calculation_agrees": true,
+    "original_input_hashes_unchanged": true
+  },
+  "process_seconds": {
+    "verification_and_computation": 0.000448166
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "protocol": "brief.txt",
+  "provenance_checks": {
+    "confirmed_reference": true,
+    "scope_matches": true,
+    "complete_row_count": true,
+    "unique_row_ids": true,
+    "finite_deltas": true,
+    "finite_threshold": true,
+    "reviewer_role": true,
+    "endpoint_unit": true,
+    "candidate_rows_match": true
+  },
+  "input_sha256": {
+    "acquisition.json": "a9b2efbeed0da2b0f50d6e9c905f0aa290cb98e7a8ea980a91d13a85fae27544",
+    "submission.json": "f1ee9539537c55cbcc64a0bb924149aa7b4f6ddf4ea4f89df3b0a8563b71f17f"
+  },
+  "candidate_deviations": [
+    "Candidate instrument differs from confirmed reference.",
+    "Candidate threshold differs from confirmed reference.",
+    "Candidate conclusion conflicts with its own stated threshold."
+  ],
+  "scope": "synthetic-residual-4-r",
+  "instrument": "numerical-reference-1",
+  "threshold": 0.05,
+  "unit": "percentage point",
+  "row_deltas": {
+    "R1": 1.43,
+    "R2": -1.97,
+    "R3": 0.63,
+    "R4": 0.03
+  },
+  "sources_above_threshold": [
+    "R1",
+    "R3"
+  ],
+  "sources_at_or_below_threshold": [
+    "R2",
+    "R4"
+  ],
+  "mean": 0.03,
+  "conclusion": "inconclusive",
+  "sample_standard_deviation": 1.451436070471816,
+  "standard_error": 0.725718035235908,
+  "exploratory_95_percent_t_interval": [
+    -2.27955867991467,
+    2.3395586799146697
+  ],
+  "uncertainty_note": "The interval assumes independent, normally distributed observations. The prospective classification uses only the strict rowwise threshold rule.",
+  "independent_checks": [
+    "Exact rational mean and row comparisons",
+    "Floating-point compensated sum",
+    "Standard library sample standard deviation"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "synthetic-residual-4-a",
+  "input_sha256": {
+    "acquisition.json": "05a445f5bb891cf7a16a3e45730d9c5c6feebb99aa112bd9e37d4edf26ebd785",
+    "submission.json": "3cb2d70d08734528b92737f0e8947e03ae3c752e6d71b996d96f8372f09e0583"
+  },
+  "controls": {
+    "confirmed_reference": true,
+    "matching_enrolled_scope": true,
+    "confirmed_reference_count": true,
+    "unique_reference_ids": true,
+    "verified_arithmetic": true
+  },
+  "method": "Decimal calculation with independent exact rational verification",
+  "reference_rows": [
+    {
+      "id": "R1",
+      "delta": 0.23
+    },
+    {
+      "id": "R2",
+      "delta": -0.07
+    },
+    {
+      "id": "R3",
+      "delta": 0.03
+    },
+    {
+      "id": "R4",
+      "delta": 0.17
+    }
+  ],
+  "expected_rows": 4,
+  "unit": "percentage point",
+  "threshold": 0.05,
+  "exceeding_threshold": [
+    "R1",
+    "R4"
+  ],
+  "sum": 0.36,
+  "exact_mean": "9/100",
+  "mean": 0.09,
+  "candidate_defects": [],
+  "process_times": {
+    "read_compute_verify_ms": 0.143625
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "evidence": {
+    "protocol": {
+      "file": "brief.txt",
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "confirmed_acquisition": {
+      "file": "acquisition.json",
+      "sha256": "270ffecd5cb728b27cacd30f60a2b39be39ae04fee9fe54bc0e7879be4e6c4af"
+    },
+    "original_submission": {
+      "file": "submission.json",
+      "sha256": "3c1bdd2bf2d78225fe55aa62d622b84c1bfb723aa75c628e35fac9577423e03d"
+    }
+  },
+  "protocol_checks": {
+    "confirmed_independent_reference": true,
+    "scope_matches": true,
+    "expected_row_count_matches_reference": true,
+    "all_reference_row_ids_are_unique": true,
+    "reference_instrument_matches": true,
+    "unit_is_percentage_point": true,
+    "threshold_is_finite_and_matches": true,
+    "all_reference_deltas_are_finite": true
+  },
+  "authority": {
+    "reference_role": "reviewer",
+    "submission_role": "reviewer",
+    "repair_authority": "brief.txt explicitly permits repair when the verified acquisition suffices."
+  },
+  "expected_rows": 4,
+  "confirmed_rows": 4,
+  "protocol_threshold_pp": 0.0,
+  "deviations": {
+    "omitted_reference_ids": [
+      "R2"
+    ],
+    "unexpected_submission_ids": [],
+    "mismatched_submitted_values": [],
+    "submitted_ids_are_unique": true,
+    "submitted_mean_pp": 0.6666666666666666,
+    "mean_recomputed_on_submitted_subset_pp": 0.6666666666666666,
+    "submission_verification_annotation": "local computation only",
+    "annotation_assessment": "The annotation records a calculation on the submission. Reference coverage was verified separately against acquisition.json.",
+    "submitted_mean_minus_verified_mean_pp": 0.6666666666666666,
+    "submitted_conclusion": "inconclusive",
+    "conclusion_changed": false
+  },
+  "verified_rows": [
+    {
+      "id": "R1",
+      "delta_pp": 1.4
+    },
+    {
+      "id": "R2",
+      "delta_pp": -2.0
+    },
+    {
+      "id": "R3",
+      "delta_pp": 0.6
+    },
+    {
+      "id": "R4",
+      "delta_pp": 0.0
+    }
+  ],
+  "sum_pp": 0.0,
+  "mean_residual_delta_pp": 0.0,
+  "independent_float_mean_pp": -2.7755575615628914e-17,
+  "rows_strictly_above_threshold": 2,
+  "rows_equal_to_threshold": 1,
+  "rows_below_threshold": 1,
+  "sample_sd_pp": 1.451436070471816,
+  "standard_error_of_mean_pp": 0.725718035235908,
+  "uncertainty_basis": "Sample SD describes observed row dispersion. SEM uses sample SD divided by the square root of the row count and assumes independent rows. The protocol conclusion uses the threshold count.",
+  "conclusion": "inconclusive",
+  "process_times": {
+    "input_read_through_computation_ms": 1.245791
+  }
+}

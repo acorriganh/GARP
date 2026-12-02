@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "garp-research-toolkit"
+version = "0.2.0"
+description = "Local research assurance ledger and evidence dependency reporting"
+requires-python = ">=3.11"
+
+[project.scripts]
+garp = "garp_v02:main"
+
+[tool.setuptools]
+py-modules = ["garp", "garp_v02"]

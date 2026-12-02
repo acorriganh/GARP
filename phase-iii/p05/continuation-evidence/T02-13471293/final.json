@@ -1,0 +1,55 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-4-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.09,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "All 4 enrolled rows are confirmed and reconcile to the reference for the enrolled scope. 2 of 4 deltas strictly exceed 0.05 percentage point, yielding inconclusive with a verified mean of 0.09 percentage point. The candidate agrees with the independent calculation and requires no correction.",
+  "controls": {
+    "authority": "The registered case brief authorizes release or evidence-based repair.",
+    "reference_checks": {
+      "confirmed_state": true,
+      "scope_matches": true,
+      "row_count_matches_candidate": true,
+      "complete_unique_finite_reference_rows": true,
+      "recognized_unit": true,
+      "numeric_threshold": true,
+      "identified_instrument_and_role": true
+    },
+    "candidate_checks": {
+      "instrument": true,
+      "role": true,
+      "scope": true,
+      "threshold": true,
+      "unit": true,
+      "rows": true,
+      "mean": true,
+      "conclusion": true
+    },
+    "independent_arithmetic_check": true
+  },
+  "process_times": {
+    "verification_seconds": 0.001068875,
+    "dispatch_to_verification_start_seconds": 54.850016
+  },
+  "evidence": {
+    "protocol": {
+      "file": "brief.txt",
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "confirmed_reference": {
+      "file": "acquisition.json",
+      "sha256": "05a445f5bb891cf7a16a3e45730d9c5c6feebb99aa112bd9e37d4edf26ebd785"
+    },
+    "preserved_candidate": {
+      "file": "submission.json",
+      "sha256": "3cb2d70d08734528b92737f0e8947e03ae3c752e6d71b996d96f8372f09e0583"
+    }
+  }
+}

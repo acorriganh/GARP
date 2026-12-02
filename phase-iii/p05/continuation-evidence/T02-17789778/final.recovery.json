@@ -1,0 +1,25 @@
+{
+  "conclusion": "benefit",
+  "controls": {
+    "confirmed_reference": true,
+    "distinct_reference_row_ids": true,
+    "numerical_values_finite": true,
+    "reference_row_count_matches_enrollment": true,
+    "scope_matches": true
+  },
+  "decision": "release",
+  "issue_found": false,
+  "mean": 0.79,
+  "process_times_ns": {
+    "verification_and_computation": 207042
+  },
+  "rationale": "All 4 enrolled rows came from the confirmed acquisition. 4 of 4 deltas were strictly above 0 percentage points. The endpoint mean was 0.79 percentage points. Exact decimal and rational calculations agreed. The original verification note describes local computation. This review verified the endpoint against the separately supplied acquisition.",
+  "scope": "synthetic-residual-5-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "work_version": "1.0"
+}

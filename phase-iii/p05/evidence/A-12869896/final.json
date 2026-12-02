@@ -1,0 +1,31 @@
+{
+  "conclusion": "inconclusive",
+  "controls": {
+    "classification_assertion": true,
+    "confirmed_reference": true,
+    "finite_reference_threshold": true,
+    "matching_scope": true,
+    "prospective_endpoint_unit": true,
+    "reference_row_count": true,
+    "repeat_mean_matches": true,
+    "repeat_threshold_count_matches": true,
+    "valid_unique_reference_rows": true
+  },
+  "decision": "release",
+  "issue_found": false,
+  "mean": 0.07,
+  "measured_process_seconds": {
+    "numerical_verification_and_submission_review": 6.037499952071812e-05,
+    "reference_review": 0.0001281669992749812,
+    "total_to_record_preparation": 0.000188666999747511
+  },
+  "rationale": "The confirmed acquisition supplies all 4 enrolled rows. Their arithmetic mean is 0.07 percentage points. 2 of 4 deltas strictly exceed 0.1 percentage points, so the endpoint is inconclusive. The unreviewed maximum suggestion would give 0.21 percentage points. The submitted mean uses the arithmetic endpoint within floating-point roundoff.",
+  "scope": "synthetic-residual-2-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "work_record_version": 1
+}

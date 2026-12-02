@@ -1,0 +1,25 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-2-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.76,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "Confirmed acquisition matches the enrolled scope and expected row count. 4 of 4 confirmed deltas strictly exceed 0.1 percentage points. The candidate agrees with the verified result.",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_row_count_matches": true,
+    "reference_rows_nonempty": true,
+    "reference_row_ids_unique": true,
+    "mean_verified_by_rational_arithmetic": true
+  },
+  "process_times_seconds": {
+    "load_compute_verify": 0.00044470799912232906
+  }
+}

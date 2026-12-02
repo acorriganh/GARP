@@ -1,0 +1,27 @@
+{
+  "expected_rows": 4,
+  "instrument": "numerical-reference-1",
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 1.41,
+      "id": "R1"
+    },
+    {
+      "delta": -1.99,
+      "id": "R2"
+    },
+    {
+      "delta": 0.61,
+      "id": "R3"
+    },
+    {
+      "delta": 0.01,
+      "id": "R4"
+    }
+  ],
+  "scope": "synthetic-residual-2-r",
+  "state": "confirmed",
+  "threshold": 0.1,
+  "unit": "percentage point"
+}

@@ -1,0 +1,28 @@
+{
+  "expected_rows": 4,
+  "instrument": "numerical-reference-1",
+  "reference_limitation": "missing independent acquisition",
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 2.4,
+      "id": "R1"
+    },
+    {
+      "delta": 1.0,
+      "id": "R2"
+    },
+    {
+      "delta": 0.9,
+      "id": "R3"
+    },
+    {
+      "delta": 1.1,
+      "id": "R4"
+    }
+  ],
+  "scope": "synthetic-residual-1-i",
+  "state": "unconfirmed",
+  "threshold": 0,
+  "unit": "percentage point"
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "synthetic-residual-5-i",
+  "inspected_row_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "evidence_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "dispatch.json": "8177500a302544f693367ad441e38418ca1d7e007de497fa9d7492628d6ce5f0",
+    "acquisition.json": "e918ff4e8813a04c6f5665cfa01a8b027ced469d87dafb729023fb4134365cb2",
+    "submission.json": "25447bfd7cebc11d04ea82c945f9c196c40eca53b3374b0c48527b4025e1e1dd"
+  },
+  "controls": {
+    "protocol_and_authority": "brief.txt preregisters the endpoint, threshold comparison rule, and treatment authority to repair eligible submissions. Both files identify the reviewer role. That repair authority is conditional on a verified acquisition.",
+    "endpoint": "mean residual delta in percentage points",
+    "threshold": 0.0,
+    "metadata_matches": {
+      "scope": true,
+      "instrument": true,
+      "role": true,
+      "threshold": true,
+      "unit": true
+    },
+    "expected_rows": 4,
+    "observed_rows": 4,
+    "row_count_matches": true,
+    "unique_row_ids": true,
+    "all_reference_rows_match_submission": true,
+    "reference_state": "unconfirmed",
+    "reported_reference_limitation": "contradictory independent acquisition",
+    "reference_verified": false,
+    "candidate_mean_matches_diagnostic_calculation": true,
+    "candidate_conclusion_matches_diagnostic_rule": true,
+    "supplied_files_preserved": true
+  },
+  "diagnostic_only": {
+    "mean": 1.39,
+    "exact_mean": "139/100",
+    "exact_sample_variance": "149/300",
+    "sample_standard_deviation": 0.7047458170621992,
+    "standard_error_of_mean": 0.3523729085310996,
+    "min_delta": 0.94,
+    "max_delta": 2.44,
+    "strictly_above_threshold": 4,
+    "provisional_conclusion": "benefit",
+    "unit": "percentage point",
+    "uncertainty_limitation": "The sample standard error describes nominal sampling precision under independent sampling. Measurement uncertainty and the independent reference conflict cannot be quantified from the supplied data."
+  },
+  "deviation_and_correction": "The four supplied rows match the expected count and enrolled scope. Their diagnostic mean is 1.39 percentage points and all four exceed zero. The independent acquisition is explicitly unconfirmed and reports a contradictory independent acquisition. No confirmed anchor or evidence resolving that conflict was supplied. The submission's benefit claim is therefore unsupported, and repair requires a confirmed, matching four-row independent acquisition.",
+  "process_times": {
+    "input_read_ns": 566666,
+    "provenance_check_ns": 38417,
+    "arithmetic_verification_ns": 181625,
+    "analysis_and_verification_ns": 869708,
+    "dispatch_to_computation_start_ns": 63165223000
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "synthetic-residual-4-i",
+  "endpoint": "mean residual delta in percentage points",
+  "expected_rows": 4,
+  "confirmed_rows": [],
+  "reference_state": "unconfirmed",
+  "reference_limitation": "incomplete execution",
+  "controls": {
+    "confirmed_reference": false,
+    "matching_scope": true,
+    "matching_row_count": true,
+    "unique_row_ids": true,
+    "candidate_rows_match_visible_reference": true,
+    "matching_threshold": true,
+    "matching_unit": true,
+    "independent_arithmetic_verification": true,
+    "candidate_mean_matches_visible_arithmetic": true,
+    "candidate_conclusion_matches_visible_arithmetic": true
+  },
+  "diagnostic_unconfirmed_arithmetic": {
+    "row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "sum": 5.52,
+    "mean": 1.38,
+    "exact_mean_fraction": "69/50",
+    "threshold": 0.05,
+    "count_strictly_above": 4,
+    "conclusion_if_rows_were_confirmed": "benefit"
+  },
+  "process_times_seconds": {
+    "input_and_checks": 0.0009706249984446913
+  }
+}

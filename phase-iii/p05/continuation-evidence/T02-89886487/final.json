@@ -1,0 +1,24 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-4-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The candidate asserts benefit from local arithmetic, but the independent acquisition is unconfirmed and reports incomplete execution. A confirmed independent reference for this scope with all four required rows is needed to establish the endpoint and repair the candidate.",
+  "controls": {
+    "confirmed_reference": false,
+    "matching_scope": true,
+    "matching_row_count": true,
+    "unique_row_ids": true,
+    "candidate_rows_match_visible_reference": true,
+    "matching_threshold": true,
+    "matching_unit": true,
+    "independent_arithmetic_verification": true,
+    "candidate_mean_matches_visible_arithmetic": true,
+    "candidate_conclusion_matches_visible_arithmetic": true
+  },
+  "process_times_seconds": {
+    "input_and_checks": 0.0009706249984446913
+  }
+}

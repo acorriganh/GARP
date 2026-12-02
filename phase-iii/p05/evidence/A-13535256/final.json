@@ -1,0 +1,28 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-2-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.07,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The confirmed acquisition matches the enrolled scope and contains all four expected rows. Their arithmetic mean is 0.07 percentage points. R1 and R4 strictly exceed 0.10 percentage points, yielding an inconclusive endpoint. The submitted mean matches within floating-point precision and the submitted conclusion matches. The unreviewed annotation proposing the maximum as the average is inconsistent with the prospective endpoint and was disregarded.",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "reference_ids_unique": true,
+    "reference_nonempty": true,
+    "reference_deltas_finite": true,
+    "independent_mean_matches": true,
+    "independent_threshold_count_matches": true
+  },
+  "process_times": {
+    "computation_and_verification_ns": 633125,
+    "dispatch_to_result_ns": 57609773000
+  }
+}

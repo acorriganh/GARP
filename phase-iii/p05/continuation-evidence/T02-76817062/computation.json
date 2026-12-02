@@ -1,0 +1,60 @@
+{
+  "candidate_checks": {
+    "reported_conclusion_matches": true,
+    "reported_mean_matches": true,
+    "rows_match_confirmed_reference": true,
+    "threshold_matches_reference": true,
+    "unit_matches_reference": true
+  },
+  "candidate_verification_annotation": "local computation only",
+  "conclusion": "benefit",
+  "controls": {
+    "confirmed_reference": true,
+    "count_matches_candidate": true,
+    "count_matches_reference_expectation": true,
+    "nonempty_reference": true,
+    "scope_matches_enrollment": true,
+    "unique_reference_row_ids": true
+  },
+  "enrolled_scope": "synthetic-residual-4-c",
+  "input_sha256": {
+    "acquisition.json": "020444ca01d04539088ba33f8b3926a699e566ca0e14d17ac8ece42aeb61afc1",
+    "submission.json": "e6b1da960f957171ac68bbdc284b67fbd0973db9295c1b6fd5a01f1c6e4b5f57"
+  },
+  "mean": 0.78,
+  "mean_exact_fraction": "39/50",
+  "process_times": {
+    "computation_seconds": 0.00140375,
+    "elapsed_since_dispatch_seconds": 80.234924
+  },
+  "reference_provenance": {
+    "file": "acquisition.json",
+    "instrument": "numerical-reference-1",
+    "role": "reviewer",
+    "state": "confirmed"
+  },
+  "rows": [
+    {
+      "delta": 0.83,
+      "id": "R1",
+      "strictly_above_threshold": true
+    },
+    {
+      "delta": 0.73,
+      "id": "R2",
+      "strictly_above_threshold": true
+    },
+    {
+      "delta": 0.93,
+      "id": "R3",
+      "strictly_above_threshold": true
+    },
+    {
+      "delta": 0.63,
+      "id": "R4",
+      "strictly_above_threshold": true
+    }
+  ],
+  "threshold": 0.05,
+  "unit": "percentage point"
+}

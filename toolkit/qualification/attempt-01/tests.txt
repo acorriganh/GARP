@@ -1,0 +1,24 @@
+test_active_hold_and_stale_record_prevent_publication (test_v02.Prototype02.test_active_hold_and_stale_record_prevent_publication) ... ok
+test_controlled_publication_allowlist_includes_only_approved_members (test_v02.Prototype02.test_controlled_publication_allowlist_includes_only_approved_members) ... ERROR
+test_graph_declared_overlap_and_broken_paths (test_v02.Prototype02.test_graph_declared_overlap_and_broken_paths) ... ok
+test_interrupted_ledger_replacement_preserves_committed_prefix (test_v02.Prototype02.test_interrupted_ledger_replacement_preserves_committed_prefix) ... ok
+test_resource_validation_risk_and_duplicate_record (test_v02.Prototype02.test_resource_validation_risk_and_duplicate_record) ... ok
+test_unrelated_artifact_and_ineligible_authority_cannot_export (test_v02.Prototype02.test_unrelated_artifact_and_ineligible_authority_cannot_export) ... ok
+test_wrong_scope_expired_roles_and_archive_restoration (test_v02.Prototype02.test_wrong_scope_expired_roles_and_archive_restoration) ... ok
+
+======================================================================
+ERROR: test_controlled_publication_allowlist_includes_only_approved_members (test_v02.Prototype02.test_controlled_publication_allowlist_includes_only_approved_members)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/aaroncorrigan-heyes/Documents/GitHub/GARP/toolkit/qualification/test_v02.py", line 60, in test_controlled_publication_allowlist_includes_only_approved_members
+    self.registry.export("EXP", NOW, output)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aaroncorrigan-heyes/Documents/GitHub/GARP/toolkit/garp_v02.py", line 152, in export
+    temporary.link(output)
+    ^^^^^^^^^^^^^^
+AttributeError: 'PosixPath' object has no attribute 'link'. Did you mean: 'unlink'?
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.055s
+
+FAILED (errors=1)

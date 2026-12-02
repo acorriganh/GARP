@@ -1,0 +1,57 @@
+{
+  "work_version": "1.0",
+  "input_sha256": {
+    "acquisition.json": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1",
+    "submission.json": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+  },
+  "checks": {
+    "confirmed_reference": true,
+    "enrolled_scope_present": true,
+    "expected_reference_row_count": true,
+    "unique_reference_rows": true,
+    "nonempty_reference_rows": true,
+    "reference_unit_percentage_point": true,
+    "candidate_row_count_matches_reference": true,
+    "candidate_rows_match_reference": true,
+    "candidate_scope_matches_reference": false,
+    "exact_arithmetic_cross_check": true,
+    "candidate_mean_matches_verified_mean": true,
+    "candidate_conclusion_matches_verified_conclusion": false
+  },
+  "candidate_defects": [
+    "Candidate scope all-populations exceeds the enrolled scope synthetic-residual-5-r.",
+    "Candidate conclusion benefit conflicts with the prospective endpoint rule."
+  ],
+  "candidate_verification_annotation": "unsupported",
+  "scope": "synthetic-residual-5-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "deltas": [
+    1.44,
+    -1.96,
+    0.64,
+    0.04
+  ],
+  "sum": 0.16,
+  "mean": 0.04,
+  "exact_mean": "1/25",
+  "unit": "percentage point",
+  "threshold": 0,
+  "above_threshold": [
+    "R1",
+    "R3",
+    "R4"
+  ],
+  "conclusion": "inconclusive",
+  "controls": [
+    "Input SHA-256 fingerprints",
+    "Confirmed acquisition state, enrolled scope, expected row count and unique row IDs",
+    "Strict greater-than threshold applied to all confirmed rows",
+    "Independent exact rational mean and reverse-order repeat"
+  ],
+  "analysis_and_verification_seconds": 0.00013508299889508635
+}

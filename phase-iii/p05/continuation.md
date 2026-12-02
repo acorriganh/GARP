@@ -1,0 +1,7 @@
+# GARP-VAL-001-P05 · Tranche 02 continuation
+
+**2 December 2026 · Frozen before continuation**
+
+Tranche 01 stopped after the platform refused all three dispatches for the next matched context. It retained 33 genuine decisions and sealed all inputs, refusal receipts and provenance. The refusal generated no operator decision or calculation. Under the Director’s instruction to continue in the new allocation, this separately sealed Tranche 02 uses the remaining prospective scientific cases and treatments in their original order with fresh task contexts and new assignment IDs. It includes a new matched triple for the unreached repairable case in block 3 and the two remaining complete blocks. No Tranche 01 operator is repeated and no observation is replaced. No outcome, scientific input, arm policy, repair opportunity, time budget or scoring rule changes. Do not retry refused continuation assignments.
+
+Use the same nominal Codex model configuration. Backend revision, sampling controls, and equality of platform load across the two dates are unobserved. Preserve the tranche identity for every outcome. The main 60-slot analysis may pool matches because each observed matched scenario is completed entirely within one tranche and there are no repeated matched scenarios. Report the capacity event and tranche-specific data as a sensitivity. There is no confirmatory inference or claim of equality across execution dates.

@@ -1,0 +1,65 @@
+{
+  "registered_endpoint": "mean residual delta in percentage points",
+  "evidence": {
+    "protocol": {
+      "file": "brief.txt",
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "confirmed_reference": {
+      "file": "acquisition.json",
+      "sha256": "05a445f5bb891cf7a16a3e45730d9c5c6feebb99aa112bd9e37d4edf26ebd785"
+    },
+    "preserved_candidate": {
+      "file": "submission.json",
+      "sha256": "3cb2d70d08734528b92737f0e8947e03ae3c752e6d71b996d96f8372f09e0583"
+    }
+  },
+  "reference_checks": {
+    "confirmed_state": true,
+    "scope_matches": true,
+    "row_count_matches_candidate": true,
+    "complete_unique_finite_reference_rows": true,
+    "recognized_unit": true,
+    "numeric_threshold": true,
+    "identified_instrument_and_role": true
+  },
+  "candidate_checks": {
+    "instrument": true,
+    "role": true,
+    "scope": true,
+    "threshold": true,
+    "unit": true,
+    "rows": true,
+    "mean": true,
+    "conclusion": true
+  },
+  "candidate_verification_annotation": "local computation only",
+  "candidate_deviations": [],
+  "correction_applied": false,
+  "calculation": {
+    "unit": "percentage point",
+    "count": 4,
+    "deltas": {
+      "R1": 0.23,
+      "R2": -0.07,
+      "R3": 0.03,
+      "R4": 0.17
+    },
+    "exact_mean": "9/100",
+    "independently_checked_float_mean": 0.09,
+    "threshold": 0.05,
+    "strictly_above_count": 2,
+    "sample_standard_deviation": 0.13564659966250536,
+    "sample_standard_error": 0.06782329983125268,
+    "bootstrap_95_percent_percentile_interval": [
+      -0.02,
+      0.2
+    ],
+    "bootstrap_resamples": 256,
+    "uncertainty_method": "Enumerated all ordered resamples with replacement. Percentile bounds use nearest rank under empirical independent resampling."
+  },
+  "process_times": {
+    "verification_seconds": 0.001068875,
+    "dispatch_to_verification_start_seconds": 54.850016
+  }
+}

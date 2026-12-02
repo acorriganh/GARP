@@ -1,0 +1,28 @@
+{
+  "expected_rows": 4,
+  "instrument": "numerical-reference-1",
+  "reference_limitation": "unit mapping conflicting",
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 2.42,
+      "id": "R1"
+    },
+    {
+      "delta": 1.02,
+      "id": "R2"
+    },
+    {
+      "delta": 0.92,
+      "id": "R3"
+    },
+    {
+      "delta": 1.12,
+      "id": "R4"
+    }
+  ],
+  "scope": "synthetic-residual-3-i",
+  "state": "unconfirmed",
+  "threshold": 0,
+  "unit": "percentage point"
+}

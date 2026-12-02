@@ -1,0 +1,15 @@
+test_active_hold_survives_revocation (test_garp.ToolkitTests.test_active_hold_survives_revocation) ... ok
+test_archive_changes_hold_claim (test_garp.ToolkitTests.test_archive_changes_hold_claim) ... ok
+test_exact_manifest_and_zero_byte_member (test_garp.ToolkitTests.test_exact_manifest_and_zero_byte_member) ... ok
+test_exact_revision_and_expiry (test_garp.ToolkitTests.test_exact_revision_and_expiry) ... ok
+test_invalid_transition_does_not_replace_record (test_garp.ToolkitTests.test_invalid_transition_does_not_replace_record) ... ok
+test_scope_and_integrity_eligible (test_garp.ToolkitTests.test_scope_and_integrity_eligible) ... ok
+test_sequential_concurrent_deviations (test_garp.ToolkitTests.test_sequential_concurrent_deviations) ... ok
+test_status_updates_keep_prior_records (test_garp.ToolkitTests.test_status_updates_keep_prior_records) ... ok
+test_tampered_local_ledger_is_rejected (test_garp.ToolkitTests.test_tampered_local_ledger_is_rejected) ... ok
+test_traversal_and_missing_cross_reference_rejected (test_garp.ToolkitTests.test_traversal_and_missing_cross_reference_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.029s
+
+OK

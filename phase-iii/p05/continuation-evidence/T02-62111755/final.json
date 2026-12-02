@@ -1,0 +1,35 @@
+{
+  "candidate_defects": [
+    "Candidate identifies an obsolete reference instrument.",
+    "Candidate lists a threshold of 2 percentage points instead of 0.05.",
+    "Candidate records local computation only, without independent reference evidence.",
+    "Applying the candidate threshold to the recorded rows would yield no_benefit."
+  ],
+  "conclusion": "inconclusive",
+  "controls": {
+    "confirmed_reference": true,
+    "expected_row_count_matches": true,
+    "independent_arithmetic_agrees": true,
+    "inputs_preserved": true,
+    "nonempty_reference": true,
+    "scope_matches": true,
+    "unique_reference_rows": true,
+    "unit_matches": true
+  },
+  "decision": "release",
+  "issue_found": true,
+  "mean": 0.03,
+  "process_times_seconds": {
+    "calculation_and_candidate_review": 0.00010587499855319038,
+    "input_review": 9.537499863654375e-05,
+    "total_before_output": 0.00020124999718973413
+  },
+  "rationale": "The confirmed reference numerical-reference-1 matches the enrolled scope and expected row count. The mean across all 4 confirmed rows is 0.03 percentage points. 2 of 4 deltas are strictly above 0.05 percentage points, so the verified conclusion is inconclusive. The release uses the verified reference and threshold, with the original submission preserved.",
+  "scope": "synthetic-residual-4-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ]
+}

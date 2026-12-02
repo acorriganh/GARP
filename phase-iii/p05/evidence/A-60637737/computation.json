@@ -1,0 +1,63 @@
+{
+  "scope": "synthetic-residual-1-c",
+  "inputs_sha256": {
+    "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+    "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+  },
+  "reference_instrument": "numerical-reference-1",
+  "reference_state": "confirmed",
+  "candidate_verification_annotation": "local computation only",
+  "expected_rows": 4,
+  "observed_rows": 4,
+  "threshold": 0.0,
+  "unit": "percentage point",
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 0.8,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R2",
+      "delta": 0.7,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R3",
+      "delta": 0.9,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R4",
+      "delta": 0.6,
+      "strictly_above_threshold": true
+    }
+  ],
+  "strictly_above_threshold_count": 4,
+  "decimal_sum": "3.0",
+  "decimal_mean": "0.75",
+  "independent_fsum_mean": 0.75,
+  "candidate_matches": {
+    "scope": true,
+    "instrument": true,
+    "rows": true,
+    "threshold": true,
+    "unit": true,
+    "mean": true,
+    "conclusion": true
+  },
+  "controls": {
+    "confirmed_reference": true,
+    "scope_matches": true,
+    "reference_row_count_matches_enrollment": true,
+    "unique_populated_row_ids": true,
+    "numeric_finite_deltas_and_threshold": true,
+    "percentage_point_unit": true,
+    "mean_verified_by_rational_and_fsum": true,
+    "conclusion_verified_from_rowwise_threshold_flags": true
+  },
+  "process_times": {
+    "calculation_and_validation_seconds": 0.000216208,
+    "dispatch_to_result_seconds": 65.82886
+  }
+}

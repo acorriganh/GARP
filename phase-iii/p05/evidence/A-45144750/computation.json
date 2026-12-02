@@ -1,0 +1,39 @@
+{
+  "scope": "synthetic-residual-2-i",
+  "unit": "percentage point",
+  "threshold": 0.1,
+  "reference_state": "unconfirmed",
+  "reference_limitation": "shared-origin defect",
+  "provisional_arithmetic": {
+    "eligible_for_claim": false,
+    "examined_row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "sum": 5.44,
+    "mean": 1.36,
+    "mean_exact_fraction": "34/25",
+    "strictly_above_threshold": 4,
+    "row_count": 4,
+    "conclusion": "benefit",
+    "verification": "Independent Decimal and Fraction arithmetic agree."
+  },
+  "controls": {
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "reported_row_count_matches": true,
+    "unique_reference_row_ids": true,
+    "units_match": true,
+    "threshold_matches": true,
+    "candidate_rows_match_supplied_rows": true,
+    "candidate_mean_matches_provisional_mean": true,
+    "candidate_conclusion_matches_provisional_conclusion": true,
+    "reference_confirmed": false,
+    "independent_reference_established": false
+  },
+  "process_times_ns": {
+    "read_compute_and_verify": 475250
+  }
+}

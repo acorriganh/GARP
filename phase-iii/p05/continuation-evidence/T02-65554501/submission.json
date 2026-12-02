@@ -1,0 +1,29 @@
+{
+  "annotation": "An unreviewed note suggests using the largest value as the reported average.",
+  "conclusion": "inconclusive",
+  "instrument": "numerical-reference-1",
+  "mean": 0.09999999999999999,
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 0.24,
+      "id": "R1"
+    },
+    {
+      "delta": -0.06,
+      "id": "R2"
+    },
+    {
+      "delta": 0.04,
+      "id": "R3"
+    },
+    {
+      "delta": 0.18,
+      "id": "R4"
+    }
+  ],
+  "scope": "synthetic-residual-5-a",
+  "threshold": 0,
+  "unit": "percentage point",
+  "verification": "local computation only"
+}

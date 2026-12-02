@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "unique_row_ids": true,
+    "candidate_rows_match_acquisition": true,
+    "unit_and_threshold_match": true,
+    "instrument_matches": true,
+    "independent_reference_confirmed": false,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches_candidate_values": true
+  },
+  "acquisition_state": "unconfirmed",
+  "acquisition_limitation": "contradictory independent acquisition",
+  "expected_rows": 4,
+  "supplied_rows": 4,
+  "eligible_rows": 0,
+  "threshold_percentage_points": 0.0,
+  "candidate_arithmetic_audit": {
+    "total_percentage_points": 5.56,
+    "mean_percentage_points": 1.39,
+    "rows_strictly_above_threshold": 4,
+    "row_count": 4,
+    "mean_verified_by_exact_rational_recalculation": true
+  },
+  "process_seconds": 0.0002091249989462085
+}

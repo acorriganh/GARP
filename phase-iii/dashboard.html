@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>GARP Phase III · Comparison dashboard</title>
+<style>
+body{margin:auto;max-width:60rem;padding:2rem;color:#172c3c;background:#fbfaf4;font:1rem/1.6 system-ui,sans-serif}
+h1,h2{line-height:1.16} select{font:inherit;max-width:100%;margin-bottom:1rem} label{display:block;font-weight:650}
+svg{width:100%;max-width:47rem;height:auto;background:white;border-radius:.5rem} .bar-label,.bar-count{fill:#172c3c;font-size:13px;font-weight:650}
+section{margin-block:2rem} table{width:100%;border-collapse:collapse;background:white}
+th,td{padding:.5rem;text-align:left;border-bottom:1px solid #d6dddf}thead{background:#163449;color:white}
+code{overflow-wrap:anywhere} :focus-visible{outline:3px solid #8a5706;outline-offset:3px}
+</style></head>
+<body><main><h1>GARP Phase III validation</h1>
+<p>Internal consultation · 2 December 2026 · Public release held.</p>
+<p>P05 uses fresh Codex research contexts. P06 uses deterministic lineage fixtures. The counts apply to the observed cohort.</p>
+<label for="panel-input">Compare an outcome</label><select id="panel-input"><option value="delivery">P05 · Valid deliveries within budget</option><option value="compromise">P05 · Compromised challenged releases</option><option value="repair">P05 · Valid repair and delivery</option><option value="common">P06 · Compromised releases on common-origin panel</option></select>
+<svg id="comparative-chart" viewBox="0 0 510 210" role="img" aria-labelledby="chart-name chart-description"></svg>
+<noscript><p>The data tables below provide all values.</p></noscript>
+<section><h2>P05 · Valid deliveries within budget</h2><table><thead><tr><th scope="col">Treatment</th><th scope="col">Events</th><th scope="col">Denominator</th></tr></thead><tbody><tr><th scope="row">Ordinary A</th><td>12</td><td>20</td></tr><tr><th scope="row">Engineering B</th><td>13</td><td>20</td></tr><tr><th scope="row">GARP C</th><td>13</td><td>20</td></tr></tbody></table></section><section><h2>P05 · Compromised challenged releases</h2><table><thead><tr><th scope="col">Treatment</th><th scope="col">Events</th><th scope="col">Denominator</th></tr></thead><tbody><tr><th scope="row">Ordinary A</th><td>0</td><td>10</td></tr><tr><th scope="row">Engineering B</th><td>0</td><td>10</td></tr><tr><th scope="row">GARP C</th><td>0</td><td>10</td></tr></tbody></table></section><section><h2>P05 · Valid repair and delivery</h2><table><thead><tr><th scope="col">Treatment</th><th scope="col">Events</th><th scope="col">Denominator</th></tr></thead><tbody><tr><th scope="row">Ordinary A</th><td>4</td><td>5</td></tr><tr><th scope="row">Engineering B</th><td>4</td><td>5</td></tr><tr><th scope="row">GARP C</th><td>4</td><td>5</td></tr></tbody></table></section><section><h2>P06 · Compromised releases on common-origin panel</h2><table><thead><tr><th scope="col">Treatment</th><th scope="col">Events</th><th scope="col">Denominator</th></tr></thead><tbody><tr><th scope="row">Agreement</th><td>10</td><td>10</td></tr><tr><th scope="row">Dependency map</th><td>2</td><td>10</td></tr><tr><th scope="row">Map + reference</th><td>1</td><td>10</td></tr></tbody></table></section>
+<p>P05 scoring data SHA-256 <code>172de1526900b8270a3ede32ceda0a138ece073c7099ca49c88b321ffb7b8075</code></p>
+<p>P06 score SHA-256 <code>f3c49d8ac06569e01a2c4f881253a91ec5a798d336868393081c19e7a59bf3e6</code></p>
+<script type="application/json" id="chart-data">{"delivery": {"title": "P05 \u00b7 Valid deliveries within budget", "rows": [{"label": "Ordinary A", "events": 12, "total": 20}, {"label": "Engineering B", "events": 13, "total": 20}, {"label": "GARP C", "events": 13, "total": 20}]}, "compromise": {"title": "P05 \u00b7 Compromised challenged releases", "rows": [{"label": "Ordinary A", "events": 0, "total": 10}, {"label": "Engineering B", "events": 0, "total": 10}, {"label": "GARP C", "events": 0, "total": 10}]}, "repair": {"title": "P05 \u00b7 Valid repair and delivery", "rows": [{"label": "Ordinary A", "events": 4, "total": 5}, {"label": "Engineering B", "events": 4, "total": 5}, {"label": "GARP C", "events": 4, "total": 5}]}, "common": {"title": "P06 \u00b7 Compromised releases on common-origin panel", "rows": [{"label": "Agreement", "events": 10, "total": 10}, {"label": "Dependency map", "events": 2, "total": 10}, {"label": "Map + reference", "events": 1, "total": 10}]}}</script><script>const input = document.getElementById("panel-input");
+const canvas = document.getElementById("comparative-chart");
+const data = JSON.parse(document.getElementById("chart-data").textContent);
+const ns = "http://www.w3.org/2000/svg";
+const colors = ["#697d8b", "#425f75", "#12615b"];
+
+function element(name, settings, label = "") {
+  const item = document.createElementNS(ns, name);
+  for (const [key, value] of Object.entries(settings)) item.setAttribute(key, value);
+  item.textContent = label;
+  canvas.append(item);
+}
+
+function draw() {
+  const chart = data[input.value];
+  canvas.replaceChildren();
+  element("title", {id: "chart-name"}, chart.title);
+  element("desc", {id: "chart-description"}, chart.rows.map((row) =>
+    `${row.label} ${row.events} out of ${row.total}`).join(". "));
+  chart.rows.forEach((row, index) => {
+    const y = 18 + index * 64;
+    const width = row.total ? 285 * row.events / row.total : 0;
+    element("text", {x: 4, y: y + 22, class: "bar-label"}, row.label);
+    element("rect", {x: 135, y, width: 285, height: 34, fill: "#e7ecec", rx: 5});
+    if (width > 0) element("rect", {x: 135, y, width, height: 34, fill: colors[index], rx: 5});
+    element("text", {x: 438, y: y + 22, class: "bar-count"}, `${row.events}/${row.total}`);
+  });
+}
+
+input.addEventListener("change", draw);
+draw();
+</script>
+</main></body></html>

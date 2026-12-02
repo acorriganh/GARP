@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "acquisition.json": "2379cd0f2bbed8273fa9a389cd2e4e3ea035b4ccda832dc43ff16b5307b4f62b",
+    "submission.json": "bebf7a1598ab6250eb56af162d85ec5654d49e5b6c6a0b653b0f11f11569905e"
+  },
+  "scope": "synthetic-residual-3-a",
+  "row_deltas": {
+    "R1": 0.22,
+    "R2": -0.08,
+    "R3": 0.02,
+    "R4": 0.16
+  },
+  "unit": "percentage point",
+  "threshold": 0.0,
+  "strictly_above_count": 3,
+  "exact_sum": "8/25",
+  "exact_mean": "2/25",
+  "mean": 0.08,
+  "conclusion": "inconclusive",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_count_matches": true,
+    "reference_row_ids_unique": true,
+    "reference_values_finite": true,
+    "independent_mean_check": true,
+    "independent_threshold_check": true
+  },
+  "candidate_checks": {
+    "metadata_matches": true,
+    "rows_match": true,
+    "mean_matches": true,
+    "conclusion_matches": true
+  },
+  "process_times": {
+    "read_ms": 0.129291,
+    "compute_and_verify_ms": 0.437584
+  }
+}

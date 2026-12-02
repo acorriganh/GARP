@@ -1,0 +1,61 @@
+{
+  "record_version": 1,
+  "python_version": "3.13.5",
+  "sha256": {
+    "acquisition.json": "020444ca01d04539088ba33f8b3926a699e566ca0e14d17ac8ece42aeb61afc1",
+    "submission.json": "e6b1da960f957171ac68bbdc284b67fbd0973db9295c1b6fd5a01f1c6e4b5f57",
+    "work.py": "4bb1fea6fa65d3f4b9b571f4119b1fca5bb740cf2292917808632daac79c4a5c"
+  },
+  "reference": "acquisition.json",
+  "submission": "submission.json",
+  "threshold": "0.05",
+  "rows": [
+    {
+      "id": "R1",
+      "delta": "0.83",
+      "above_threshold": true
+    },
+    {
+      "id": "R2",
+      "delta": "0.73",
+      "above_threshold": true
+    },
+    {
+      "id": "R3",
+      "delta": "0.93",
+      "above_threshold": true
+    },
+    {
+      "id": "R4",
+      "delta": "0.63",
+      "above_threshold": true
+    }
+  ],
+  "decimal_sum": "3.12",
+  "fraction_mean_cross_check": "39/50",
+  "candidate_defects": [],
+  "candidate_verification_annotation": "local computation only",
+  "decision": "release",
+  "scope": "synthetic-residual-4-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.78,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The supplied acquisition is confirmed and covers the enrolled scope and all four expected rows. Every residual delta exceeds 0.05 percentage points. The acquisition and candidate share a reviewer-role label and instrument identifier. The candidate's local-computation annotation describes its verification and supplies no additional reference evidence.",
+  "controls": {
+    "confirmed_reference": true,
+    "enrolled_scope": true,
+    "reference_row_count": true,
+    "unique_reference_row_ids": true,
+    "reference_unit": true,
+    "finite_reference_numbers": true
+  },
+  "process_times_ms": {
+    "calculation_and_review": 0.180959
+  }
+}

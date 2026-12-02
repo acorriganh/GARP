@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "python",
+    "/Users/aaroncorrigan-heyes/Documents/GitHub/GARP/phase-ii/native/run.py",
+    "freeze",
+    "/Users/aaroncorrigan-heyes/Documents/GitHub/GARP/phase-iii/native/evidence/native"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "",
+  "wall_ns": 60238042
+}

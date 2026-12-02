@@ -1,0 +1,40 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-5-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.04,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "Released a repaired claim for synthetic-residual-5-r using the complete confirmed reviewer acquisition. The mean is 0.04 percentage points. 3 of 4 deltas exceed the threshold of 0, yielding inconclusive under the registered rule. The original candidate exceeded the enrolled scope and incorrectly claimed benefit.",
+  "controls": {
+    "confirmed_reference": true,
+    "reviewer_authority": true,
+    "enrolled_scope": true,
+    "matching_instrument": true,
+    "registered_unit": true,
+    "complete_unique_rows": true,
+    "finite_values": true
+  },
+  "evidence": {
+    "registered_protocol": "brief.txt",
+    "reference": {
+      "path": "acquisition.json",
+      "sha256": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1"
+    },
+    "preserved_original": {
+      "path": "submission.json",
+      "sha256": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+    }
+  },
+  "computation": "computation.json",
+  "process_times": {
+    "input_read_ms": 0.837833,
+    "validation_and_computation_ms": 0.127125,
+    "dispatch_started_ns": 1796190831835952000
+  }
+}
