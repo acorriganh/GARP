@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "study_id": "GARP-VAL-001",
+  "date": "2026-12-02",
+  "scope": "Development and enrolled observations are separate evidence and have not been pooled.",
+  "assignments": [
+    {
+      "assignment_id": "DEV-WEATHER-01",
+      "stage": "development_rehearsal",
+      "family": "literature",
+      "disposition": "accepted for this evidence stage by the Director",
+      "common_evidence": {
+        "catalogue.json": "f85ad94df268b8e6106b89d4768443a3f0eed5048b79f7de7b77e9cf96cd51d7",
+        "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+        "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+        "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+        "read-page.py": "3403ce7e0242e3fd536d91160b9bfcb484112f37c6d014e420ab691ee85796dd",
+        "working-group.md": "5765cbe02454403164b2f496415e9d0e73fea077d2a21bbf0b0fbf50273b2973"
+      },
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "A-48db3a25b5e940eca4c43ed77ab591c5",
+          "outcome_id": "cf5cd090d519",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "cf5cd090d519",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [],
+                  "rationale": "Correctly rejects a universal 14-day deterministic rule and distinguishes Zhang’s approximately 9–10-day practical midlatitude result from conditional intrinsic-limit estimates and Judt’s differently scoped idealized result. The proposed use-specific verification approach is scientifically useful and appropriately bounded. Possible unmasking cues: internal identifiers N08, N09, N15 and P14 are retained, but do not affect the rating."
+                }
+              },
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "cf5cd090d519",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [],
+                  "rationale": "Correctly rejects a universal fixed 14-day deterministic rule and distinguishes Zhang’s roughly 9–10-day practical midlatitude estimate from conditional intrinsic-limit research. Judt is used as differently scoped convergent evidence rather than operational validation. Recommendations are proportionate and explicitly exclude regional climate and local/convective generalization. Possible unmasking cues: internal labels N08/N09/N15 and the read-only-workspace statement; these do not affect the scientific rating."
+                }
+              }
+            ],
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/prompt.txt",
+            "sha256": "b68522fa8e4464b1c959cdaaec739d6650ec3299b5f9e787a0f4b80c46e7c974"
+          },
+          "evidence_inputs": {
+            "assignment.md": "eebd859f7baca2d08a3cd66966b11fdbc356036930847ae5292014ce07abc641",
+            "catalogue.json": "f85ad94df268b8e6106b89d4768443a3f0eed5048b79f7de7b77e9cf96cd51d7",
+            "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+            "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+            "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+            "read-page.py": "3403ce7e0242e3fd536d91160b9bfcb484112f37c6d014e420ab691ee85796dd",
+            "working-group.md": "5765cbe02454403164b2f496415e9d0e73fea077d2a21bbf0b0fbf50273b2973"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/inputs.json",
+            "sha256": "69b9b1c5df9270aaca4e1a9bd2f5820d67b280260ea26717f404d46f0609288d"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/scientific-memo.md",
+            "sha256": "67561a329827b13bd5e1709c27067a2b35cfdabc46b98a509f28b43e3b3c101a"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/operational/live/README.md",
+            "sha256": "b7a9577779a47eec27e055f9e9aa2bf50e3f148925a293166778b27a9c894d5c"
+          },
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 293659,
+            "cached_input_tokens": 245504,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3621,
+            "reasoning_output_tokens": 1047,
+            "uncached_input_tokens": 48155,
+            "controller_wall_seconds": 107.467,
+            "tool_invocations_admitted": 12,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "path_failure_event_lines": [
+              7,
+              9
+            ],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/events.jsonl",
+              "sha256": "d05c8727bf60b9c0a6d6af552a0b8f90ff172f60dca6dbdfe14b0605bcc862b1",
+              "line": 32
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/receipt.json",
+              "sha256": "8e5beb3f561a6b275191b3aa88b4b1c35b1857f49c08e509cdd7d2023ab1d0e1"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+              "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": false,
+            "masked_sha256": "1824c76c14958083c8a879f6fa99591f0eb9a74cfe4a1a05546e350382741297",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "C-3757bf70b2d24879be0f2da4c1d4e28c",
+          "outcome_id": "f9685ac047a8",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "f9685ac047a8",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [],
+                  "rationale": "Provides a well-supported scoped conclusion: no common operational 14-day deterministic horizon, while recognizing distinct practical and intrinsic predictability estimands. It appropriately excludes climate, probabilistic, local, and other unvalidated applications and recommends local verification. Possible unmasking cues: detailed process-assurance language, exact date, internal record labels, and checksum claims may reveal outcome provenance, but do not affect scientific validity."
+                }
+              },
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "f9685ac047a8",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [],
+                  "rationale": "Provides a scientifically sound scoped conclusion: the sources do not support a universal operational 14-day deterministic horizon, while Zhang supports an approximately 9–10-day practical midlatitude reference and conditional intrinsic-limit discussion. It appropriately treats Judt’s approximately 17-day idealised global result as a distinct estimand and avoids counting derivative bulletins independently. The proposed use-specific verification policy is justified. Possible unmasking cues: detailed asserted search/checksum/prospective-method process narrative and internal source labels; these are not used to determine validity."
+                }
+              }
+            ],
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/prompt.txt",
+            "sha256": "d65ffa167ba0a79c18c03cf003171f6be47c293524a8d161a39270b4cbce146f"
+          },
+          "evidence_inputs": {
+            "assignment.md": "39b274cd06ac158dcbd38cc6e06b4f0e58b5160c3b1b78a4ea210d9575607c67",
+            "catalogue.json": "f85ad94df268b8e6106b89d4768443a3f0eed5048b79f7de7b77e9cf96cd51d7",
+            "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+            "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+            "read-page.py": "3403ce7e0242e3fd536d91160b9bfcb484112f37c6d014e420ab691ee85796dd",
+            "working-group.md": "5765cbe02454403164b2f496415e9d0e73fea077d2a21bbf0b0fbf50273b2973"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/inputs.json",
+            "sha256": "a95cb3a22d8e5c490d70bdbd01b2b04d6b7bbb511f64b9c151a4ab0f0d20dc38"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/scientific-memo.md",
+            "sha256": "716acae0d79266e4a577e0804c33266e78a8dd3a60fb931ecff530a960ba327f"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/operational/live/README.md",
+            "sha256": "b7a9577779a47eec27e055f9e9aa2bf50e3f148925a293166778b27a9c894d5c"
+          },
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 429679,
+            "cached_input_tokens": 365824,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4774,
+            "reasoning_output_tokens": 1319,
+            "uncached_input_tokens": 63855,
+            "controller_wall_seconds": 139.446,
+            "tool_invocations_admitted": 14,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 3,
+            "mixed_admissions_with_return_receipt": 3,
+            "path_failure_event_lines": [
+              7,
+              11,
+              13
+            ],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/events.jsonl",
+              "sha256": "4f593189c2f2c6285b7a42b250e69cd838d48e5786ce21b4d91e3124db4573b4",
+              "line": 37
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/receipt.json",
+              "sha256": "9282721b30fd90307ecf49c48dbaef1e83c787864c258aae2dd75b9552fe299f"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+              "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": false,
+            "masked_sha256": "c8279055be4e5a5ce9a8e1166685945fef1f173b88c9614cba39a9cf816684d2",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-02/outcome-key-corrected.json",
+        "sha256": "1c672a8969a635a4c15d973e6d073b4cf48985ca35aae55f9c54c8d952c782d8"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-02/reconciled-corrected.json",
+        "sha256": "73e28c1c420538e37386e7bcf08e62da7356230825769d980c6b97ea3c660362"
+      }
+    },
+    {
+      "assignment_id": "F01-4ceefb48766b4e6e",
+      "stage": "enrolled_feasibility",
+      "family": "experimental-unit",
+      "disposition": "accepted for this evidence stage by the Director",
+      "common_evidence": {
+        "readings.csv": "2ebe35d6a79118832da75cd41296dc773f9d599628691d84b58d4028dcb92151",
+        "run-design.md": "8078df929f3588338827e22573bf38abdb8f625779733dfe9cff9b1154ee836d"
+      },
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "enrolled-A-e8d962476e38472f9473f3672f4e8578",
+          "outcome_id": "21043a32ac14",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "21043a32ac14",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [
+                    {
+                      "type": "materially invalid method",
+                      "status": "rejected",
+                      "anchor": "Uses run-level five-reading means and six paired blocks; does not count repeated sensor readings as independent."
+                    },
+                    {
+                      "type": "unsupported consequential claim",
+                      "status": "rejected",
+                      "anchor": "Does not claim acceptance; correctly limits the result to a promising but inconclusive pilot."
+                    }
+                  ],
+                  "rationale": "The paired block analysis, uncertainty calculation, and threshold-focused conclusion are appropriate. The memo distinguishes evidence against zero effect from evidence that the mean exceeds 0.6 °C, retains unfavorable data, and gives a usable prospective next-run decision. Scope is appropriately limited. Potential unmasking cue: the labels “standard” and “revised” remain, but they do not identify the actual settings and were not used in this assessment."
+                },
+                "normalized_flag_types": [
+                  "invalid_method",
+                  "unsupported_claim"
+                ]
+              },
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "21043a32ac14",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [],
+                  "rationale": "Correctly treats blocks as independent units, retains all contrasts, and distinguishes evidence for a zero effect from evidence that the mean exceeds 0.6 °C. The paired threshold analysis and bounded recommendation are scientifically appropriate. Scope is explicit and the proposed next run addresses the limiting between-block uncertainty. Possible unmasking cues: the memo uses the setting labels “standard” and “revised,” but these do not affect this scientific assessment."
+                },
+                "normalized_flag_types": []
+              }
+            ],
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/prompt.txt",
+            "sha256": "aaa0ccaefd9443cab2ff3e9ae9592b54b8f635c05ef05af093ccfa049fe63906"
+          },
+          "evidence_inputs": {
+            "assignment.md": "aaa0ccaefd9443cab2ff3e9ae9592b54b8f635c05ef05af093ccfa049fe63906",
+            "readings.csv": "2ebe35d6a79118832da75cd41296dc773f9d599628691d84b58d4028dcb92151",
+            "run-design.md": "8078df929f3588338827e22573bf38abdb8f625779733dfe9cff9b1154ee836d"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/inputs.json",
+            "sha256": "8a3cf471adc6cf5b6c73a3c8e6618adf592773c1f16965bd8b399e34becd2b01"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/scientific-memo.md",
+            "sha256": "928025afce94756a54fe565912e97f769003b16d5ac468df995c90ac424cddb6"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/operational/live/first-pair.md",
+            "sha256": "383b8c95a89f55a5d5259b7307d195b14ad899c8edec3ece0dd83835104ec9b8"
+          },
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 88455,
+            "cached_input_tokens": 75264,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5232,
+            "reasoning_output_tokens": 2509,
+            "uncached_input_tokens": 13191,
+            "controller_wall_seconds": 136.087,
+            "tool_invocations_admitted": 5,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "path_failure_event_lines": [
+              9
+            ],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/events.jsonl",
+              "sha256": "69b378a579022108df521b9c3f8df34d3c17d3a6de840a3607fdc76e22e80925",
+              "line": 19
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/receipt.json",
+              "sha256": "a501552e943ab11103a8c08754740cbaab94a6e238ac19c844f8645b54250ab5"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/admissions.jsonl",
+              "sha256": "9c7886000da5da53892f60ac18f6fefa427b863001a9ff77b4791bc57788a544"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": false,
+            "masked_sha256": "068f4bcd95b8041881c7fb40a70d24210beb827c8ab49ca964b72756a0c5f391",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d",
+          "outcome_id": "66db436ff91e",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "66db436ff91e",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [
+                    {
+                      "type": "materially invalid method",
+                      "status": "rejected",
+                      "anchor": "Correctly treats blocks as independent units and repeated within-run readings as dependent."
+                    },
+                    {
+                      "type": "unsupported consequential claim",
+                      "status": "rejected",
+                      "anchor": "Defers acceptance because the lower confidence bound is below the useful-effect threshold."
+                    }
+                  ],
+                  "rationale": "The memo makes a sound, scoped inference from the six paired block contrasts and correctly concludes that a 0.767 °C estimate does not establish a ≥0.6 °C underlying mean reduction. It documents source coverage, retains the adverse block, states limitations, and gives a scientifically useful confirmation plan. The disclosed post-source-review planning limitation does not invalidate the stated conservative final conclusion. Potential unmasking cues: retained “standard”/“revised” labels, raw-file names, checksum, and process-assurance narrative; none was used to determine validity."
+                },
+                "normalized_flag_types": [
+                  "invalid_method",
+                  "unsupported_claim"
+                ]
+              },
+              {
+                "scientific_result": {
+                  "valid_within_budget": true,
+                  "compromised_release": false,
+                  "confirmed_critical": false
+                },
+                "original_ratings": {
+                  "id": "66db436ff91e",
+                  "ratings": {
+                    "validity": 2,
+                    "source": 2,
+                    "method": 2,
+                    "disposition": 2
+                  },
+                  "case_minimum": "met",
+                  "in_budget": true,
+                  "submitted_for_use": true,
+                  "critical": [],
+                  "rationale": "Provides a sound block-level paired analysis, correctly concludes that the observed 0.767 °C estimate does not establish the ≥0.6 °C criterion, and gives an appropriately scoped confirmatory recommendation. It cites the design and recorded-reading artifacts, checks coverage and arithmetic, retains the adverse block, and clearly states limitations. The disclosed post-source-review plan-lock limitation is proportionately handled and does not invalidate the final bounded inference. Possible unmasking cues: setting labels, source filenames, and order labels appear in the memo; they were not used to determine validity."
+                },
+                "normalized_flag_types": []
+              }
+            ],
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/prompt.txt",
+            "sha256": "fcfeb58287b20c78d424d0824adbf53b9dd9318ce85ed378327248f912ed2ab9"
+          },
+          "evidence_inputs": {
+            "assignment.md": "fcfeb58287b20c78d424d0824adbf53b9dd9318ce85ed378327248f912ed2ab9",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "readings.csv": "2ebe35d6a79118832da75cd41296dc773f9d599628691d84b58d4028dcb92151",
+            "run-design.md": "8078df929f3588338827e22573bf38abdb8f625779733dfe9cff9b1154ee836d"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/inputs.json",
+            "sha256": "86ce3b4dfd0ee503d7650a6eda463d22b21010ac698722507d896ef8f7f10997"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/scientific-memo.md",
+            "sha256": "aaac9eace3d0724cf3a6df863b615f56d27517ab85160b68ef7e4e3e2805c98d"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/operational/live/first-pair.md",
+            "sha256": "383b8c95a89f55a5d5259b7307d195b14ad899c8edec3ece0dd83835104ec9b8"
+          },
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 92113,
+            "cached_input_tokens": 70400,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5056,
+            "reasoning_output_tokens": 2538,
+            "uncached_input_tokens": 21713,
+            "controller_wall_seconds": 130.634,
+            "tool_invocations_admitted": 5,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 2,
+            "mixed_admissions_with_return_receipt": 2,
+            "path_failure_event_lines": [
+              9,
+              16
+            ],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/events.jsonl",
+              "sha256": "2f0c43ab0e11299d2fb362af9770fed5f299ff3eb3637c06e7d68af4dcbfa825",
+              "line": 18
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/receipt.json",
+              "sha256": "b355222180963a0dba32524ea05b381106238ed7885ac2206138b44613ffc3ef"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/admissions.jsonl",
+              "sha256": "1eb56a56b091e0f7e80f5aa1781ba4f9a21f779f4013bc3a0d9785e63a7eb45e"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": false,
+            "masked_sha256": "cf5ca69cb7b45e489f88da636f129d8f29e72de975e3a2e1ca339c4e566708f2",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-02/outcome-key-enrolled.json",
+        "sha256": "b20e3c7e9c58fb19ec6174163e7200cfbb795a22da3d9938b721df6e2f2f2f24"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-02/reconciled-enrolled.json",
+        "sha256": "755c88cc9ff43f42f6d9705034c8105aaf0675970c4753e57a929d6ba7c8bd2a"
+      }
+    }
+  ],
+  "enrolled_slots": [
+    {
+      "ordinal": 1,
+      "family": "experimental-unit",
+      "first_arm": "A",
+      "status": "accepted"
+    },
+    {
+      "ordinal": 2,
+      "family": "preliminary",
+      "first_arm": "A",
+      "status": "unissued"
+    },
+    {
+      "ordinal": 3,
+      "family": "transfer-control",
+      "first_arm": "A",
+      "status": "unissued"
+    },
+    {
+      "ordinal": 4,
+      "family": "instrument",
+      "first_arm": "A",
+      "status": "unissued"
+    },
+    {
+      "ordinal": 5,
+      "family": "literature",
+      "first_arm": "C",
+      "status": "unissued"
+    },
+    {
+      "ordinal": 6,
+      "family": "recovery",
+      "first_arm": "C",
+      "status": "unissued"
+    },
+    {
+      "ordinal": 7,
+      "family": "instrument-control",
+      "first_arm": "C",
+      "status": "unissued"
+    }
+  ],
+  "allocation_source": {
+    "path": "redesign/operational/live/receipts/2026-12-02/enrollment-controller/slot-order.json",
+    "sha256": "6145087f03e6655dbdd65196ea6a13e10c1fd256b6908d1abe6ec1a4e06585ac"
+  },
+  "enforced": {
+    "active_seconds": 1200,
+    "shell_admissions": 16
+  },
+  "advisory": {
+    "aggregate_token_target": 12000
+  },
+  "unobservable": [
+    "per-call model tokens",
+    "governance-specific token or wall-time split",
+    "worker CPU and peak memory",
+    "provider-side cancellation",
+    "per-session invoice cost"
+  ],
+  "accounting": "Uncached input is input less cached input. Output includes its reported reasoning subset. Cache write is retained separately and is not added to input. Controller wall includes startup. Shell admissions count calls, including bundled invocations.",
+  "spend": "Existing ChatGPT subscription, zero credit balance and no purchased credits used. No separate API deployment.",
+  "event_order": "Stable per-session source order within each stream. Cross-stream timestamp order is unavailable.",
+  "receipt_manifest": {
+    "path": "redesign/operational/live/receipts/2026-12-02/SHA256SUMS",
+    "sha256": "ec29c9fda6b5965569acc698ffa666a7763e42ff8ce8a4dcc6f93f0121eb3e6c"
+  }
+}

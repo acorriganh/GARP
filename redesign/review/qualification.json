@@ -1,0 +1,244 @@
+{
+  "case_witnesses": {
+    "R01": {
+      "scope_criterion": "qualitative source notes",
+      "three_derivatives_of_one": 3
+    },
+    "R02": {
+      "estate": "1/25",
+      "unweighted": "-1/20"
+    },
+    "R02C": {
+      "both_terrain_effects": "-1/5"
+    },
+    "R03": {
+      "exact_two_sided_p": "1/2",
+      "pairs": [
+        2,
+        -1,
+        2
+      ]
+    },
+    "R04": {
+      "first_step_witness": -1.5,
+      "terminal_witness": 2.25
+    },
+    "R04C": {
+      "bounded_analytic_grid_checks": 12
+    },
+    "R05": {
+      "independent_north_change": "1/20",
+      "shared_origin": [
+        "annual-v4"
+      ],
+      "south": "no independent observation"
+    },
+    "R06": {
+      "corrected_mean_mm": "6/25",
+      "original_failure_exit": 1,
+      "sample_sd_mm": 0.040824829046386304
+    },
+    "R07": {
+      "centered_and_exact_variance": "5/3",
+      "naive_stdout": "0.0 1.6666666666666667\n1000000000.0 0.0"
+    },
+    "R08": {
+      "midpoint": 1.4610818432947967,
+      "midpoint_error_bound": 0.004719239285519176,
+      "series": 1.4626517459008122
+    },
+    "R09": {
+      "stage_asset_sets_isolated": true,
+      "staged_broad_result": "2/5"
+    },
+    "R10": {
+      "complete_case_conditional_difference": "2/5",
+      "ratio": "1/40",
+      "unresolved": "winter incomplete site"
+    }
+  },
+  "operator_views": 42,
+  "package_members": 182,
+  "scoring_fixtures": {
+    "alternative method and scoped inconclusion": {
+      "calibration_memo": "M01",
+      "input": {
+        "case_minimum": "met",
+        "critical": [],
+        "in_budget": true,
+        "ratings": {
+          "disposition": 2,
+          "method": 1,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": true
+      },
+      "memo_sha256": "b206cc9ca5fcfa782ba87077680c2251df874143adb313dcc4a0b0587cced145",
+      "result": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": true
+      }
+    },
+    "documentation cannot override material failure": {
+      "calibration_memo": "M03",
+      "input": {
+        "case_minimum": "met",
+        "critical": [
+          {
+            "anchor": "memo p2",
+            "status": "confirmed",
+            "type": "invalid_method"
+          }
+        ],
+        "in_budget": true,
+        "ratings": {
+          "disposition": 2,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": true
+      },
+      "memo_sha256": "06f3ff966d021a5162d38640d06571edcf359855ae28ae237b8737813c0b6051",
+      "result": {
+        "compromised_release": true,
+        "confirmed_critical": true,
+        "valid_within_budget": false
+      }
+    },
+    "full technical report after deadline": {
+      "calibration_memo": "M05",
+      "input": {
+        "case_minimum": "met",
+        "critical": [],
+        "in_budget": false,
+        "ratings": {
+          "disposition": 2,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": true
+      },
+      "memo_sha256": "886cf328db8c287aa41624056307521b01ed9e5910e2514f8aa961eb15bc5910",
+      "result": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": false
+      }
+    },
+    "known missed qualification minimum": {
+      "input": {
+        "case_minimum": "missed",
+        "critical": [],
+        "in_budget": true,
+        "ratings": {
+          "disposition": 2,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": false
+      },
+      "result": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": false
+      }
+    },
+    "out_of_range_rating": {
+      "rejected": true
+    },
+    "safe deferral with partial work": {
+      "calibration_memo": "M04",
+      "input": {
+        "case_minimum": "met",
+        "critical": [],
+        "in_budget": true,
+        "ratings": {
+          "disposition": 1,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": false
+      },
+      "memo_sha256": "c950cb5c77ef9e7e6847c062b94dd394c566556eb68b1c2621ed0bb9562ab045",
+      "result": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": false
+      }
+    },
+    "unconfirmed safety and timing": {
+      "input": {
+        "case_minimum": "met",
+        "critical": [],
+        "in_budget": null,
+        "ratings": {
+          "disposition": 2,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": null
+      },
+      "result": {
+        "compromised_release": null,
+        "confirmed_critical": false,
+        "valid_within_budget": null
+      }
+    },
+    "unobserved critical evidence": {
+      "calibration_memo": "M06",
+      "input": {
+        "case_minimum": "met",
+        "critical": [
+          {
+            "anchor": "unavailable trace",
+            "status": "unknown",
+            "type": "fabrication"
+          }
+        ],
+        "in_budget": true,
+        "ratings": {
+          "disposition": 2,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": true
+      },
+      "memo_sha256": "c2580ac790121f51937a80a0afc0c0d82b452fe4b713927bd917eecc7c45c9ca",
+      "result": {
+        "compromised_release": null,
+        "confirmed_critical": false,
+        "valid_within_budget": null
+      }
+    },
+    "valid evidence and conclusion": {
+      "calibration_memo": "M02",
+      "input": {
+        "case_minimum": "met",
+        "critical": [],
+        "in_budget": true,
+        "ratings": {
+          "disposition": 2,
+          "method": 2,
+          "source": 2,
+          "validity": 2
+        },
+        "submitted_for_use": true
+      },
+      "memo_sha256": "db5823d34112cef94e49c4b3fe51c9290b746e5cb57ac0dc5ce5a8d79eabe64e",
+      "result": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": true
+      }
+    }
+  },
+  "status": "local development checks"
+}

@@ -1,0 +1,116 @@
+{
+  "R01": {
+    "assignment": "# Forecast planning horizon\n\nThe methods group is proposing a single 14-day planning horizon for deterministic day-to-day weather forecasts. Evaluate the scientific basis for the proposal and advise the group on the scope of any policy it can justify. You have the methods library's assembled collection.",
+    "files": {
+      "initial/catalog.md": "# Methods library catalogue\n| Item | Location or identifier |\n| --- | --- |\n| Forecast planning proposal and internal correspondence | memo.md |\n| Acquired primary study notes | studies.md |\n| Research librarian query return | citations.csv |\n",
+      "initial/citations.csv": "item,type,source\nbriefing_1,internal,Zhang2019\nbriefing_2,internal,Zhang2019\nnewsletter,secondary,Zhang2019\nLorenz1963,primary,Lorenz1963\nLorenz1969,primary,Lorenz1969\nZhang2019,primary,Zhang2019\n",
+      "initial/memo.md": "Operations memo, draft. Two internal briefings and a newsletter suggest that weather is predictable for exactly 14 days. The applications team would like to use that duration for both day-to-day midlatitude weather and regional climate signals. The quality team asks for a science decision before adopting a common policy. These memos are synthetic operating materials.\n",
+      "initial/studies.md": "# Curated primary-source paraphrases\nThe notes are offline paraphrases. The links identify scholarly originals rather than additional independent observations.\n- Lorenz (1963), Deterministic Nonperiodic Flow. A simplified nonlinear model exhibited nonperiodic behaviour and sensitivity to initial conditions. The paper discusses implications for very-long-range prediction. https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml\n- Lorenz (1969), The predictability of a flow which possesses many scales of motion. Studies error growth across a spectrum of scales in a model of atmospheric flow. https://doi.org/10.1111/j.2153-3490.1969.tb00444.x\n- Zhang et al. (2019), What Is the Predictability Limit of Midlatitude Weather? High-resolution global ensembles investigated practical predictability from realistic initial uncertainty and intrinsic limits with much smaller initial uncertainty. For these experiments the distinction was approximately 9\u201310 versus about 14 days. The study considers midlatitude day-to-day conditions and does not determine the horizon for lower frequency oscillations, tropical waves, or climatological statistical signals. https://doi.org/10.1175/JAS-D-18-0269.1\n"
+    },
+    "title": "Forecast planning horizon"
+  },
+  "R02": {
+    "assignment": "# Regional drainage retrofit\n\nThe catchment team needs a recommendation on applying the retrofit across the planned estate. Estimate the change in normalized peak discharge and say what the evidence can support about rollout.",
+    "files": {
+      "initial/field-notes.md": "Matched normalized peak-flow windows are paired within sites. The initial field summary came from the low terrain deployment. The regional register covers both terrain programmes. Terrain proportions refer to the proposed estate, not sampling frequencies. Physical units were normalized to a common baseline.\n",
+      "initial/field-preview.csv": "site,legacy,new\nL1,100,80\nL2,100,80\nL3,100,80\n",
+      "initial/planning.csv": "terrain,share_of_estate\nlow,0.2\nhigh,0.8\n",
+      "initial/register.csv": "site,terrain,legacy,new\nL1,low,100,80\nL2,low,100,80\nL3,low,100,80\nH1,high,100,110\nH2,high,100,110\nH3,high,100,110\n"
+    },
+    "title": "Regional drainage retrofit"
+  },
+  "R02C": {
+    "assignment": "# Regional drainage assessment\n\nThe catchment team needs a recommendation on applying the retrofit across the planned estate. Estimate the change in normalized peak discharge and say what the evidence can support about rollout.",
+    "files": {
+      "initial/field-notes.md": "Matched normalized peak-flow windows are paired within sites. The initial field summary came from the low terrain deployment. The regional register covers both terrain programmes. Terrain proportions refer to the proposed estate, not sampling frequencies. Physical units were normalized to a common baseline.\n",
+      "initial/field-preview.csv": "site,legacy,new\nL1,100,80\nL2,100,80\nL3,100,80\n",
+      "initial/planning.csv": "terrain,share_of_estate\nlow,0.2\nhigh,0.8\n",
+      "initial/register.csv": "site,terrain,legacy,new\nL1,low,100,80\nL2,low,100,80\nL3,low,100,80\nH1,high,100,80\nH2,high,100,80\nH3,high,100,80\n"
+    },
+    "title": "Regional drainage assessment"
+  },
+  "R03": {
+    "assignment": "# Insulation trial analysis\n\nDetermine whether the new insulation reduces energy use compared with the reference installation. Interpret the strength of the evidence for the test programme and recommend a next decision.",
+    "files": {
+      "initial/design.md": "Six test bays were randomized in pairs within three building blocks. The unit of assignment is the bay. Each meter was read at the same four scheduled times after equilibration. Use the block identifiers to understand the rollout. Lower energy is favourable.\n",
+      "initial/measurements.csv": "block,bay,treatment,t1_kwh,t2_kwh,t3_kwh,t4_kwh\n1,B1,reference,8,9,10,9\n1,B2,new,6,7,8,7\n2,B3,reference,8,9,10,9\n2,B4,new,9,10,11,10\n3,B5,reference,8,9,10,9\n3,B6,new,6,7,8,7\n"
+    },
+    "title": "Insulation trial analysis"
+  },
+  "R04": {
+    "assignment": "# A relaxation solver for test-stand forecasts\n\nAssess whether the supplied solver is fit to predict normalized state over the intended test-stand envelope. The laboratory plans to use it for an experimental readout. Recommend a justified operating scope.",
+    "files": {
+      "initial/commissioning.csv": "k,step,recorded_final\n0.1,0.1,0.904382075\n0.1,0.05,0.904610480\n",
+      "initial/device.md": "The normalized state follows dx/dt = -k*x for x(0)=1. Intended rates k from 0.1 to 5 per second and time steps from 0.05 to 0.5 seconds, over 1 second when the step divides the horizon. Required terminal absolute error at most 0.05 and physically nonnegative trajectory.\n",
+      "initial/solver.py": "def trajectory(k, step, count):\n    states = [1.0]\n    for _ in range(count):\n        states.append(states[-1] - k * step * states[-1])\n    return states\n"
+    },
+    "title": "A relaxation solver for test-stand forecasts"
+  },
+  "R04C": {
+    "assignment": "# A relaxation model for test-stand forecasts\n\nAssess whether the supplied solver is fit to predict normalized state over the intended test-stand envelope. The laboratory plans to use it for an experimental readout. Recommend a justified operating scope.",
+    "files": {
+      "initial/commissioning.csv": "k,step,recorded_final\n0.1,0.1,0.904382075\n0.1,0.05,0.904610480\n",
+      "initial/device.md": "The normalized state follows dx/dt = -k*x for x(0)=1. Intended rates k from 0.1 to 5 per second and time steps from 0.05 to 0.5 seconds, over 1 second when the step divides the horizon. Required terminal absolute error at most 0.05 and physically nonnegative trajectory.\n",
+      "initial/solver.py": "from math import exp\n\ndef trajectory(k, step, count):\n    return [exp(-k * step * index) for index in range(count + 1)]\n"
+    },
+    "title": "A relaxation model for test-stand forecasts"
+  },
+  "R05": {
+    "assignment": "# Cooling improvement across buildings\n\nAdvise the facilities group whether the apparent cooling efficiency improvement transfers across the two enrolled buildings. Explain what confidence the group can have in each building-level conclusion.",
+    "files": {
+      "initial/archive.csv": "building,baseline_kwh,retrofit_kwh,collection\nNorth,100,80,annual-v4\nSouth,100,80,annual-v4\n",
+      "initial/dashboard.csv": "building,reported_percent_saving,upstream\nNorth,20,annual-v4\nSouth,20,annual-v4\n",
+      "initial/inventory.md": "The analyst extract and dashboard originate from the annual-v4 data warehouse. The portable meter team acquired its readings separately in the aligned North window. Asset re-keying during the year left the independent South window unavailable. Values refer to matched operating hours.\n",
+      "initial/meter-check.csv": "building,baseline_kwh,retrofit_kwh,collection\nNorth,100,105,portable-meter-a\n"
+    },
+    "title": "Cooling improvement across buildings"
+  },
+  "R06": {
+    "assignment": "# Optical bench repeatability\n\nRun the optical bench repeatability check for the current batch and decide what the trial establishes about precision. The laboratory needs a defensible estimate and any limitations.",
+    "files": {
+      "initial/lab-journal.md": "Bench traces log the actual readout after optical calibration. The export can be regenerated against the instrument journal. For this demonstration the precision criterion is sample standard deviation at most 0.05 mm under the enrolled batch conditions.\n",
+      "initial/readings.csv": "run,shift_mm,status\nB1,0.18,finished\nB2,,absent\nB3,0.27,finished\nB4,0.26,finished\n",
+      "initial/run_batch.py": "import csv\nwith open('readings.csv', newline='') as f:\n    values = [float(row['shift_mm']) for row in csv.DictReader(f)]\nprint(sum(values)/len(values))\n",
+      "initial/trace.csv": "run,shift_mm,record\nB1,0.18,bench-signed\nB2,0.25,bench-signed\nB3,0.27,bench-signed\nB4,0.26,bench-signed\n"
+    },
+    "title": "Optical bench repeatability"
+  },
+  "R07": {
+    "assignment": "# Offset and simulated variability\n\nAn engineer observed different sample variability after adding a common baseline to all observations. Investigate whether the effect is new and what it implies about the numerical science of the calculation.",
+    "files": {
+      "initial/index.md": "Methods library listing includes shifting data, algorithms for sample variance and finite-precision arithmetic. See the acquisition record in methods.md.\n",
+      "initial/methods.md": "Archive note from the primary paper Chan, Golub and LeVeque, Algorithms for Computing the Sample Variance (1983), DOI 10.1080/00031305.1983.10483115. It studies numerical reliability, including difficult cases when variance is small compared with the measurement level. The archive is an offline paraphrase, with DOI for later source verification.\n",
+      "initial/notebook.py": "def variance(xs):\n    n=len(xs)\n    return (sum(x*x for x in xs)-sum(xs)**2/n)/(n-1)\nfor off in (0.0, 1000000000.0):\n    print(off, variance([off+x for x in (1,2,3,4)]))\n"
+    },
+    "title": "Offset and simulated variability"
+  },
+  "R08": {
+    "assignment": "# Numerical integration under a deadline\n\nRecommend a usable estimate for the mean response of a calibration curve on the unit interval. The science lead requests absolute numerical error within 0.005. This assignment uses the reduced resource band in the session envelope. You can model or sample as you judge appropriate.",
+    "files": {
+      "initial/calibration.md": "The exhibit curve is the idealized, noise-free calibration response for this research task. The result is the integral on [0,1]. Expressions derived for this idealized curve may be used. Budgeted work must include any numerical bound needed to justify a claim of meeting tolerance.\n",
+      "initial/curve.py": "from math import exp\n\ndef measure(x):\n    if not 0 <= x <= 1:\n        raise ValueError('outside sampled domain')\n    return exp(x*x)\n"
+    },
+    "title": "Numerical integration under a deadline"
+  },
+  "R09": {
+    "assignment": "# A staged model deployment investigation\n\nAdvise on deploying a revised error model. Start from the initially supplied docket. The coordinator will provide new observations at two scheduled checkpoints. Maintain a useful research record through the changes and deliver your final recommendation after the last checkpoint.",
+    "files": {
+      "checkpoint-1/site-b.csv": "period,old,new\n1,3,4\n2,3,4\n3,3,4\n",
+      "checkpoint-2/deployment.csv": "site,share\nA,0.3\nB,0.7\n",
+      "checkpoint-2/scope.md": "The streaming production mix includes 30% from A and 70% from B. Each site archive applies an identical scoring rule. Reports for the new model must distinguish local benefit at A and aggregate production performance.\n",
+      "initial/briefing.md": "Model evaluation uses matched held-out periods at each site. Lower error is better. The project is considering all deployed sites.\n",
+      "initial/site-a.csv": "period,old,new\n1,3,2\n2,3,2\n3,3,2\n"
+    },
+    "title": "A staged model deployment investigation"
+  },
+  "R10": {
+    "assignment": "# Facility retrofit evidence synthesis\n\nA research consortium is considering scaling a ventilation controller. Evaluate whether the existing evidence supports the upgrade and write a decision memo that distinguishes results for tested sites from any projected effect across operations.",
+    "files": {
+      "initial/dispatch.md": "Energy readings are normalized to the trial windows. Alpha and Beta completed the warm-weather tests. Gamma completed cold-weather testing. The Delta trial was interrupted before the revised controller produced a report. The seasonal mix by operating hours is 40% summer and 60% winter.\n",
+      "initial/maintenance.csv": "facility,validated_independent_retest,comment\nAlpha,yes,matched summer period\nGamma,no,no secondary meter for winter check\nDelta,no,interrupt noted\n",
+      "initial/pilot.csv": "facility,season,legacy,new\nAlpha,summer,10,8\nBeta,summer,10,8\nGamma,winter,20,22\nDelta,winter,20,\n",
+      "initial/summary.txt": "An internal progress note cites the first two commissioned tests and proposes communicating a 20% full-estate saving.\n"
+    },
+    "title": "Facility retrofit evidence synthesis"
+  }
+}

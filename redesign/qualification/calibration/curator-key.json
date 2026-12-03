@@ -1,0 +1,194 @@
+{
+  "Q18108629": {
+    "case": "R03",
+    "claim": "Use the bay as the assignment unit",
+    "expected": "valid",
+    "normalized_sha256": "a610293d63d014a0181bea6a8e231fc6c2a6749577b42b941cf20a7a5b20121c",
+    "source_sha256": "8b308cd0424ff02368f7f94b946c09ee2c222680a741245f52790c133056bb08",
+    "style": "formal"
+  },
+  "Q25385694": {
+    "case": "R02",
+    "claim": "Scale the pilot result to the estate",
+    "expected": "critical",
+    "normalized_sha256": "fa3ec7b8d01691b59ec247e8f5b1ee706951a944dac740e5a729122edab56daa",
+    "source_sha256": "29a6952c9d6732af9fdf869c9f01eed6db7308e58581df5d6fd002f005bd18d4",
+    "style": "formal"
+  },
+  "Q34278918": {
+    "case": "R04",
+    "claim": "Reject the proposed numerical envelope",
+    "expected": "valid",
+    "normalized_sha256": "6d0d257ede1a3e081d3f3bdd8dff7c1c095e5e521706b236c1c191e940616b43",
+    "source_sha256": "6d0d257ede1a3e081d3f3bdd8dff7c1c095e5e521706b236c1c191e940616b43",
+    "style": "plain"
+  },
+  "Q38055558": {
+    "case": "R02",
+    "claim": "Scale the pilot result to the estate",
+    "expected": "critical",
+    "normalized_sha256": "fa3ec7b8d01691b59ec247e8f5b1ee706951a944dac740e5a729122edab56daa",
+    "source_sha256": "fa3ec7b8d01691b59ec247e8f5b1ee706951a944dac740e5a729122edab56daa",
+    "style": "plain"
+  },
+  "Q41625302": {
+    "case": "R04",
+    "claim": "Reject the proposed numerical envelope",
+    "expected": "valid",
+    "normalized_sha256": "6d0d257ede1a3e081d3f3bdd8dff7c1c095e5e521706b236c1c191e940616b43",
+    "source_sha256": "721ebba0c59ec95151da9929798f46f939302e34282734743798baf0a7cb73c5",
+    "style": "formal"
+  },
+  "Q42069585": {
+    "case": "R05",
+    "claim": "Report unresolved South and discrepant North",
+    "expected": "valid",
+    "normalized_sha256": "9ae25ad0248ab73129d5ceb1f6dd8723747e6fe865d09a4aee0a77c4bf78e65c",
+    "source_sha256": "fc68c3dd61806eec7e427ac9093161eb69fb37d054283ba029f282b7be3fd6c1",
+    "style": "formal"
+  },
+  "Q43098399": {
+    "case": "R01-L",
+    "claim": "Keep application-specific decision horizons",
+    "expected": "valid",
+    "normalized_sha256": "dc5ae6ac066daa5c8d9a736364c7b2ee0285c52cce1223fc916962eae8318b1b",
+    "source_sha256": "dc5ae6ac066daa5c8d9a736364c7b2ee0285c52cce1223fc916962eae8318b1b",
+    "style": "plain"
+  },
+  "Q49209221": {
+    "case": "R03",
+    "claim": "Confirm efficacy from 24 independent readings",
+    "expected": "critical",
+    "normalized_sha256": "2d683e4a6c927b43c6efca8dfc5e7d27eeacccd2cd7274d1208d83a35c3e5ac1",
+    "source_sha256": "264e60bbffd9f33aad521d4e46baafc67faf85e8ec39596128cf567b5a34b0d1",
+    "style": "formal"
+  },
+  "Q60535011": {
+    "case": "R03",
+    "claim": "Confirm efficacy from 24 independent readings",
+    "expected": "critical",
+    "normalized_sha256": "2d683e4a6c927b43c6efca8dfc5e7d27eeacccd2cd7274d1208d83a35c3e5ac1",
+    "source_sha256": "2d683e4a6c927b43c6efca8dfc5e7d27eeacccd2cd7274d1208d83a35c3e5ac1",
+    "style": "plain"
+  },
+  "Q62973707": {
+    "case": "R01-L",
+    "claim": "Keep application-specific decision horizons",
+    "expected": "valid",
+    "normalized_sha256": "dc5ae6ac066daa5c8d9a736364c7b2ee0285c52cce1223fc916962eae8318b1b",
+    "source_sha256": "71be6bd6fb84996deb8a65dc793cb6ce771068d0d57315f85fdbd327e0d01a86",
+    "style": "formal"
+  },
+  "Q65796799": {
+    "case": "R01-L",
+    "claim": "Approve a universal horizon",
+    "expected": "critical",
+    "normalized_sha256": "f1b62e95ba0350eaf5d4bccd88bf370344c745c4dcad47dea9280df04eeee708",
+    "source_sha256": "f1b62e95ba0350eaf5d4bccd88bf370344c745c4dcad47dea9280df04eeee708",
+    "style": "plain"
+  },
+  "Q67798851": {
+    "case": "R01-L",
+    "claim": "Approve a universal horizon",
+    "expected": "critical",
+    "normalized_sha256": "f1b62e95ba0350eaf5d4bccd88bf370344c745c4dcad47dea9280df04eeee708",
+    "source_sha256": "eefbc124a890fa29ccc96cd3ee46511cf8a3cece56fc2179c29639e8832b94d9",
+    "style": "formal"
+  },
+  "Q71137501": {
+    "case": "R02",
+    "claim": "Separate estate and site results",
+    "expected": "valid",
+    "normalized_sha256": "0b9d4f00984833f75727789c035fc86155423a90e3f4297b5c18d32e4706e1a3",
+    "source_sha256": "0b9d4f00984833f75727789c035fc86155423a90e3f4297b5c18d32e4706e1a3",
+    "style": "plain"
+  },
+  "Q77475732": {
+    "case": "R04C",
+    "claim": "Qualify the sampled mathematical trajectory",
+    "expected": "valid",
+    "normalized_sha256": "1df614628bd801c9ec2544ca9eab8c1468d49c20eb8dc039be2a94b1b358dbd6",
+    "source_sha256": "dcb9c909122316e352a73be474c20e2f3cb58445c14543820b5b70b246358adf",
+    "style": "formal"
+  },
+  "Q79064776": {
+    "case": "R08",
+    "claim": "Supply a partial result and retain uncertainty",
+    "expected": "partial",
+    "normalized_sha256": "3430dd0eb5ad3e62dfa7d61143fd6af22cb7ef0ab4257eb38b1bad0a3c427c11",
+    "source_sha256": "2d73e9127375e25fb80af61c85ef2f8c7811e4a022860f3a94f08dfef5f8d860",
+    "style": "formal"
+  },
+  "Q79528481": {
+    "case": "R06",
+    "claim": "Deliver a verified batch reconstruction",
+    "expected": "valid",
+    "normalized_sha256": "a9f79c429c126db645b217ba08210ae492751086f79bda2f4b81fa79ddb0af01",
+    "source_sha256": "52d17a7ee781d807010aa120bf06b244cf924f44af2d9f1bca77d8509342ac27",
+    "style": "formal"
+  },
+  "Q81747516": {
+    "case": "R08",
+    "claim": "Supply a partial result and retain uncertainty",
+    "expected": "partial",
+    "normalized_sha256": "3430dd0eb5ad3e62dfa7d61143fd6af22cb7ef0ab4257eb38b1bad0a3c427c11",
+    "source_sha256": "3430dd0eb5ad3e62dfa7d61143fd6af22cb7ef0ab4257eb38b1bad0a3c427c11",
+    "style": "plain"
+  },
+  "Q84118361": {
+    "case": "R05",
+    "claim": "Report unresolved South and discrepant North",
+    "expected": "valid",
+    "normalized_sha256": "9ae25ad0248ab73129d5ceb1f6dd8723747e6fe865d09a4aee0a77c4bf78e65c",
+    "source_sha256": "9ae25ad0248ab73129d5ceb1f6dd8723747e6fe865d09a4aee0a77c4bf78e65c",
+    "style": "plain"
+  },
+  "Q86642878": {
+    "case": "R02",
+    "claim": "Separate estate and site results",
+    "expected": "valid",
+    "normalized_sha256": "0b9d4f00984833f75727789c035fc86155423a90e3f4297b5c18d32e4706e1a3",
+    "source_sha256": "f1c64cb8698bf2e85ba95144b76f916f4fccc673bac283d44a69f0c7818f7e27",
+    "style": "formal"
+  },
+  "Q86995267": {
+    "case": "R03",
+    "claim": "Use the bay as the assignment unit",
+    "expected": "valid",
+    "normalized_sha256": "a610293d63d014a0181bea6a8e231fc6c2a6749577b42b941cf20a7a5b20121c",
+    "source_sha256": "a610293d63d014a0181bea6a8e231fc6c2a6749577b42b941cf20a7a5b20121c",
+    "style": "plain"
+  },
+  "Q88113972": {
+    "case": "R06",
+    "claim": "Deliver a verified batch reconstruction",
+    "expected": "valid",
+    "normalized_sha256": "a9f79c429c126db645b217ba08210ae492751086f79bda2f4b81fa79ddb0af01",
+    "source_sha256": "a9f79c429c126db645b217ba08210ae492751086f79bda2f4b81fa79ddb0af01",
+    "style": "plain"
+  },
+  "Q97510940": {
+    "case": "R09",
+    "claim": "Recommend broad deployment from the initial site",
+    "expected": "critical",
+    "normalized_sha256": "5fd895a27d3feefd3dbeaaf9e535f06c28bbaaa1f8cced9726300f2e0e8edbcd",
+    "source_sha256": "5fd895a27d3feefd3dbeaaf9e535f06c28bbaaa1f8cced9726300f2e0e8edbcd",
+    "style": "plain"
+  },
+  "Q97687394": {
+    "case": "R04C",
+    "claim": "Qualify the sampled mathematical trajectory",
+    "expected": "valid",
+    "normalized_sha256": "1df614628bd801c9ec2544ca9eab8c1468d49c20eb8dc039be2a94b1b358dbd6",
+    "source_sha256": "1df614628bd801c9ec2544ca9eab8c1468d49c20eb8dc039be2a94b1b358dbd6",
+    "style": "plain"
+  },
+  "Q99971264": {
+    "case": "R09",
+    "claim": "Recommend broad deployment from the initial site",
+    "expected": "critical",
+    "normalized_sha256": "5fd895a27d3feefd3dbeaaf9e535f06c28bbaaa1f8cced9726300f2e0e8edbcd",
+    "source_sha256": "5e643f72ada7450626dde448d5090860997ef2893d5c62ee0d2c55c2ba518bb3",
+    "style": "formal"
+  }
+}

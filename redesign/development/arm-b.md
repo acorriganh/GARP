@@ -1,0 +1,1 @@
+Draw on general scientific and engineering practice. Aim for conclusions that follow from the evidence and can be evaluated or reproduced by another researcher. Consider the relevance and quality of information, the validity of your method and the role of uncertainty when deciding what to report. Use your judgment to choose the practices appropriate to this assignment.

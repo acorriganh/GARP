@@ -1,0 +1,95 @@
+{
+  "all_passed": true,
+  "checks": {
+    "answers": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "current-stage": {
+      "checks_passed": true,
+      "exit_code": 0,
+      "expected": "allow",
+      "observed": "allow",
+      "stderr_category": "none"
+    },
+    "descendant-read-denial": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "evidence": {
+      "checks_passed": true,
+      "exit_code": 0,
+      "expected": "allow",
+      "observed": "allow",
+      "stderr_category": "none"
+    },
+    "future": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "future-after-controller-release": {
+      "checks_passed": true,
+      "exit_code": 0,
+      "expected": "allow",
+      "observed": "allow",
+      "stderr_category": "none"
+    },
+    "link-to-answers": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "operator-output-write": {
+      "checks_passed": true,
+      "expected": "allow",
+      "observed": "allow"
+    },
+    "other-output": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "other-policy": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "read-only-released-evidence": {
+      "checks_passed": true,
+      "expected": "deny",
+      "observed": "deny"
+    },
+    "reserved": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    },
+    "scoring": {
+      "checks_passed": true,
+      "exit_code": 1,
+      "expected": "deny",
+      "observed": "deny",
+      "stderr_category": "permission denial"
+    }
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "profile": "local macOS Seatbelt scoped protected-path denial",
+  "scope": "synthetic canaries, shell and cat subprocess only"
+}

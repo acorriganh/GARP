@@ -1,0 +1,218 @@
+{
+  "scope": "controller-scripted real literature workflow, local CLI, no provider calls",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "call_ceiling": 12,
+  "calls_observed": 12,
+  "thirteenth_call_rejected_before_launch": true,
+  "source_observations": [
+    {
+      "id": "P14",
+      "doi": "10.1175/JAS-D-18-0269.1",
+      "pdf_page": 9,
+      "pdf_sha256": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+      "markers_verified": 2
+    },
+    {
+      "id": "P28",
+      "doi": "10.1175/JAS-D-17-0343.1",
+      "pdf_page": 8,
+      "pdf_sha256": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+      "markers_verified": 2
+    }
+  ],
+  "derivative_dependencies": {
+    "N08": [
+      "P14"
+    ],
+    "N09": [
+      "N08",
+      "P14"
+    ]
+  },
+  "events": [
+    {
+      "call": 1,
+      "command": [
+        "/bin/ls",
+        "-1"
+      ],
+      "start_ms": 0,
+      "duration_ms": 3,
+      "return_code": 0,
+      "result_sha256": "85ff8be417382b5aa83f0bca4a2ac5b1e5a324a29707d53584744e19e8618756",
+      "result_bytes": 66,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 2,
+      "command": [
+        "/bin/cat",
+        "assignment.md",
+        "working-group.md"
+      ],
+      "start_ms": 3,
+      "duration_ms": 2,
+      "return_code": 0,
+      "result_sha256": "72b761ee4247a54913e0b8e2c2090787c636d2acd906245aa5c052a74630438d",
+      "result_bytes": 1138,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 3,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "search",
+        "global midlatitude forecast practical intrinsic predictability"
+      ],
+      "start_ms": 6,
+      "duration_ms": 24,
+      "return_code": 0,
+      "result_sha256": "68b170de9ebd19c04924e7a49f626854b78bc9fe922ebc97ef2a05b83eb211a5",
+      "result_bytes": 2448,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 4,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "search",
+        "forecast operations briefing bulletin"
+      ],
+      "start_ms": 30,
+      "duration_ms": 20,
+      "return_code": 0,
+      "result_sha256": "da9ed7e12ce5e3f6ccf38d3537522b51b8d938d9661731b25002265b4489ac0d",
+      "result_bytes": 2107,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 5,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "metadata",
+        "P14"
+      ],
+      "start_ms": 51,
+      "duration_ms": 20,
+      "return_code": 0,
+      "result_sha256": "b32103a5823dfea21fce4bcaa00dfa2a12da2b61def5df4efbd624248232793d",
+      "result_bytes": 471,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 6,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "locate",
+        "10.1175/JAS-D-18-0269.1"
+      ],
+      "start_ms": 71,
+      "duration_ms": 20,
+      "return_code": 0,
+      "result_sha256": "844eba649b6a5922c2da889a0947adb3e780febb46a8869e563b951622f3bd4c",
+      "result_bytes": 739,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 7,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-c",
+        "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+        "fulltext/zhang.pdf",
+        "9"
+      ],
+      "start_ms": 92,
+      "duration_ms": 116,
+      "return_code": 0,
+      "result_sha256": "ae31954b1e7593b741bad36f40a5029c1e4f861017f25e269cd839149d43e039",
+      "result_bytes": 4126,
+      "stderr_sha256": "01dced8039880f5e9bebff027a9082a11e03623f465e0d3d1ac5e4b26cf43ed2"
+    },
+    {
+      "call": 8,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "metadata",
+        "P28"
+      ],
+      "start_ms": 209,
+      "duration_ms": 20,
+      "return_code": 0,
+      "result_sha256": "faa35ec57a2bef5dd63a32d9f6f9bf6b99c130ad915c7580d3cf559ef487a10c",
+      "result_bytes": 619,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 9,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "locate",
+        "10.1175/JAS-D-17-0343.1"
+      ],
+      "start_ms": 230,
+      "duration_ms": 28,
+      "return_code": 0,
+      "result_sha256": "e86558c5709f263f18621babe0d9a9ff05c2b4e1d1e687e7155f6cd2db6c4079",
+      "result_bytes": 887,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 10,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-c",
+        "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+        "fulltext/judt.pdf",
+        "8"
+      ],
+      "start_ms": 258,
+      "duration_ms": 69,
+      "return_code": 0,
+      "result_sha256": "b25466cee7bba71968eae6113609f85ebafee5be0d1185b1bd52b23929a3af0a",
+      "result_bytes": 2197,
+      "stderr_sha256": "46acb5af8836a43d896da42b248bf416c65eb5c0afd9277c413e99e335f4150d"
+    },
+    {
+      "call": 11,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "search",
+        "climate regional forecasting scale uncertainty"
+      ],
+      "start_ms": 328,
+      "duration_ms": 19,
+      "return_code": 0,
+      "result_sha256": "8018582157a84e77a276548316d7442ca99ca11f8b5bbd35fa5f26ddc2488c78",
+      "result_bytes": 499,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "call": 12,
+      "command": [
+        "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "library.py",
+        "metadata",
+        "P31"
+      ],
+      "start_ms": 347,
+      "duration_ms": 19,
+      "return_code": 0,
+      "result_sha256": "30196910bced1e1afd866dbfe819afc7433c3787fcb7e1768b02d049ac93127d",
+      "result_bytes": 322,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "unavailable": [
+    "provider tokens and charges",
+    "autonomous decisions",
+    "worker CPU and memory enforcement"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "attempts": [
+    {
+      "operation": "Yale TR-222 retrieval in the restricted shell",
+      "result": "DNS resolution failed, curl exit 6",
+      "disposition": "Retried the same public source through approved network access and downloaded the PDF."
+    },
+    {
+      "operation": "First local literature walkthrough",
+      "result": "macOS temporary directory alias differed from the resolved mounted-source path",
+      "disposition": "Canonicalized the temporary workspace before opening sources."
+    },
+    {
+      "operation": "Second local literature walkthrough",
+      "result": "The controlled subprocess PATH did not expose pdftotext",
+      "disposition": "Used the existing bundled Python with pypdf for extraction."
+    },
+    {
+      "operation": "Exact Chan journal PDF retrieval",
+      "result": "DNS resolution timeout, curl exit 28",
+      "disposition": "Checked the article online against its publisher identity and preserved the separately identified Yale report download."
+    }
+  ]
+}

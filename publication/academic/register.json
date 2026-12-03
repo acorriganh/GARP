@@ -1,0 +1,54 @@
+{
+  "register": "CHI academic research publications",
+  "entries": [
+    {
+      "article_id": "CHI-GARP-RA-001",
+      "title": "The Effect of Structured Scientific Governance on Autonomous AI Research",
+      "abstract": "Prospective matched study of unassisted and GARP-assisted autonomous scientific research, with validity and critical compromise assessed separately. Comparative results are pending.",
+      "programme": "GARP Institute",
+      "institution": "Corrigan-Heyes Institute",
+      "authors": [],
+      "contributors": [],
+      "author_status": "authorship and contributor roles unresolved",
+      "revision": "0.3",
+      "draft_date": "2026-12-02",
+      "publication_date": null,
+      "scientific_review": "study and full manuscript review pending",
+      "release_status": "internal methods draft",
+      "peer_review": "not submitted",
+      "citation": "Corrigan-Heyes Institute / GARP Institute. CHI-GARP-RA-001, revision 0.3, internal methods draft with operational case study, 2 December 2026.",
+      "permanent_url": null,
+      "evidence_releases": [],
+      "software_releases": [],
+      "corrections": [],
+      "revision_history": [
+        {
+          "revision": "0.1",
+          "date": "2026-12-02",
+          "change": "Registered prospective manuscript and reusable review editions."
+        },
+        {
+          "revision": "0.2",
+          "date": "2026-12-02",
+          "change": "Expanded the verified scientific background and specified the role of the feasibility cohort."
+        },
+        {
+          "revision": "0.3",
+          "date": "2026-12-02",
+          "change": "Added an uncontrolled operational case reconstruction and theoretical figure. Registered a separate future research question."
+        }
+      ]
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "CHI-GARP-RQ-002",
+      "article_id": "CHI-GARP-RA-001",
+      "registered_date": "2026-12-02",
+      "question": "Which governance intensity maximizes valid scientific productivity within an acceptable scientific risk constraint, and how does that vary by task, model and consequences of error?",
+      "status": "prospective, untested, separate from the current feasibility study",
+      "protocol_note": "See the governance-burden supplement for prospective design considerations.",
+      "source": "supplements/governance-burden.md"
+    }
+  ]
+}

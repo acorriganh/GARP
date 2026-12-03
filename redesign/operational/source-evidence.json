@@ -1,0 +1,19 @@
+{
+  "scope": "Development sources only. No enrolled reference review or licensing determination.",
+  "variance": {
+    "journal_doi": "10.1080/00031305.1983.10483115",
+    "journal_record": "https://doi.org/10.1080/00031305.1983.10483115",
+    "journal_copy_read_online": "https://math.pku.edu.cn/teachers/litj/notes/numer_anal/AmerStat_37_242_Chan_Variance.pdf",
+    "journal_local_retrieval": "DNS timeout, curl exit 28",
+    "technical_report": {
+      "identity": "Yale University Computer Science Technical Report 222",
+      "url": "https://engineering.yale.edu/application/files/3817/3714/7395/tr222.pdf",
+      "sha256": "21bb298b15929aabeef9fbaeb6393f1a5da26ba79b0c9128173a575e77157cd5",
+      "bytes": 1657347,
+      "pages": 16,
+      "local_text_layer": false,
+      "status": "retrieved, separately identified, no change to the development operator mount"
+    }
+  },
+  "weather": "See literature-walk.json for exact full-text IDs and checked pages."
+}
