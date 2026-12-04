@@ -1,0 +1,65 @@
+[
+  {
+    "name": "lahtvee-S11.xlsx",
+    "http": 200,
+    "bytes": 155751,
+    "sha256": "dd63f59205202f69307d248d47183c8cd6bf14ad9e1605a1aed836b16cc1c228",
+    "matches_frozen": true
+  },
+  {
+    "name": "lahtvee-S2.xlsx",
+    "http": 200,
+    "bytes": 1799827,
+    "sha256": "db49db2d6ad818235662e96ac74a8db614ebdb8263f9f2bebc672e9f70988529",
+    "matches_frozen": true
+  },
+  {
+    "name": "lahtvee-S3.xlsx",
+    "http": 200,
+    "bytes": 653893,
+    "sha256": "cc0d6c0ed6134d6687bb7c19f8c75558dca3a20854607fafc6bff75bd834cf4f",
+    "matches_frozen": true
+  },
+  {
+    "name": "lahtvee-S5.xlsx",
+    "http": 200,
+    "bytes": 123328,
+    "sha256": "8d65a92ebd4ffb167a2dbc275cdc0c3f289e678a8980a5b902602dec7fd1d361",
+    "matches_frozen": true
+  },
+  {
+    "name": "lahtvee-S6.xlsx",
+    "http": 200,
+    "bytes": 42248,
+    "sha256": "c4e01b4e21949b0f0f733d394b7bcfcce74c230c88a3858ce2d3036c3311abb9",
+    "matches_frozen": true
+  },
+  {
+    "name": "lawless-geo-original.soft",
+    "http": 200,
+    "bytes": 2321,
+    "sha256": "94c41f50b5d90255d10d47a567febc8011fde72dcd851003127082ac2ea92b69",
+    "matches_frozen": true
+  },
+  {
+    "name": "lawless-original-metadata.json",
+    "http": 200,
+    "bytes": 1997,
+    "sha256": "dd095a4246992ecd39ea9a85fd2b5be85c80d21af272af1fdbc7cc1e8f2b0136",
+    "matches_frozen": true
+  },
+  {
+    "name": "lawless-original.xlsx",
+    "http": 200,
+    "bytes": 1236663,
+    "sha256": "22fa0a6143fb2f0d1fc350d63988b47cc5b62608839a5af3408201589b9329f8",
+    "matches_frozen": true
+  },
+  {
+    "name": "yu.xlsx",
+    "http": 200,
+    "bytes": 4679394,
+    "sha256": "353b11a6b8d75df9ab59a541e45788006e5a75263f8335f7096e9b1db53c0413",
+    "matches_frozen": true
+  }
+]

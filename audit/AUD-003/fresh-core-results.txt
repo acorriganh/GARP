@@ -1,0 +1,7 @@
+obstruction-1 infeasible 17491
+obstruction-2 infeasible 641863
+obstruction-3 infeasible 65077
+obstruction-4 infeasible 94419
+obstruction-5 infeasible 464713
+obstruction-6 infeasible 9133
+obstruction-7 infeasible 65029

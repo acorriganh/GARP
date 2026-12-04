@@ -1,0 +1,7 @@
+eligible.tsv byte-identical
+eligibility.tsv byte-identical
+eligibility.json byte-identical
+residuals.tsv byte-identical
+results.json byte-identical
+resampling.json byte-identical
+transfer-intervals.json byte-identical

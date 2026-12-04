@@ -13,6 +13,7 @@ a:focus-visible{outline:2px solid #6d4f1d;outline-offset:3px}
 nav ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.2rem 1.2rem;padding-left:1.2rem}
 p{margin:.65rem 0}.abstract{border:1px solid #d5c7ac;padding:0 1.2rem 1.1rem;background:#fffdf6}
 figure{margin:1rem 0}table{width:100%;border-collapse:collapse;background:#fffdf6}
+.table-scroll{overflow-x:auto}
 .concept svg{display:block;width:100%;max-width:38rem;height:auto;margin:.5rem auto;background:#fffdf6}
 td,th{padding:.45rem .6rem;border-bottom:1px solid #ded5c3;text-align:left;vertical-align:top}
 th{background:#142a47;color:#fffdf6}

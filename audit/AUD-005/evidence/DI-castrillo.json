@@ -1,0 +1,113 @@
+{
+  "jbiol54-S1.zip": {
+    "files": 28,
+    "xls": [],
+    "targeted": {}
+  },
+  "jbiol54-S2.zip": {
+    "files": 30,
+    "xls": [
+      "Table S1 SGOliver.xls",
+      "Table S10 SGOliver.xls",
+      "Table S11 SGOliver.xls",
+      "Table S12 SGOliver.xls",
+      "Table S13 SGOliver.xls",
+      "Table S14 SGOliver.xls",
+      "Table S15 SGOliver.XLS",
+      "Table S16 SGOliver.XLS",
+      "Table S17 SGOliver.XLS",
+      "Table S18 SGOliver.xls",
+      "Table S19 SGOliver.xls",
+      "Table S2 SGOliver.xls",
+      "Table S20 SGOliver.xls",
+      "Table S21 SGOliver.xls",
+      "Table S22 SGOliver.xls",
+      "Table S23 SGOliver.xls",
+      "Table S24 SGOliver.xls",
+      "Table S25 SGOliver.xls",
+      "Table S26 SGOliver.xls",
+      "Table S27 SGOliver.xls",
+      "Table S28 SGOliver.xls",
+      "Table S29 SGOliver.xls",
+      "Table S3 SGOliver.xls",
+      "Table S4 SGOliver.xls",
+      "Table S5 SGOliver.xls",
+      "Table S6 SGOliver.xls",
+      "Table S7 SGOliver.xls",
+      "Table S9 SGOliver.xls"
+    ],
+    "targeted": {
+      "Table S1 SGOliver.xls": {
+        "sheet": "Transcr. 0.2 vs. 0.1 C",
+        "headers": [
+          "Probeset",
+          "Gene Ontology Biological Process",
+          "Representative Public ID",
+          "Gene Symbol",
+          "fold",
+          "p-valueCyberT",
+          "q-value"
+        ],
+        "legend": []
+      },
+      "Table S18 SGOliver.xls": {
+        "sheet": "Proteome 0.2 vs 0.1 C",
+        "headers": [
+          "ORF",
+          "Gene name",
+          "chromosome",
+          "(C 0.2 / C 0.1 ) p (fold)",
+          "Biol Process"
+        ],
+        "legend": []
+      },
+      "Table S21 SGOliver.xls": {
+        "sheet": "Proteome 0.2 vs 0.1 N",
+        "headers": [
+          "ORF",
+          "Gene name",
+          "chromosome",
+          "(N 0.2 / N 0.1)p (fold)",
+          "Biol Process"
+        ],
+        "legend": []
+      },
+      "Table S22 SGOliver.xls": {
+        "sheet": "Prot ANOVA_Up",
+        "headers": [
+          "ORF",
+          "Gene Name",
+          "a",
+          "M",
+          "pValue",
+          "qValue",
+          "Gene Name",
+          "Chromosome",
+          "Gene Title",
+          "Gene Ontology Biological Process",
+          "Gene Ontology Cellular Component",
+          "Gene Ontology Molecular Function"
+        ],
+        "legend": []
+      },
+      "Table S23 SGOliver.xls": {
+        "sheet": "Prot ANOVA_Down",
+        "headers": [
+          "ORF",
+          "Gene Name",
+          "a",
+          "M",
+          "pValue",
+          "qValue",
+          "Gene name",
+          "Chromosome",
+          "Gene Title",
+          "Gene Ontology Biological Process",
+          "Gene Ontology Cellular Component",
+          "Gene Ontology Molecular Function"
+        ],
+        "legend": []
+      }
+    }
+  }
+}

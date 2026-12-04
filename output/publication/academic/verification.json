@@ -1,0 +1,35 @@
+{
+  "article_id": "CHI-GARP-RA-001",
+  "revision": "0.6",
+  "draft_date": "2026-12-04",
+  "scope": "Internal preview and development baseline verification",
+  "artifacts_sha256": {
+    "output/publication/academic/index.html": "c4c50f740d1f01ee07572f6d29748dfccd2eec3cbd5cc06c7d1c5dffe38d1572",
+    "output/publication/academic/manuscript.json": "92e71197a758baff9b30f389b9f9212c41d412372d4fbd3f90039a9cde63cfa4",
+    "output/publication/academic/template.css": "1567a2d298adb188648ecafcdefd423c49d0bf701cc6e9beb9dfc768561921b0",
+    "output/publication/academic/garp-seal.png": "abc9cd0bdda6d42eef206262125f698df30138712cad19fa2c5e9c1cb13f5d91",
+    "output/publication/academic/reproducibility-review.zip": "3cb73221eb1f4b0c626c266b896dd5f38a8376e8d9608331ae6469156649b7a7",
+    "output/pdf/chi-garp-ra-001-methods-draft.pdf": "e9bad5e5363bf5a95a980a601ccedaafcdfe367c6d83c643d9e6a0b5f34ac3dd"
+  },
+  "records_sha256": {
+    "publication/academic/manuscript.json": "92e71197a758baff9b30f389b9f9212c41d412372d4fbd3f90039a9cde63cfa4",
+    "publication/academic/register.json": "08e1fc53431cbc871f220d1c1f522308c108a290e4ce11c508f657418393140b",
+    "audit/scientific-assurance/historical-findings.md": "fec04eb5208fe55621ea59bb806b2a454fede882c10a8c172ea10148680912f4",
+    "audit/scientific-assurance/director-disposition.md": "b4502b8a21fb60238d04206d4df21289e8e74549b6df9b6a942c0e66e4595f70"
+  },
+  "checks": {
+    "preview_revision_and_authorisation_match_source": true,
+    "html_local_assets_and_fragment_links_resolve": true,
+    "machine_readable_preview_matches_source": true,
+    "pdf_pages_rendered_and_visually_checked": 7,
+    "archive_allowlist_and_member_hashes_verified": 22,
+    "original_finding_ids_and_primary_counts_verified": {
+      "DI": 8,
+      "CV": 2,
+      "ST": 4,
+      "SV": 5,
+      "OR": 6,
+      "total": 25
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "blank": {
+    "reconciled": true,
+    "decisions": {
+      "eligible": 457,
+      "psm_lt_2": 142,
+      "peak_area_missing_nonpositive": 16,
+      "no_indexable_peak_area_accession": 9
+    },
+    "broad_decisions": {
+      "eligible": 457,
+      "psm_lt_2": 142,
+      "peak_area_missing_nonpositive": 16,
+      "protein_accession_missing_or_ambiguous": 9
+    },
+    "annotation_members": 124
+  },
+  "blank_45": {
+    "reconciled": true,
+    "decisions": {
+      "eligible": 451,
+      "psm_lt_2": 152,
+      "peak_area_missing_nonpositive": 12,
+      "no_indexable_peak_area_accession": 9
+    },
+    "broad_decisions": {
+      "eligible": 451,
+      "psm_lt_2": 152,
+      "peak_area_missing_nonpositive": 12,
+      "protein_accession_missing_or_ambiguous": 9
+    },
+    "annotation_members": 126
+  },
+  "blank_pellet": {
+    "reconciled": true,
+    "decisions": {
+      "eligible": 455,
+      "psm_lt_2": 152,
+      "peak_area_missing_nonpositive": 8,
+      "no_indexable_peak_area_accession": 9
+    },
+    "broad_decisions": {
+      "eligible": 455,
+      "psm_lt_2": 152,
+      "peak_area_missing_nonpositive": 8,
+      "protein_accession_missing_or_ambiguous": 9
+    },
+    "annotation_members": 120
+  },
+  "christiano": {
+    "reconciled": true,
+    "decisions": {
+      "eligible": 589,
+      "invalid_group_or_fit": 16,
+      "exact_orf_absent": 19
+    },
+    "broad_decisions": {
+      "eligible": 589,
+      "invalid_group_or_fit": 16,
+      "rate_orf_missing_or_ambiguous": 19
+    },
+    "annotation_members": 134,
+    "yu_n": 520,
+    "failures_nonexclusive": {
+      "positive_rate": 7,
+      "positive_half_life": 7,
+      "single_nonempty_uniprot": 4,
+      "r_squared_minimum": 5
+    }
+  },
+  "martin": {
+    "reconciled": true,
+    "decisions": {
+      "eligible": 332,
+      "missing_or_nonexponential_two_replicate_fit": 280,
+      "exact_orf_absent": 12
+    },
+    "broad_decisions": {
+      "eligible": 332,
+      "missing_or_nonexponential_two_replicate_fit": 280,
+      "rate_orf_missing_or_ambiguous": 12
+    },
+    "annotation_members": 62,
+    "yu_n": 286,
+    "failures_nonexclusive": {
+      "two_exponential_fits": 280,
+      "replicate_adjusted_r_squared_minimum": 65,
+      "positive_pooled_and_replicate_half_lives": 8
+    }
+  }
+}

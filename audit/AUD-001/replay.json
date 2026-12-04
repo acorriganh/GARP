@@ -1,0 +1,80 @@
+{
+  "archive_sha256": "daa9d3cae43b073e34bcbb044ddb19fee915ce9d519454fd64d8a7056b3e4b2e",
+  "environment": {
+    "system": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3"
+  },
+  "runs": [
+    {
+      "stage": "sidon-sweep",
+      "command": [
+        "/usr/bin/time",
+        "-p",
+        "/opt/homebrew/opt/python@3.13/bin/python3.13",
+        "-I",
+        "-B",
+        "experiments/sidon-gaps/search.py",
+        "--max-n",
+        "60"
+      ],
+      "exit_status": 0,
+      "artifact": "evidence/sidon-gaps/pilot-001/results.jsonl",
+      "stdout_bytes": 44893,
+      "stdout_sha256": "df1ab23b3af2e7791634b1a711af222130f8ad85ea3fadad035bd8bd32fe3b92",
+      "matches_archive": true,
+      "stderr": "real 0.19\nuser 0.19\nsys 0.00\n"
+    },
+    {
+      "stage": "sidon-checker",
+      "command": [
+        "/usr/bin/time",
+        "-p",
+        "/opt/homebrew/opt/python@3.13/bin/python3.13",
+        "-I",
+        "-B",
+        "experiments/sidon-gaps/check.py",
+        "evidence/sidon-gaps/pilot-001/results.jsonl"
+      ],
+      "exit_status": 0,
+      "artifact": "evidence/sidon-gaps/pilot-001/verification.json",
+      "stdout_bytes": 130,
+      "stdout_sha256": "0a416c69d91eba43e35d911a1ad42a1f69e189d265dfec0de6f5980924e6657a",
+      "matches_archive": true,
+      "stderr": "real 0.74\nuser 0.73\nsys 0.01\n"
+    },
+    {
+      "stage": "sidon-thresholds",
+      "command": [
+        "/usr/bin/time",
+        "-p",
+        "/opt/homebrew/opt/python@3.13/bin/python3.13",
+        "-I",
+        "-B",
+        "experiments/sidon-gaps/thresholds.py"
+      ],
+      "exit_status": 0,
+      "artifact": "evidence/sidon-gaps/pilot-001/thresholds.json",
+      "stdout_bytes": 16337,
+      "stdout_sha256": "4d6abf4a6a124449f7449c771c330ebb580fa04a56fc4f78e135e9bec18ab173",
+      "matches_archive": true,
+      "stderr": "real 0.68\nuser 0.66\nsys 0.01\n"
+    },
+    {
+      "stage": "diploid",
+      "command": [
+        "/usr/bin/time",
+        "-p",
+        "/opt/homebrew/opt/python@3.13/bin/python3.13",
+        "-I",
+        "-B",
+        "experiments/diploid-density/density.py"
+      ],
+      "exit_status": 0,
+      "artifact": "evidence/diploid-density/pilot-002/results.json",
+      "stdout_bytes": 2208,
+      "stdout_sha256": "09b5e917801f2022970d4130b4e8a8960617bdc998d65592b56d37ca1f3437bc",
+      "matches_archive": true,
+      "stderr": "real 0.12\nuser 0.11\nsys 0.00\n"
+    }
+  ]
+}

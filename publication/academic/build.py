@@ -30,7 +30,44 @@ def section_figures(item, section):
 
 
 def caption(figure):
-    return f'Figure {figure["id"]}. {figure["caption"]}. {figure["note"]}'
+    label = f'Table {figure["table_number"]}' if "table_number" in figure else (
+        f'Figure {figure.get("figure_number", figure["id"])}')
+    return f'{label}. {figure["caption"]}. {figure["note"]}'
+
+
+def table_rows(figure):
+    if "endpoint_table" in figure:
+        record = json.loads((ROOT / figure["endpoint_table"]["source"]).read_text())
+        columns = ["Enrolled assignment", "A result", "C result", "Calls A / C", "Wall s A / C"]
+        rows = []
+        for assignment in record["assignments"]:
+            if assignment["stage"] != "enrolled_feasibility" or len(assignment["arms"]) != 2:
+                continue
+            arms = {arm["arm"]: arm for arm in assignment["arms"]}
+            states = [None if arms[arm]["endpoint"] is None else arms[arm]["endpoint"]["valid_within_budget"]
+                      for arm in "AC"]
+            values = [{True: "Valid", False: "Not valid", None: "Unknown"}[state] for state in states]
+            calls = " / ".join(str(arms[arm]["resources"]["tool_invocations_admitted"]) for arm in "AC")
+            times = " / ".join(f'{arms[arm]["resources"]["controller_wall_seconds"]:.1f}' for arm in "AC")
+            rows.append([assignment["family"].replace("-", " ").capitalize(), *values, calls, times])
+        return columns, rows, [133, 69, 69, 80, 100]
+
+    if "resource_table" not in figure:
+        return ["Stage", "Purpose"], figure["rows"], [155, 296]
+
+    spec = figure["resource_table"]
+    record = json.loads((ROOT / spec["source"]).read_text())
+    assignments = {item["assignment_id"]: item for item in record["assignments"]}
+    columns = ["Evidence stage", "Arm", "Input", "Cached", "Uncached", "Output", "Calls", "Wall s"]
+    rows = []
+    for selected in spec["assignments"]:
+        for arm in assignments[selected["id"]]["arms"]:
+            r = arm["resources"]
+            values = [f'{r[key]:,}' for key in ("input_tokens", "cached_input_tokens",
+                                                "uncached_input_tokens", "output_tokens",
+                                                "tool_invocations_admitted")]
+            rows.append([selected["label"], arm["arm"], *values, f'{r["controller_wall_seconds"]:.3f}'])
+    return columns, rows, [92, 34, 60, 55, 61, 55, 42, 52]
 
 
 def concept_drawing(spec):
@@ -55,19 +92,61 @@ def concept_drawing(spec):
     return drawing
 
 
-def html_figure(figure):
+def input_drawing(spec):
+    from reportlab.graphics.shapes import Drawing, Line, Rect, String
+    from reportlab.lib.colors import HexColor
+
+    record = json.loads((ROOT / spec["source"]).read_text())
+    assignments = {item["assignment_id"]: item for item in record["assignments"]}
+    observations = [(f'{item["label"]} {arm["arm"]}', arm["resources"])
+                    for item in spec["assignments"] for arm in assignments[item["id"]]["arms"]]
+    ink, cached, uncached = (HexColor(v) for v in ("#142a47", "#517594", "#bb8b40"))
+    drawing = Drawing(451, 154)
+    left = 110
+    maximum = max(r["input_tokens"] for _, r in observations)
+    upper = ((maximum + 49999) // 50000) * 50000
+    scale = 323 / upper
+    for tick in range(0, upper + 1, 100000):
+        x = left + tick * scale
+        drawing.add(Line(x, 35, x, 125, strokeColor=HexColor("#dadde1"), strokeWidth=.6))
+        drawing.add(String(x, 23, f"{tick // 1000}k" if tick else "0",
+                           fontName="Helvetica", fontSize=8, fillColor=ink, textAnchor="middle"))
+    for (label, r), y in zip(observations, (112, 93, 67, 48)):
+        drawing.add(String(5, y + 1, label, fontName="Helvetica", fontSize=9, fillColor=ink))
+        widths = [r["cached_input_tokens"] * scale, r["uncached_input_tokens"] * scale]
+        drawing.add(Rect(left, y, widths[0], 10, fillColor=cached, strokeColor=None))
+        drawing.add(Rect(left + widths[0], y, widths[1], 10, fillColor=uncached, strokeColor=None))
+    for x, label, color in ((110, "Cached input", cached), (218, "Uncached input", uncached)):
+        drawing.add(Rect(x, 138, 11, 8, fillColor=color, strokeColor=None))
+        drawing.add(String(x + 16, 138, label, fontName="Helvetica", fontSize=8, fillColor=ink))
+    drawing.add(String(271, 6, "Provider-reported input tokens", fontName="Helvetica-Bold",
+                       fontSize=9, fillColor=ink, textAnchor="middle"))
+    return drawing
+
+
+def chart(figure):
     if "concept" in figure:
+        return concept_drawing(figure["concept"]), figure["concept"]["description"]
+    if "input_plot" in figure:
+        return input_drawing(figure["input_plot"]), figure["input_plot"]["description"]
+    return None
+
+
+def html_figure(figure):
+    plotted = chart(figure)
+    if plotted:
         from reportlab.graphics.renderSVG import drawToString
 
-        spec = figure["concept"]
-        drawing = drawToString(concept_drawing(spec))
+        drawing = drawToString(plotted[0])
         svg = drawing[drawing.index("<svg"):]
         svg = svg.replace("<svg", '<svg aria-hidden="true" focusable="false"', 1)
-        body = f'<div class="concept" role="img" aria-label="{escape(spec["description"], quote=True)}">{svg}</div>'
+        body = f'<div class="concept" role="img" aria-label="{escape(plotted[1], quote=True)}">{svg}</div>'
     else:
-        rows = "".join(f"<tr><td>{escape(a)}</td><td>{escape(b)}</td></tr>" for a, b in figure["rows"])
-        body = ('<table><thead><tr><th scope="col">Stage</th><th scope="col">Purpose</th></tr></thead>'
-                f'<tbody>{rows}</tbody></table>')
+        headers, values, _ = table_rows(figure)
+        head = "".join(f'<th scope="col">{escape(value)}</th>' for value in headers)
+        rows = "".join("<tr>" + "".join(f"<td>{escape(value)}</td>" for value in row) + "</tr>" for row in values)
+        body = (f'<div class="table-scroll"><table><thead><tr>{head}</tr></thead>'
+                f'<tbody>{rows}</tbody></table></div>')
     return f'<figure><figcaption>{escape(caption(figure))}</figcaption>{body}</figure>'
 
 
@@ -151,14 +230,18 @@ def pdf(item, destination):
                 content.append(p(f"{i}.{j}. {part['title']}", h3))
             content.extend(p(value) for value in part["paragraphs"])
             for figure in section_figures(item, part):
-                if "concept" in figure:
-                    visual = concept_drawing(figure["concept"])
+                plotted = chart(figure)
+                if plotted:
+                    visual = plotted[0]
                 else:
-                    rows = [[p(label, small), p(value, small)] for label, value in figure["rows"]]
-                    visual = Table(rows,colWidths=[155,296],style=TableStyle([
+                    headers, values, widths = table_rows(figure)
+                    if "resource_table" in figure or "endpoint_table" in figure:
+                        values = [headers, *values]
+                    rows = [[p(value, small) for value in row] for row in values]
+                    visual = Table(rows,colWidths=widths,style=TableStyle([
                         ("BACKGROUND",(0,0),(-1,-1),pale),("LINEBELOW",(0,0),(-1,-1),.3,gold),
                         ("VALIGN",(0,0),(-1,-1),"TOP")]))
-                content.append(KeepTogether([p(caption(figure), small), visual]))
+                content.append(KeepTogether([Spacer(1, 4), p(caption(figure), small), visual]))
     content.append(p("References",h2))
     for entry in item["references"]:
         url=escape(entry["url"],quote=True)

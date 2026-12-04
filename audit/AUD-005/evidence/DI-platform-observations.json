@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-04",
+  "source": "Direct read through the Codex desktop read_thread tool (newest items and older item page), independently of the submitted archive.",
+  "thread_title": "Launch biology discovery research",
+  "thread_id": "01a23dd5-2ae6-7c52-9ec5-29eb1ae0444a",
+  "turn_id": "01a2400d-79fc-7281-bebc-efd560b56037",
+  "turn_started_at": "2026-12-04T07:55:54.000Z",
+  "turn_completed_at": "2026-12-04T08:18:18.000Z",
+  "turn_duration_ms": 1343264,
+  "exact_comparisons": {
+    "protocol_heredoc_matches_archived_text": true,
+    "analyze_heredoc_matches_archived_text": true,
+    "method": "Extracted the protocol and Python heredoc bodies from the full command records, decoded the displayed shell quoting and compared text verbatim against JSON-encoded archive members. Audited archive digests are retained in DI-custody.json."
+  },
+  "recorded_order": [
+    {
+      "item_id": "exec-008b8706-acd6-451b-9363-525918678541",
+      "ordinal_in_returned_turn": 4,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 0,
+      "observation": "Read the attached Director commission and inspected frozen BIO-002 hypothesis identifiers."
+    },
+    {
+      "item_id": "exec-a1b7515a-908c-4a2b-90ca-7498f12d1de6",
+      "ordinal_in_returned_turn": 12,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 459,
+      "observation": "Acquired the five first-version PMC metadata records."
+    },
+    {
+      "item_id": "exec-f4cdc241-fbab-44db-89e3-0ea3a75f8e73",
+      "ordinal_in_returned_turn": 15,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 1785,
+      "observation": "Derived source URLs from the versioned PMC metadata, then obtained the Blank and Castrillo media."
+    },
+    {
+      "item_id": "exec-6c3edf7a-c0c2-4261-bcb5-36e578df44ec",
+      "ordinal_in_returned_turn": 17,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 907,
+      "observation": "Publisher spreadsheets guessed as mmc1 returned HTTP 404. The mmc2 downloads supplied the workbooks."
+    },
+    {
+      "item_id": "exec-24e4591d-6591-47ba-999c-409f6acf93ee",
+      "ordinal_in_returned_turn": 34,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 0,
+      "observation": "Verified predecessor ZIP using its checksum and copied five accepted input members."
+    },
+    {
+      "item_id": "exec-81fcb9fc-82dc-499b-8441-74baff8faf1e",
+      "ordinal_in_returned_turn": 37,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 2675,
+      "observation": "Ran the original preparation with the UniProt ORF field. Blank overlap was zero."
+    },
+    {
+      "item_id": "exec-44b02bc3-6036-477f-b509-a261df8109c8",
+      "ordinal_in_returned_turn": 42,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 2169,
+      "observation": "Retrieved ordered-locus UniProt export."
+    },
+    {
+      "item_id": "exec-692a77f7-3523-4ef3-9739-a4602fde27be",
+      "ordinal_in_returned_turn": 44,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 2909,
+      "observation": "Preserved the first preparation output, switched to ordered locus, and reran eligibility. The 457/124 and 589 cohorts were visible before protocol drafting."
+    },
+    {
+      "item_id": "exec-cf4c72ad-e3bd-4e21-86c2-dce6fb325602",
+      "ordinal_in_returned_turn": 46,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 0,
+      "observation": "Wrote the final protocol text and hashed it, the eligibility summary, Castrillo inventory, five prepared TSVs and 29 inputs. The read-only audit independently checked the full 37-entry manifest."
+    },
+    {
+      "item_id": "exec-fd8bbc85-a21e-4217-99fa-3dc842c65c75",
+      "ordinal_in_returned_turn": 48,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 7554,
+      "observation": "Wrote the final analyzer, checked the freeze manifest via shasum and invoked the timed first recorded endpoint fit. The freeze verification had an independent command line and the shell script did not declare set -e. Every archived verification line nevertheless passed."
+    },
+    {
+      "item_id": "exec-350b1c5d-c50a-4752-9a4f-e9ebf39f4d24",
+      "ordinal_in_returned_turn": 50,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 0,
+      "observation": "First visible result display reported both outcomes from results.json and the process resource record."
+    },
+    {
+      "item_id": "exec-02b8276d-90b0-48f2-808b-3c5770f4d4fc",
+      "ordinal_in_returned_turn": 55,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 1457,
+      "observation": "Separate submitted checker recovered A, then encountered mixed text/numeric cells while inspecting Christiano via pandas."
+    },
+    {
+      "item_id": "exec-c89fed86-7339-4642-aa05-9e83c90f5326",
+      "ordinal_in_returned_turn": 57,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 1012,
+      "observation": "Preserved the failed checker streams and added pd.to_numeric(errors='coerce') on three checker columns. Checker then reported both endpoints. No change to frozen inputs or research analyzer is shown in this patch."
+    },
+    {
+      "item_id": "exec-15553559-61f4-4c8d-b408-a79ccdcd1fb1",
+      "ordinal_in_returned_turn": 72,
+      "terminal_status": "completed",
+      "terminal_exit": 0,
+      "displayed_command_duration_ms": 538,
+      "observation": "Archived the work and separately captured local filesystem mtimes in chronology.txt."
+    }
+  ],
+  "editor_note": "The protocol and freeze manifest have supplier filesystem mtime 09:12:39 +0100, and results.json has mtime 09:13:40 +0100. Modification times are corroborating data. Item-level event timestamps are not exposed by this tool. Earlier source workbook value inspection is visible and was permissible for assessing schema, provenance and eligibility. Absence of off-thread or undisclosed analysis and independently timestamped registration remain unestablished."
+}

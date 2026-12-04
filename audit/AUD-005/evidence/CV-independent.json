@@ -1,0 +1,501 @@
+{
+  "cohorts": {
+    "blank": {
+      "n": 457,
+      "gene_id_sha256": "ee081a2f77c0169d0ec553598e84804356251f0dddd5d90e4c171df46e8b1b9e",
+      "block_sizes": {
+        "1": 421,
+        "2": 18
+      },
+      "blocks": 439,
+      "tiles": 121,
+      "exclusion_flow": {
+        "protein_accession_missing_or_ambiguous": 9,
+        "rna_missing_nonpositive": 0,
+        "peak_area_missing_nonpositive": 16,
+        "psm_lt_2": 142,
+        "eligible": 457
+      },
+      "annotated_n": 124,
+      "exact_tile_boundary_genes": []
+    },
+    "blank_45": {
+      "n": 451,
+      "gene_id_sha256": "14a75061e3b951122c224b28964224cc4daf753d95bda9eaf9601c25be66670a",
+      "block_sizes": {
+        "1": 419,
+        "2": 16
+      },
+      "blocks": 435,
+      "tiles": 122,
+      "exclusion_flow": {
+        "protein_accession_missing_or_ambiguous": 9,
+        "rna_missing_nonpositive": 0,
+        "peak_area_missing_nonpositive": 12,
+        "psm_lt_2": 152,
+        "eligible": 451
+      },
+      "annotated_n": 126,
+      "exact_tile_boundary_genes": []
+    },
+    "blank_pellet": {
+      "n": 455,
+      "gene_id_sha256": "2749259debae16208034411cd6f2a385df7f141cb8bb39924a8c7098953073e4",
+      "block_sizes": {
+        "1": 421,
+        "2": 17
+      },
+      "blocks": 438,
+      "tiles": 122,
+      "exclusion_flow": {
+        "protein_accession_missing_or_ambiguous": 9,
+        "rna_missing_nonpositive": 0,
+        "peak_area_missing_nonpositive": 8,
+        "psm_lt_2": 152,
+        "eligible": 455
+      },
+      "annotated_n": 120,
+      "exact_tile_boundary_genes": []
+    },
+    "christiano": {
+      "n": 589,
+      "gene_id_sha256": "a7234c07c00e2756c6668392770fe4c1d21b951a847054749e55533f17ae4ce9",
+      "block_sizes": {
+        "1": 553,
+        "2": 18
+      },
+      "blocks": 571,
+      "tiles": 123,
+      "exclusion_flow": {
+        "rate_orf_missing_or_ambiguous": 19,
+        "invalid_group_or_fit": 16,
+        "eligible": 589
+      },
+      "yu_n": 520,
+      "exact_tile_boundary_genes": []
+    },
+    "martin": {
+      "n": 332,
+      "gene_id_sha256": "b955ba9b558301b5a2ad75f89bf3f6903ae8a5d1e4d9d5d6e6deab39a40a0581",
+      "block_sizes": {
+        "1": 322,
+        "2": 5
+      },
+      "blocks": 327,
+      "tiles": 115,
+      "exclusion_flow": {
+        "rate_orf_missing_or_ambiguous": 12,
+        "missing_or_nonexponential_two_replicate_fit": 280,
+        "eligible": 332
+      },
+      "yu_n": 286,
+      "exact_tile_boundary_genes": []
+    }
+  },
+  "primary": {
+    "A": {
+      "n": 457,
+      "blocks": 439,
+      "grouping": "block",
+      "estimate": 1.3394990825808823,
+      "draws": 4000,
+      "seed": 20261209,
+      "level": 0.975,
+      "interval": [
+        0.8609883848583554,
+        1.8121279375102164
+      ],
+      "annotated_n": 124,
+      "peak_area_or_psm_fold_ratio": 2.5306343750954587,
+      "maximum_saved_draw_absolute_difference": 3.0264679651281767e-13
+    },
+    "B": {
+      "n": 589,
+      "blocks": 571,
+      "grouping": "block",
+      "estimate": -0.25249022649137637,
+      "draws": 4000,
+      "seed": 20261210,
+      "level": 0.975,
+      "interval": [
+        -0.3412960400397082,
+        -0.16414961576203152
+      ],
+      "maximum_saved_draw_absolute_difference": 6.106226635438361e-16
+    }
+  },
+  "sensitivity": {
+    "A": {
+      "blank_45_soluble": {
+        "n": 451,
+        "blocks": 435,
+        "grouping": "block",
+        "estimate": 1.0062760049413213,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.5917027549558037,
+          1.4052846252289632
+        ],
+        "annotated_n": 126,
+        "peak_area_or_psm_fold_ratio": 2.008719341929373
+      },
+      "blank_40_pellet": {
+        "n": 455,
+        "blocks": 438,
+        "grouping": "block",
+        "estimate": 1.1998513039077863,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.8446269064666747,
+          1.5544171475593038
+        ],
+        "annotated_n": 120,
+        "peak_area_or_psm_fold_ratio": 2.2971599334756894
+      },
+      "normalized_psm_response": {
+        "n": 457,
+        "blocks": 439,
+        "grouping": "block",
+        "estimate": 0.8664685693568477,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.6325710298124938,
+          1.1279934715940925
+        ],
+        "annotated_n": 124,
+        "peak_area_or_psm_fold_ratio": 1.8231946159965622
+      },
+      "adjust_external_protein_abundance": {
+        "n": 457,
+        "blocks": 439,
+        "grouping": "block",
+        "estimate": 0.8677808988712808,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.5383362537385257,
+          1.2288950753062724
+        ],
+        "annotated_n": 124,
+        "peak_area_or_psm_fold_ratio": 1.8248538167155406
+      },
+      "omit_protein_sd": {
+        "n": 457,
+        "blocks": 439,
+        "grouping": "block",
+        "estimate": 1.5723639688877846,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          1.173250473745904,
+          2.036870258347451
+        ],
+        "annotated_n": 124,
+        "peak_area_or_psm_fold_ratio": 2.973916145715065
+      },
+      "omit_upper_blank_protein_decile": {
+        "n": 411,
+        "blocks": 398,
+        "grouping": "block",
+        "estimate": 1.1712933060559814,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.7747032362328873,
+          1.588400615295265
+        ],
+        "annotated_n": 100,
+        "peak_area_or_psm_fold_ratio": 2.2521349943847455
+      },
+      "omit_amino_metabolism": {
+        "n": 375,
+        "blocks": 362,
+        "grouping": "block",
+        "estimate": 1.400301704440035,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.8751123904758032,
+          1.9683970283881023
+        ],
+        "annotated_n": 57,
+        "peak_area_or_psm_fold_ratio": 2.6395677649760385
+      },
+      "omit_carbohydrate_metabolism": {
+        "n": 425,
+        "blocks": 410,
+        "grouping": "block",
+        "estimate": 1.2473371163306401,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.8152963831100609,
+          1.6982118294285515
+        ],
+        "annotated_n": 97,
+        "peak_area_or_psm_fold_ratio": 2.374028272620736
+      },
+      "omit_lipid_metabolism": {
+        "n": 441,
+        "blocks": 423,
+        "grouping": "block",
+        "estimate": 1.4208359706994655,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.9856479938982685,
+          1.8218412006680955
+        ],
+        "annotated_n": 115,
+        "peak_area_or_psm_fold_ratio": 2.677406085091399
+      },
+      "chromosome_tiles": {
+        "n": 457,
+        "blocks": 121,
+        "grouping": "tile",
+        "estimate": 1.3394990825808823,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.9331797840212213,
+          1.7486729780004435
+        ],
+        "annotated_n": 124,
+        "peak_area_or_psm_fold_ratio": 2.5306343750954587
+      },
+      "common_blank_45_blank": {
+        "n": 433,
+        "blocks": 417,
+        "grouping": "block",
+        "estimate": 1.212308719309969,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.7874848676244849,
+          1.639531359420363
+        ],
+        "annotated_n": 123,
+        "peak_area_or_psm_fold_ratio": 2.3170813867673097
+      },
+      "common_blank_45_blank_45": {
+        "n": 433,
+        "blocks": 417,
+        "grouping": "block",
+        "estimate": 0.9724975558866384,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.562424516877961,
+          1.3346898478270879
+        ],
+        "annotated_n": 123,
+        "peak_area_or_psm_fold_ratio": 1.9622346257127146
+      },
+      "common_blank_pellet_blank": {
+        "n": 424,
+        "blocks": 407,
+        "grouping": "block",
+        "estimate": 1.217198800854954,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.7674482061942434,
+          1.6206354941565837
+        ],
+        "annotated_n": 119,
+        "peak_area_or_psm_fold_ratio": 2.324948566812509
+      },
+      "common_blank_pellet_blank_pellet": {
+        "n": 424,
+        "blocks": 407,
+        "grouping": "block",
+        "estimate": 1.128530021312995,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          0.7344838026552961,
+          1.4531185042346315
+        ],
+        "annotated_n": 119,
+        "peak_area_or_psm_fold_ratio": 2.1863585611569665
+      }
+    },
+    "B": {
+      "christiano_yu": {
+        "n": 520,
+        "blocks": 505,
+        "grouping": "block",
+        "estimate": -0.12258941727170629,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.2115602126161309,
+          -0.03449074169716294
+        ]
+      },
+      "martin_lawless": {
+        "n": 332,
+        "blocks": 327,
+        "grouping": "block",
+        "estimate": -0.1158490237846865,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.23616010142493835,
+          -0.0025473209602902367
+        ]
+      },
+      "martin_yu": {
+        "n": 286,
+        "blocks": 282,
+        "grouping": "block",
+        "estimate": 0.009951058092094915,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.12227967810172366,
+          0.12847712282651613
+        ]
+      },
+      "adjust_external_protein_abundance": {
+        "n": 589,
+        "blocks": 571,
+        "grouping": "block",
+        "estimate": -0.2028818433650328,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.2851402234050804,
+          -0.11591477742391874
+        ]
+      },
+      "omit_upper_lawless_protein_decile": {
+        "n": 530,
+        "blocks": 518,
+        "grouping": "block",
+        "estimate": -0.23363689965935766,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.31852399238278734,
+          -0.1454339326839636
+        ]
+      },
+      "omit_ribosomal_genes": {
+        "n": 564,
+        "blocks": 548,
+        "grouping": "block",
+        "estimate": -0.24997210257920668,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.3290313710821099,
+          -0.1697162897920724
+        ]
+      },
+      "omit_small_molecule_metabolism": {
+        "n": 455,
+        "blocks": 445,
+        "grouping": "block",
+        "estimate": -0.25179385587372827,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.342773105663336,
+          -0.16316612527483115
+        ]
+      },
+      "strict_slope_cv": {
+        "n": 589,
+        "blocks": 571,
+        "grouping": "block",
+        "estimate": -0.25249022649137637,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.328903188606302,
+          -0.16747667558770624
+        ]
+      },
+      "chromosome_tiles": {
+        "n": 589,
+        "blocks": 123,
+        "grouping": "tile",
+        "estimate": -0.25249022649137637,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.3312142670244283,
+          -0.17124241810768762
+        ]
+      },
+      "common_christiano_lawless": {
+        "n": 325,
+        "blocks": 320,
+        "grouping": "block",
+        "estimate": -0.21845833917836546,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.31951596442393504,
+          -0.11185323316080831
+        ]
+      },
+      "common_martin_lawless": {
+        "n": 325,
+        "blocks": 320,
+        "grouping": "block",
+        "estimate": -0.11364760285147193,
+        "draws": 1000,
+        "seed": 20261211,
+        "level": 0.95,
+        "interval": [
+          -0.22225215987357852,
+          -0.0022651138014291405
+        ]
+      }
+    }
+  },
+  "diagnostics": {
+    "strict_slope_cv_maximum": 0.04916479,
+    "strict_slope_cv_excluded": 0,
+    "martin_workbook_avg_differs_from_arithmetic_mean_n": 0,
+    "martin_workbook_avg_max_absolute_arithmetic_mean_difference_h": 0.0,
+    "martin_yu_common_christiano_gene_count": 280
+  },
+  "replication_rules": {
+    "A": true,
+    "B": true
+  },
+  "runtime_seconds": {
+    "wall": 8.202527250003186,
+    "process_cpu": 8.167857
+  }
+}

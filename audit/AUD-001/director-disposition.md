@@ -1,0 +1,40 @@
+# Director disposition and effectiveness review of AUD-001
+
+Corrigan-Heyes Institute · 3 December 2026  
+Status · Accepted for internal scientific use
+
+The Director accepts AUD-001 and its independent verification evidence. The Director accepts IMPOSSIBLE’s principal mathematical and computational findings for internal scientific use, subject to the corrections and limitations in the accepted audit. The original submission and audit are retained as received. This disposition is a subsequent record. [Accepted audit](director-report.md) · [Evidence manifest at acceptance](accepted-evidence.sha256)
+
+## What the first genuine audit established
+
+| Dimension | Observed outcome |
+| --- | --- |
+| Scientific deficiencies independently identified | GARP reconciled the omitted prime 13 in the prose about the valid witness, noticed the withdrawn source and prior work for reserve opportunity O07, and identified a mismatch between the future H02 hypothesis and its decision test. It also found gaps in replay instructions, source locators, priority traceability, run provenance and resource reporting. The audit records eight findings. |
+| Mathematical and computational claims independently verified | A separately authored Boolean solver confirmed both optima through 60 and all 269 recorded bound decisions. GARP checked the 243-case prime obstruction, the positive witnesses and the monotonicity argument. A separate exact computation matched all 50 finite-time cellular-automaton values. All four archived scientific outputs replayed byte-for-byte. [Independent outputs](verification.json) · [Replay evidence](replay.json) |
+| Historical evidence and custody | IMPOSSIBLE retained enough evidence to establish the principal results independently. The operator’s archive and checksums supported byte integrity at intake. Platform observations corroborated part of the chronology. The original run-to-revision binding, completeness of the pre-freeze history and independent dating of the initial handoff remain partly unverified. [Intake record](custody/intake.json) · [Platform observations](platform-observations.json) |
+| Findings that limited acceptance | F01 limits acceptance of the witness description. F02 limits acceptance of the stated O07 rationale for use in a reserve commission. F07 limits claims of priority. F03 limits assertions about historical provenance, and F04 limits claims about actual resource use. F06 limits what a subsequent search could conclude unless its decision scope is clarified. |
+| Findings that left principal scientific acceptance intact | None of F01–F08 changed the verified finite optima or the accepted finite-time control. F05 required one extra stdout capture during replay, and F08 added source-checking friction. Both were adequately resolved for this acceptance by retrospective examination. |
+| Potential research expenditure avoided | F02 identifies a plausible route to avoiding duplicate work on the reserve Singer-class examples. F06 identifies a risk of spending search time on a scope that would not answer the gap-4 question. F04 motivates checking resource instrumentation before a longer run. No cancelled tranche, displaced work or avoided spending was observed or quantified. |
+
+The audit added assurance by independently deriving the same answers and identifying limits to the written claims. The study involved one founding submission, one independent audit, no assigned comparison condition and incomplete resource telemetry. It therefore demonstrates that defensible evidence **can** arise without the full GARP framework in a bounded deterministic investigation. It does not estimate an audit detection rate, a governance effect, or the frequency of defensible evidence across programmes. [Academic case record](../../publication/academic/supplements/aud-001-observational-case.md)
+
+## Eight findings and smallest justified responses
+
+Each classification identifies the smallest response supported by the actual finding. The proposed future practices below are targeted to the claim or operational decision at issue.
+
+| Finding | Primary response | Smallest justified intervention and boundary |
+| --- | --- | --- |
+| **F01 · Witness prose** | Automated deterministic verification | For an exact witness already in a structured file, generate its prime omissions and count from that witness or compare the report against the generated list. Record an erratum in a later account. No new proof or change to the original is required. |
+| **F02 · Withdrawn reserve source** | Preventive scientific guidance | When a key source supports starting or funding a project, read its live version and withdrawal notice and check the cited precedent before treating the question as novel. Defer the existing O07 rationale pending re-scoping. The Sidon decision is independent of O07. |
+| **F03 · Run provenance and handoff** | Minimal contemporaneous evidence capture | Where historical attribution matters for a sustained tranche, retain the exact script or revision, command, status and output identifier with the decisive run, then record one dated checksum receipt at handoff separately from the supplier archive. A later receipt authenticates the received bytes from its own date. An end-to-end transcript would add little to the proof of these optima. |
+| **F04 · Missing peak memory and incomplete cost scope** | Minimal contemporaneous evidence capture | Check that the local timing command can capture elapsed time, CPU, peak RSS and exit status before a resource-capped tranche. Retain the timing record beside the corresponding output. Use provider telemetry only when total provider use is a decision variable. A replay measures its own run. |
+| **F05 · Missing byte comparison in instructions** | Retrospective scientific audit | Capture the checker stdout and compare it with the archived file during replay. Add the missing command when the instructions are revised. Existing evidence sufficed and a mandatory review gate would add little. |
+| **F06 · H02 scope mismatch** | Preventive scientific guidance | Before investing in a search, align the intended gap-4 statement with its feasible and infeasible decision tests and say whether the first point on the plateau is included. This is a one-line scientific clarification for a future decision, with no change to the founding result. |
+| **F07 · Incomplete literature search trail** | Retrospective scientific audit | Keep the priority claim open and perform a focused dated search before making an external claim. Retain only the queries and versioned passages material to that claim. The original already limited its priority claim, so there is no justification for a general literature-tracking gate. |
+| **F08 · Citation metadata and locator** | No additional control | Correct the two references in a later source index during ordinary review. The references resolve to the intended works. No separate audit or release condition is warranted for these slips. |
+
+F01, F02 and F06 support small preventive checks. F03 and F04 support recording facts while they are available where provenance or resources are decision-critical. F05 and F07 can be dealt with at the point of retrospective review. F08 calls for ordinary editing. No finding demonstrates that a technically enforced workflow gate was necessary to establish the founding results. The retrospective audit can resolve the validity of reconstructible mathematical claims, but can only delimit unresolved assertions about the historical run.
+
+## Follow-through
+
+AUD-001 is incorporated as a standalone observational case in the GARP academic programme. Its observation is outside every individual-agent comparative denominator and analysis. The prospective question on assurance across disciplines is registered as CHI-GARP-RQ-004. GARP remains ready to examine IMP-001 independently after a frozen handoff. [Academic register](../../publication/academic/register.json) · [Discipline assurance question](../../publication/academic/supplements/discipline-assurance.md) · [Internal intake readiness](../IMP-001/intake-readiness.md)

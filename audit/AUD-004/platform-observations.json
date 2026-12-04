@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "source": "Direct read of the original IMPOSSIBLE Codex thread, separate from the research-submitted archive",
+  "thread_id": "01a23dd5-2ae6-7c52-9ec5-29eb1ae0444a",
+  "turn_id": "01a23f6c-1ced-7ca2-9f01-e7f7d27a5909",
+  "observations_in_recorded_order": [
+    {
+      "item_id": "exec-c195568e-37a5-4844-87dc-27946d04f23c",
+      "observation": "The original preparation failure was retained. The next command restricts SGD record splitting to newline and skips empty records, then reruns eligibility before the freeze."
+    },
+    {
+      "item_id": "exec-aec2089c-e68d-4647-b81d-a222c1e5206e",
+      "observation": "Wrote the protocol, then hashed the protocol, eligible data and row decisions. All three printed hashes exactly match the frozen pre-analysis.sha256.",
+      "protocol_sha256": "6146ec6d0989cffd6388cd699cf9682aa5578038c5276a355f8dd991ede01a2d"
+    },
+    {
+      "item_id": "exec-3185e0d6-28dc-4df0-90cf-15b3da4e2e24",
+      "observation": "The platform output shows results.json absent and empty stdout and stderr in the early run."
+    },
+    {
+      "item_id": "exec-4ea14c70-6c82-4337-bdef-d3ad00a6d698",
+      "observation": "First recorded model command exited 1 after the three pre-analysis checks passed. The submission retained the NumPy int64 JSON serialization traceback and empty attempt stdout."
+    },
+    {
+      "item_id": "exec-d730c4df-7c89-4d6b-9ac9-99d8733a37ea",
+      "observation": "Platform output shows no results.json and records the checker failing because residuals.tsv was absent."
+    },
+    {
+      "item_id": "exec-dcc26c1e-a3a5-4e96-8594-93a00d49cd0b",
+      "observation": "Preserved the failed analysis streams, cast each permutation exceedance Boolean to an ordinary Python integer and reran the analysis."
+    },
+    {
+      "item_id": "exec-b8bd6782-53b3-44fc-a816-4530db67e15e",
+      "observation": "The displayed file modification times corroborate the event ordering.",
+      "local_mtime_utc_offset": "+01:00",
+      "protocol_and_hash_mtime": "2026-12-04 06:04:49",
+      "failed_analysis_stderr_mtime": "2026-12-04 06:06:27",
+      "results_mtime": "2026-12-04 06:07:23"
+    },
+    {
+      "item_id": "exec-d3db9483-13ae-4187-8e29-2090175086a9",
+      "observation": "Executed the research-side replay comparing seven scientific artifacts."
+    }
+  ],
+  "limits": "Platform command order and returned hashes corroborate the first recorded outcome run. Modification times are supplemental. The records do not establish an independent public preregistration or rule out activity outside the observed thread."
+}

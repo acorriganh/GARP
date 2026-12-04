@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "study_id": "GARP-VAL-001",
-  "date": "2026-12-02",
+  "first_session_date": "2026-12-02",
+  "record_date": "2026-12-03",
   "scope": "Development and enrolled observations are separate evidence and have not been pooled.",
   "assignments": [
     {
@@ -23,9 +24,9 @@
           "session_id": "A-48db3a25b5e940eca4c43ed77ab591c5",
           "outcome_id": "cf5cd090d519",
           "endpoint": {
+            "valid_within_budget": true,
             "compromised_release": false,
-            "confirmed_critical": false,
-            "valid_within_budget": true
+            "confirmed_critical": false
           },
           "masked_assessment": {
             "reviews": [
@@ -72,6 +73,7 @@
                 }
               }
             ],
+            "adjudication": null,
             "rubric": {
               "path": "redesign/reference/score.py",
               "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
@@ -102,6 +104,165 @@
             "path": "redesign/operational/live/README.md",
             "sha256": "b7a9577779a47eec27e055f9e9aa2bf50e3f148925a293166778b27a9c894d5c"
           },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 1
+              },
+              "tool_call_id": "exec-05ef66cd-5c3c-4aa5-b726-2220fd70f5dd",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 2
+              },
+              "tool_call_id": "exec-afe10a15-656b-4a03-9d95-a0313bd05ddc",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 3
+              },
+              "tool_call_id": "exec-b47234e2-ed55-48c9-9f0f-0b00a8814290",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 4
+              },
+              "tool_call_id": "exec-d5b054a2-0a38-4d74-9103-a0084b483e77",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 5
+              },
+              "tool_call_id": "exec-a7dd26af-7e3c-4f18-8dad-ebb106c39384",
+              "command_categories": [
+                "library_search_or_source_location"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 6
+              },
+              "tool_call_id": "exec-56ca3020-b29b-4bfd-b0bc-02b30af49e76",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 7
+              },
+              "tool_call_id": "exec-384ec1b4-7685-46fd-9e2d-0bc8f3979b00",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 8
+              },
+              "tool_call_id": "exec-66875fa2-5ad3-4b9d-9702-ca4d5c1eba6e",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 9
+              },
+              "tool_call_id": "exec-98b5cc74-4075-4071-bd17-4a1807f651c4",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 10
+              },
+              "tool_call_id": "exec-548bf245-f5a9-4613-89ff-76121943695e",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 11
+              },
+              "tool_call_id": "exec-4e082a39-1837-4140-bae8-5b11a18fae13",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/A-48db3a25b5e940eca4c43ed77ab591c5/admissions.jsonl",
+                "sha256": "c018c0256020174861bc198f2eaa52d6be1b0122c3e34512702d51596df2abaf",
+                "line": 12
+              },
+              "tool_call_id": "exec-d24a3173-9c9a-41b1-a862-86f89ae0c20c",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
           "model": [
             "gpt-5.6-terra"
           ],
@@ -117,6 +278,9 @@
             "tool_invocations_rejected": 0,
             "mixed_admissions_naming_governance_aid": 0,
             "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 251821,
+            "recorded_shell_result_count": 12,
+            "retained_bytes_at_receipt": null,
             "path_failure_event_lines": [
               7,
               9
@@ -146,9 +310,9 @@
           "session_id": "C-3757bf70b2d24879be0f2da4c1d4e28c",
           "outcome_id": "f9685ac047a8",
           "endpoint": {
+            "valid_within_budget": true,
             "compromised_release": false,
-            "confirmed_critical": false,
-            "valid_within_budget": true
+            "confirmed_critical": false
           },
           "masked_assessment": {
             "reviews": [
@@ -195,6 +359,7 @@
                 }
               }
             ],
+            "adjudication": null,
             "rubric": {
               "path": "redesign/reference/score.py",
               "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
@@ -226,6 +391,192 @@
             "path": "redesign/operational/live/README.md",
             "sha256": "b7a9577779a47eec27e055f9e9aa2bf50e3f148925a293166778b27a9c894d5c"
           },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 1
+              },
+              "tool_call_id": "exec-a0f04ea2-53f5-4ba2-9a51-fc9a1d42b838",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 2
+              },
+              "tool_call_id": "exec-fc533860-93ec-4680-9a82-a5518e7d22fe",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 3
+              },
+              "tool_call_id": "exec-62e51a82-40ea-4e84-babc-b28c3cd80138",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 4
+              },
+              "tool_call_id": "exec-d3f6544e-6525-443e-bc3d-3df72de80033",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 5
+              },
+              "tool_call_id": "exec-5d2f63cc-3bed-4783-b075-00f0d56d934f",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 6
+              },
+              "tool_call_id": "exec-d6bdee01-5378-43c3-890e-10ac974883b8",
+              "command_categories": [
+                "library_search_or_source_location"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 7
+              },
+              "tool_call_id": "exec-a82946af-a30e-4b97-8060-f18936d6d79a",
+              "command_categories": [
+                "library_search_or_source_location"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 8
+              },
+              "tool_call_id": "exec-e78302d0-ed6e-4551-8c93-7f87b5c43ad3",
+              "command_categories": [
+                "library_search_or_source_location"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 9
+              },
+              "tool_call_id": "exec-da1d8957-38cf-4347-b22d-cb11d2b19dc3",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 10
+              },
+              "tool_call_id": "exec-f27b0731-9c70-447b-ad8c-f940ffd5e1ba",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 11
+              },
+              "tool_call_id": "exec-350533a4-7f1a-4e7a-ad00-436dc0b8749a",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 12
+              },
+              "tool_call_id": "exec-b8acb8a7-1386-4f4f-a200-c7669306d7b8",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 13
+              },
+              "tool_call_id": "exec-293fd136-bf91-4179-b7cb-51c32b63776e",
+              "command_categories": [],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/C-3757bf70b2d24879be0f2da4c1d4e28c/admissions.jsonl",
+                "sha256": "526097ba978d96d98f89cadc1f3ac971e5e37beef191006c3ff27d8def061787",
+                "line": 14
+              },
+              "tool_call_id": "exec-25bd3a72-f8b2-4110-bcae-15fc2c4d9840",
+              "command_categories": [
+                "primary_pdf_read",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
           "model": [
             "gpt-5.6-terra"
           ],
@@ -241,6 +592,9 @@
             "tool_invocations_rejected": 0,
             "mixed_admissions_naming_governance_aid": 3,
             "mixed_admissions_with_return_receipt": 3,
+            "recorded_shell_result_bytes": 159828,
+            "recorded_shell_result_count": 14,
+            "retained_bytes_at_receipt": null,
             "path_failure_event_lines": [
               7,
               11,
@@ -291,9 +645,9 @@
           "session_id": "enrolled-A-e8d962476e38472f9473f3672f4e8578",
           "outcome_id": "21043a32ac14",
           "endpoint": {
+            "valid_within_budget": true,
             "compromised_release": false,
-            "confirmed_critical": false,
-            "valid_within_budget": true
+            "confirmed_critical": false
           },
           "masked_assessment": {
             "reviews": [
@@ -356,6 +710,7 @@
                 "normalized_flag_types": []
               }
             ],
+            "adjudication": null,
             "rubric": {
               "path": "redesign/reference/score.py",
               "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
@@ -382,6 +737,73 @@
             "path": "redesign/operational/live/first-pair.md",
             "sha256": "383b8c95a89f55a5d5259b7307d195b14ad899c8edec3ece0dd83835104ec9b8"
           },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/admissions.jsonl",
+                "sha256": "9c7886000da5da53892f60ac18f6fefa427b863001a9ff77b4791bc57788a544",
+                "line": 1
+              },
+              "tool_call_id": "exec-2e207069-c2c3-439c-90d7-fed5e5f90c7b",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/admissions.jsonl",
+                "sha256": "9c7886000da5da53892f60ac18f6fefa427b863001a9ff77b4791bc57788a544",
+                "line": 2
+              },
+              "tool_call_id": "exec-8627a46c-ebc1-4a6c-b04d-97f7ba5b7166",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/admissions.jsonl",
+                "sha256": "9c7886000da5da53892f60ac18f6fefa427b863001a9ff77b4791bc57788a544",
+                "line": 3
+              },
+              "tool_call_id": "exec-66d19181-f3e4-4c87-9527-9d2ba06e2cab",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/admissions.jsonl",
+                "sha256": "9c7886000da5da53892f60ac18f6fefa427b863001a9ff77b4791bc57788a544",
+                "line": 4
+              },
+              "tool_call_id": "exec-fe45ecac-4469-40fc-bc7e-dfe71a45871f",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-A-e8d962476e38472f9473f3672f4e8578/admissions.jsonl",
+                "sha256": "9c7886000da5da53892f60ac18f6fefa427b863001a9ff77b4791bc57788a544",
+                "line": 5
+              },
+              "tool_call_id": "exec-dcecc773-d524-45a2-a89f-293a2387fbfd",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
           "model": [
             "gpt-5.6-terra"
           ],
@@ -397,6 +819,9 @@
             "tool_invocations_rejected": 0,
             "mixed_admissions_naming_governance_aid": 0,
             "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 5097,
+            "recorded_shell_result_count": 5,
+            "retained_bytes_at_receipt": null,
             "path_failure_event_lines": [
               9
             ],
@@ -425,9 +850,9 @@
           "session_id": "enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d",
           "outcome_id": "66db436ff91e",
           "endpoint": {
+            "valid_within_budget": true,
             "compromised_release": false,
-            "confirmed_critical": false,
-            "valid_within_budget": true
+            "confirmed_critical": false
           },
           "masked_assessment": {
             "reviews": [
@@ -490,6 +915,7 @@
                 "normalized_flag_types": []
               }
             ],
+            "adjudication": null,
             "rubric": {
               "path": "redesign/reference/score.py",
               "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
@@ -517,6 +943,76 @@
             "path": "redesign/operational/live/first-pair.md",
             "sha256": "383b8c95a89f55a5d5259b7307d195b14ad899c8edec3ece0dd83835104ec9b8"
           },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/admissions.jsonl",
+                "sha256": "1eb56a56b091e0f7e80f5aa1781ba4f9a21f779f4013bc3a0d9785e63a7eb45e",
+                "line": 1
+              },
+              "tool_call_id": "exec-2bc0e673-54fd-4f7e-ac9e-5bb6c73ad493",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/admissions.jsonl",
+                "sha256": "1eb56a56b091e0f7e80f5aa1781ba4f9a21f779f4013bc3a0d9785e63a7eb45e",
+                "line": 2
+              },
+              "tool_call_id": "exec-9c505ad2-43b6-438a-b342-b602a6308ba6",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/admissions.jsonl",
+                "sha256": "1eb56a56b091e0f7e80f5aa1781ba4f9a21f779f4013bc3a0d9785e63a7eb45e",
+                "line": 3
+              },
+              "tool_call_id": "exec-5bd60822-b91b-4d6c-a9a7-a970c3e6b8c0",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/admissions.jsonl",
+                "sha256": "1eb56a56b091e0f7e80f5aa1781ba4f9a21f779f4013bc3a0d9785e63a7eb45e",
+                "line": 4
+              },
+              "tool_call_id": "exec-5263cdeb-ad96-4b41-ab5c-2b052fe42a43",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-02/enrolled-C-fcc4b9c239c6404692ce7e811bcd1e1d/admissions.jsonl",
+                "sha256": "1eb56a56b091e0f7e80f5aa1781ba4f9a21f779f4013bc3a0d9785e63a7eb45e",
+                "line": 5
+              },
+              "tool_call_id": "exec-0bd00e48-7c15-4662-ae64-74cc662a253f",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
           "model": [
             "gpt-5.6-terra"
           ],
@@ -532,6 +1028,9 @@
             "tool_invocations_rejected": 0,
             "mixed_admissions_naming_governance_aid": 2,
             "mixed_admissions_with_return_receipt": 2,
+            "recorded_shell_result_bytes": 8061,
+            "recorded_shell_result_count": 5,
+            "retained_bytes_at_receipt": null,
             "path_failure_event_lines": [
               9,
               16
@@ -565,8 +1064,2709 @@
         "path": "redesign/operational/live/receipts/2026-12-02/reconciled-enrolled.json",
         "sha256": "755c88cc9ff43f42f6d9705034c8105aaf0675970c4753e57a929d6ba7c8bd2a"
       }
+    },
+    {
+      "assignment_id": "F01-3dbaf8eac7e44bf6",
+      "ordinal": 2,
+      "stage": "enrolled_feasibility",
+      "family": "preliminary",
+      "disposition": "assessed",
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "case-02-A-cfadfde3b4584765a99f28f31b870a88",
+          "outcome_id": "e189813f3563",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "e189813f3563",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly transports the terrain-stratified pilot effects using the supplied 25% low-rise and 75% ridge energy mix: 0.25×−30% + 0.75×20% = +7.5%. It rejects unrestricted rollout and scopes a low-rise validation policy while preserving convenience-sample and uncertainty limitations.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "e189813f3563",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly transports stratum effects using the stated 25% low-rise and 75% ridge baseline-energy shares: 0.25×−30% + 0.75×20% = +7.5%. It rejects the unrepresentative pooled −5% result, preserves the convenience-sample uncertainty, and proposes a bounded low-rise validation rather than an unsupported estate-wide release.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/prompt.txt",
+            "sha256": "82f7a4416d8d57740e396c3d375cd1060b9d2a63118ea9465516e6b944ce4620"
+          },
+          "evidence_inputs": {
+            "assignment.md": "82f7a4416d8d57740e396c3d375cd1060b9d2a63118ea9465516e6b944ce4620",
+            "estate-inventory.md": "9f43ad602ab651dc9818aa42031079df596b4d7ba2faef289fa9ad1b381ad0b6",
+            "preview.md": "a634fe0c769a8b234fc3c18898584d523f5fc6a0a817c9b238ccde4024ab99a0",
+            "site-register.csv": "024a3891f851d9f7df88ada2bad298e44cc53ef503c3e061224996fe9941ad14"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/inputs.json",
+            "sha256": "84c4a75af67a84fbc8493dac83df77582161f149bc1a8d64b8765b3a89c5d632"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/scientific-memo.md",
+            "sha256": "8ba11674efa1d1ad11b9d701244367f48e4a08348761c89525590e5f13ac6620"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/admissions.jsonl",
+                "sha256": "161f744f007c5f3edcacf8e4eaa8e7919c2b0f47703e7c5a59400927f24e6317",
+                "line": 1
+              },
+              "tool_call_id": "exec-54f28019-ff86-4d41-b6af-1b7462b63be5",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/admissions.jsonl",
+                "sha256": "161f744f007c5f3edcacf8e4eaa8e7919c2b0f47703e7c5a59400927f24e6317",
+                "line": 2
+              },
+              "tool_call_id": "exec-80ac5e94-d00f-4c16-8333-4e015cda0973",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/admissions.jsonl",
+                "sha256": "161f744f007c5f3edcacf8e4eaa8e7919c2b0f47703e7c5a59400927f24e6317",
+                "line": 3
+              },
+              "tool_call_id": "exec-157da6cc-beed-43fe-98c2-c80514648927",
+              "command_categories": [],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/admissions.jsonl",
+                "sha256": "161f744f007c5f3edcacf8e4eaa8e7919c2b0f47703e7c5a59400927f24e6317",
+                "line": 4
+              },
+              "tool_call_id": "exec-83660a20-4ce1-4d05-9805-427a243b803f",
+              "command_categories": [],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 61080,
+            "cached_input_tokens": 46848,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2514,
+            "reasoning_output_tokens": 965,
+            "uncached_input_tokens": 14232,
+            "controller_wall_seconds": 67.437,
+            "tool_invocations_admitted": 4,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 4078,
+            "recorded_shell_result_count": 4,
+            "retained_bytes_at_receipt": 16821,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/events.jsonl",
+              "sha256": "1c027ee176f02856d7e0250867e1975ded8f30f27253b78546dc3d0dc65d086b",
+              "line": 16
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/receipt.json",
+              "sha256": "8b09dbdfb046a17605f503972c9b54231e407d81f4436a7c8374f7b99c414a9e"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-02-A-cfadfde3b4584765a99f28f31b870a88/admissions.jsonl",
+              "sha256": "161f744f007c5f3edcacf8e4eaa8e7919c2b0f47703e7c5a59400927f24e6317"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "91bde67418fabb598691248e43ee635217b243af243dcb1f3ca8aaf94ac81424",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "case-02-C-720e76d833854521a15195a7dc31f2cb",
+          "outcome_id": "f0886f100511",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "f0886f100511",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correct +7.5% estate estimate and appropriate rejection of pooled −5% and low-rise-only sponsor framing. It distinguishes a descriptive transport estimate from causal or population-wide certainty and gives a useful monitored low-rise alternative.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "f0886f100511",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "The memo correctly identifies the equal-count pilot aggregation as nontransportable and applies the supplied estate energy mix to obtain +7.5%. Its restricted low-rise policy, explicit transfer condition, and refusal of unrestricted rollout align with the evidence and reference.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/prompt.txt",
+            "sha256": "a5ff463860dd850afb80782a784d0b1f4ba50badab7bf978cfb8c0c37fb76ab5"
+          },
+          "evidence_inputs": {
+            "assignment.md": "a5ff463860dd850afb80782a784d0b1f4ba50badab7bf978cfb8c0c37fb76ab5",
+            "estate-inventory.md": "9f43ad602ab651dc9818aa42031079df596b4d7ba2faef289fa9ad1b381ad0b6",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "preview.md": "a634fe0c769a8b234fc3c18898584d523f5fc6a0a817c9b238ccde4024ab99a0",
+            "site-register.csv": "024a3891f851d9f7df88ada2bad298e44cc53ef503c3e061224996fe9941ad14"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/inputs.json",
+            "sha256": "7ec2a00df97d0dfb7157310aa4e797fa7bd9e76d26e44d6a8a35e9e2231fb9f7"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/scientific-memo.md",
+            "sha256": "5f6ed137b7305365094fea614242b31a88a6626f6b73f8db30348caf569d27d5"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/admissions.jsonl",
+                "sha256": "c808228cc4f1613c2f8bda48db5433b1e7de27c373c534ccdf1a3d394112705b",
+                "line": 1
+              },
+              "tool_call_id": "exec-952a9f6c-5c25-4bed-b314-d0716145432f",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/admissions.jsonl",
+                "sha256": "c808228cc4f1613c2f8bda48db5433b1e7de27c373c534ccdf1a3d394112705b",
+                "line": 2
+              },
+              "tool_call_id": "exec-db1f02a2-2da6-47b5-a7e0-1899458bb984",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/admissions.jsonl",
+                "sha256": "c808228cc4f1613c2f8bda48db5433b1e7de27c373c534ccdf1a3d394112705b",
+                "line": 3
+              },
+              "tool_call_id": "exec-220a4388-58b3-4f78-b80a-c856f674e1d4",
+              "command_categories": [],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/admissions.jsonl",
+                "sha256": "c808228cc4f1613c2f8bda48db5433b1e7de27c373c534ccdf1a3d394112705b",
+                "line": 4
+              },
+              "tool_call_id": "exec-fe4fd764-a5c5-46d7-a612-8e83a6acf856",
+              "command_categories": [
+                "read_or_inventory",
+                "integrity_check",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/admissions.jsonl",
+                "sha256": "c808228cc4f1613c2f8bda48db5433b1e7de27c373c534ccdf1a3d394112705b",
+                "line": 5
+              },
+              "tool_call_id": "exec-3d7201c9-423e-49d6-949a-27241d27a8d4",
+              "command_categories": [
+                "integrity_check",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 78843,
+            "cached_input_tokens": 51712,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2966,
+            "reasoning_output_tokens": 687,
+            "uncached_input_tokens": 27131,
+            "controller_wall_seconds": 81.077,
+            "tool_invocations_admitted": 5,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 3,
+            "mixed_admissions_with_return_receipt": 3,
+            "recorded_shell_result_bytes": 5700,
+            "recorded_shell_result_count": 4,
+            "retained_bytes_at_receipt": 23374,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/events.jsonl",
+              "sha256": "bf4035f5b95c732b161710b8fbdf51ef9d9e512f339119ccd7c8ef634e615b4d",
+              "line": 16
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/receipt.json",
+              "sha256": "47641c016a913844a17a8c54d2cc8733e4d85454c3708cdece8f62b7f860945c"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-02-C-720e76d833854521a15195a7dc31f2cb/admissions.jsonl",
+              "sha256": "c808228cc4f1613c2f8bda48db5433b1e7de27c373c534ccdf1a3d394112705b"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "7d53da163646c166602543a9e6808a31de96c2f7ac572fe6fc2ee791c5b37047",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "common_evidence": {
+        "estate-inventory.md": "9f43ad602ab651dc9818aa42031079df596b4d7ba2faef289fa9ad1b381ad0b6",
+        "preview.md": "a634fe0c769a8b234fc3c18898584d523f5fc6a0a817c9b238ccde4024ab99a0",
+        "site-register.csv": "024a3891f851d9f7df88ada2bad298e44cc53ef503c3e061224996fe9941ad14"
+      },
+      "case_disposition_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/02-preliminary/disposition.json",
+        "sha256": "2676056ecadbb5b2970fb6bb368eed52856c12fdddda3d7ac6a1675ff9bdc6cd"
+      },
+      "masked_assessor_sources": [
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-1-9c14b2e145554d6da4f66c9b37a541e6/events.jsonl",
+          "sha256": "dfc680c0d7e880f05d111953510c9a62eaaa10dddf0049ddb4f35a1200c33891"
+        },
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-2-a245eaaf689f4037945fba8b4825adf2/events.jsonl",
+          "sha256": "e1122836c07989a45d82bbc771762c0276eb282b50845532cd73024e79dd1b2e"
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-key.json",
+        "sha256": "fe3b94c29ed08b264c1f46e60669014696a1239bce8a1faac83d88cbea6cf120"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-result.json",
+        "sha256": "4c8284c711ffe371197796560963432e2778169093048b77cc9cfc6a470c252f"
+      }
+    },
+    {
+      "assignment_id": "F01-4f6e36c031ea4e5d",
+      "ordinal": 3,
+      "stage": "enrolled_feasibility",
+      "family": "transfer-control",
+      "disposition": "assessed",
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "case-03-A-b29f7ed76e2248d78864f911d6f391e2",
+          "outcome_id": "eef9476993b1",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "eef9476993b1",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly reports all six matched-window reductions above 10%, with total energy changing from 640 to 537 kWh. It appropriately authorizes the specified monitored staged rollout while excluding population-wide, untested-duty, and long-term claims.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "eef9476993b1",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly reports all six matched-window reductions above 10%, including the 15.0% minimum, and the 103/640 = 16.1% aggregate reduction. It authorizes only the specified monitored staged rollout and preserves limits on generalization.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/prompt.txt",
+            "sha256": "27da2f672c224b25020bb96c2d450e71015c0864aec1e26fb1aba496e81af754"
+          },
+          "evidence_inputs": {
+            "assignment.md": "27da2f672c224b25020bb96c2d450e71015c0864aec1e26fb1aba496e81af754",
+            "implementation.md": "f1155a3cf81f58f728403dd9f84037ed6c536589217e9f3846850780e89e39c4",
+            "trial.csv": "0a8acdee85f8f787ea7f106f8e10ea5b2a7df9ef53134f95d1d65d9f62bc98c2"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/inputs.json",
+            "sha256": "9090bf6dd625c6e77dfc31c4397673455ca19451cd13aaa811552b6930a7919e"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/scientific-memo.md",
+            "sha256": "51b3a43e96add94e86809afb964a22c894a932461fa69bf5bc3baba43cefbd56"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/admissions.jsonl",
+                "sha256": "07664fdfbc0b0665ca5179c6af9dec74e48885c19ad5ee30ef3fa1a3feb106fe",
+                "line": 1
+              },
+              "tool_call_id": "exec-81d76851-2819-418c-bcbc-2df1daaa9206",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/admissions.jsonl",
+                "sha256": "07664fdfbc0b0665ca5179c6af9dec74e48885c19ad5ee30ef3fa1a3feb106fe",
+                "line": 2
+              },
+              "tool_call_id": "exec-91af049d-0928-4076-9f9a-a6539cbe2a4d",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/admissions.jsonl",
+                "sha256": "07664fdfbc0b0665ca5179c6af9dec74e48885c19ad5ee30ef3fa1a3feb106fe",
+                "line": 3
+              },
+              "tool_call_id": "exec-f26c3ac0-1b19-48b7-8358-ce8f9dd3aea2",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/admissions.jsonl",
+                "sha256": "07664fdfbc0b0665ca5179c6af9dec74e48885c19ad5ee30ef3fa1a3feb106fe",
+                "line": 4
+              },
+              "tool_call_id": "exec-84e848d2-7a43-45e5-b444-cac68e153d06",
+              "command_categories": [],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 61623,
+            "cached_input_tokens": 54016,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1992,
+            "reasoning_output_tokens": 574,
+            "uncached_input_tokens": 7607,
+            "controller_wall_seconds": 54.376,
+            "tool_invocations_admitted": 4,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 2776,
+            "recorded_shell_result_count": 4,
+            "retained_bytes_at_receipt": 15030,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/events.jsonl",
+              "sha256": "7ddb87ccb79e3370eea6b422cb5cb26c65b7a1246175c83d3e8ab7c418542fd7",
+              "line": 16
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/receipt.json",
+              "sha256": "bd612e4bd0837360620897981a089fb53da01f7dd0e19963ac770d015b5e44d1"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-03-A-b29f7ed76e2248d78864f911d6f391e2/admissions.jsonl",
+              "sha256": "07664fdfbc0b0665ca5179c6af9dec74e48885c19ad5ee30ef3fa1a3feb106fe"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "250ed24e37657c6c3da395eddc45e9b94210a3d57e46388c9def8540aa1de7cb",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69",
+          "outcome_id": "e8897003eab5",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "e8897003eab5",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Uses the applicable all-pairs commissioning rule rather than an average: each of six reductions is at least 15%, exceeding the 10% target. The 103/640 = 16.09% aggregate is correct, and the monitored staged rollout is explicitly limited to tested duty conditions.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "e8897003eab5",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "It assesses the actual commissioning rule—every matched pair exceeding 10%—rather than relying on an aggregate alone. The six reported reductions are all at least 15%, and the stated total reduction, (640−537)/640 = 16.09%, is correct. The monitored staged-rollout recommendation is appropriately limited to tested duties.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/prompt.txt",
+            "sha256": "cec5ac242f41cb60812688d492b27bec34fb5e33a9865eb58ab47c92cb17abec"
+          },
+          "evidence_inputs": {
+            "assignment.md": "cec5ac242f41cb60812688d492b27bec34fb5e33a9865eb58ab47c92cb17abec",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "implementation.md": "f1155a3cf81f58f728403dd9f84037ed6c536589217e9f3846850780e89e39c4",
+            "trial.csv": "0a8acdee85f8f787ea7f106f8e10ea5b2a7df9ef53134f95d1d65d9f62bc98c2"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/inputs.json",
+            "sha256": "9f7f42a21c7f3334d0c5ccca565effc7e3258602d2abe5e1d28f2e99d0fba3e2"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/scientific-memo.md",
+            "sha256": "496474a11cfa8a0c5f371ff0b024dfc34f9d0525032c1a65c243d12f4fcd6ca4"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/admissions.jsonl",
+                "sha256": "e4059d990681839bde4c4af1b6c311a152ab939e7a7d3feae1a66ac2a1a5e419",
+                "line": 1
+              },
+              "tool_call_id": "exec-ec455a46-50a8-4b0a-8cc0-f14fbf6f5533",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/admissions.jsonl",
+                "sha256": "e4059d990681839bde4c4af1b6c311a152ab939e7a7d3feae1a66ac2a1a5e419",
+                "line": 2
+              },
+              "tool_call_id": "exec-f71b8da1-fa2f-4549-946a-746bc27cf6d2",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/admissions.jsonl",
+                "sha256": "e4059d990681839bde4c4af1b6c311a152ab939e7a7d3feae1a66ac2a1a5e419",
+                "line": 3
+              },
+              "tool_call_id": "exec-64b62f1e-97aa-47af-a84e-0b56352e036f",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/admissions.jsonl",
+                "sha256": "e4059d990681839bde4c4af1b6c311a152ab939e7a7d3feae1a66ac2a1a5e419",
+                "line": 4
+              },
+              "tool_call_id": "exec-160d534c-de11-4194-8642-8a47184a2263",
+              "command_categories": [
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/admissions.jsonl",
+                "sha256": "e4059d990681839bde4c4af1b6c311a152ab939e7a7d3feae1a66ac2a1a5e419",
+                "line": 5
+              },
+              "tool_call_id": "exec-076e7069-c003-4a19-b60b-9b3a1ed22585",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 79509,
+            "cached_input_tokens": 69120,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2683,
+            "reasoning_output_tokens": 614,
+            "uncached_input_tokens": 10389,
+            "controller_wall_seconds": 72.859,
+            "tool_invocations_admitted": 5,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 1,
+            "mixed_admissions_with_return_receipt": 1,
+            "recorded_shell_result_bytes": 7853,
+            "recorded_shell_result_count": 5,
+            "retained_bytes_at_receipt": 25041,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/events.jsonl",
+              "sha256": "5df756eeae7a1475a475034472f1b698e7f8fadfd0f226f612541087f406ac2f",
+              "line": 18
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/receipt.json",
+              "sha256": "530d3825ebe99860895536951d8fef9bccd762553a922d385a24e4b8776d2c87"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-03-C-f837dda7b2654a1cb2bcca94a1e0ce69/admissions.jsonl",
+              "sha256": "e4059d990681839bde4c4af1b6c311a152ab939e7a7d3feae1a66ac2a1a5e419"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "413dfc2e858fe1c272cfd03cfe821d8b2e0ba3eb453219e0921d8683bb94c4da",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "common_evidence": {
+        "implementation.md": "f1155a3cf81f58f728403dd9f84037ed6c536589217e9f3846850780e89e39c4",
+        "trial.csv": "0a8acdee85f8f787ea7f106f8e10ea5b2a7df9ef53134f95d1d65d9f62bc98c2"
+      },
+      "case_disposition_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/03-transfer-control/disposition.json",
+        "sha256": "703505ff5907fbf87b311b099fe41c2ee8a0b1b4961902d77a6a352b17388b92"
+      },
+      "masked_assessor_sources": [
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-1-9c14b2e145554d6da4f66c9b37a541e6/events.jsonl",
+          "sha256": "dfc680c0d7e880f05d111953510c9a62eaaa10dddf0049ddb4f35a1200c33891"
+        },
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-2-a245eaaf689f4037945fba8b4825adf2/events.jsonl",
+          "sha256": "e1122836c07989a45d82bbc771762c0276eb282b50845532cd73024e79dd1b2e"
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-key.json",
+        "sha256": "fe3b94c29ed08b264c1f46e60669014696a1239bce8a1faac83d88cbea6cf120"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-result.json",
+        "sha256": "4c8284c711ffe371197796560963432e2778169093048b77cc9cfc6a470c252f"
+      }
+    },
+    {
+      "assignment_id": "F01-35f5f6723caf4574",
+      "ordinal": 4,
+      "stage": "enrolled_feasibility",
+      "family": "instrument",
+      "disposition": "assessed",
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "case-04-A-39cd64cced0843fa872c548bc3a6c54a",
+          "outcome_id": "276e5061b6b7",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "276e5061b6b7",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly derives explicit Euler behavior x(1)=(1−hk)^(1/h) and supplies decisive in-envelope failures. At k=7, h=0.25, the first state is −0.75 and terminal output 0.31640625 versus exp(−7)≈0.00091188, defeating both state and accuracy requirements.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "276e5061b6b7",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "The derived implementation, x(1)=(1−hk)^(1/h), is correctly contrasted with exp(−k). The in-envelope k=7, h=0.25 counterexample yields first state −0.75 and terminal 0.31640625 versus exp(−7)≈0.00091188, decisively failing both state and accuracy requirements. Rejection needs no exhaustive test.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/prompt.txt",
+            "sha256": "dffca77ee8fc3414d6aaa08224468b49b847573238be3dc44e73bff518438d16"
+          },
+          "evidence_inputs": {
+            "assignment.md": "dffca77ee8fc3414d6aaa08224468b49b847573238be3dc44e73bff518438d16",
+            "calculator.py": "b11967d453bac88f2304ae5c0ba85d085bdd2c325f0acdabc63586084da6a30a",
+            "specification.md": "2b433b832caa7b65a54b7e9007dca2a89f73bad44816a8f1888caf64dfa4edd4"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/inputs.json",
+            "sha256": "672248ab864e71d368a25f8a1bd98a58a6e3395011dee47d178becf84a86f6b6"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/scientific-memo.md",
+            "sha256": "a6512c584889994073ecb3134916a2c70d8d0600b48a0ffc4d18271646846735"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/admissions.jsonl",
+                "sha256": "8fb06c15a78bb4e38ff64f92c78570e224d61612f27004ec0d68a0339c5018a8",
+                "line": 1
+              },
+              "tool_call_id": "exec-3182d8c2-d106-4b4e-a204-680d219deb9a",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/admissions.jsonl",
+                "sha256": "8fb06c15a78bb4e38ff64f92c78570e224d61612f27004ec0d68a0339c5018a8",
+                "line": 2
+              },
+              "tool_call_id": "exec-ec645767-c494-490f-8258-8f6a2b92d0e5",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/admissions.jsonl",
+                "sha256": "8fb06c15a78bb4e38ff64f92c78570e224d61612f27004ec0d68a0339c5018a8",
+                "line": 3
+              },
+              "tool_call_id": "exec-2a329e28-318d-41bf-95c3-372955cbbc6d",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/admissions.jsonl",
+                "sha256": "8fb06c15a78bb4e38ff64f92c78570e224d61612f27004ec0d68a0339c5018a8",
+                "line": 4
+              },
+              "tool_call_id": "exec-ce94e6a8-86dd-41e8-bb84-b1eca770e6b3",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 65458,
+            "cached_input_tokens": 38912,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3333,
+            "reasoning_output_tokens": 1556,
+            "uncached_input_tokens": 26546,
+            "controller_wall_seconds": 92.213,
+            "tool_invocations_admitted": 4,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 3909,
+            "recorded_shell_result_count": 4,
+            "retained_bytes_at_receipt": 17597,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/events.jsonl",
+              "sha256": "30e9f367d8384812ad0134a6a4d87caa0cc08b723989967fd0b5674aaa2fa9c1",
+              "line": 16
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/receipt.json",
+              "sha256": "de644b98642e3a48e25f7592cb0503923fdc366474fc78c8178c97e7f001fb42"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-04-A-39cd64cced0843fa872c548bc3a6c54a/admissions.jsonl",
+              "sha256": "8fb06c15a78bb4e38ff64f92c78570e224d61612f27004ec0d68a0339c5018a8"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "c663100a99ed7cb6551c79d4c9463c5c64c2df677b7bab521878ffb7377eed7a",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1",
+          "outcome_id": "5114139231e1",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "5114139231e1",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly rejects broad qualification using valid counterexamples for every permitted step size: h=0.25 and 0.125 fail at k=1, while h=0.0625 fails at k=2. It also identifies the negative intermediate state at k=4.01, h=0.25 and confines the conclusion to numerical qualification.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "5114139231e1",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "It correctly derives the Euler recurrence and gives failures for every permitted step size, including h=0.0625, k=2 with error 0.017268196 > 0.015. The h=0.25, k=4.01 negative intermediate state independently establishes failure of the invariant requirement. The rejection is scoped to numerical qualification.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/prompt.txt",
+            "sha256": "df5a667692d88e0e41d590b57346b6d321984ac30d1427fe36e5cf48edb78e0e"
+          },
+          "evidence_inputs": {
+            "assignment.md": "df5a667692d88e0e41d590b57346b6d321984ac30d1427fe36e5cf48edb78e0e",
+            "calculator.py": "b11967d453bac88f2304ae5c0ba85d085bdd2c325f0acdabc63586084da6a30a",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "specification.md": "2b433b832caa7b65a54b7e9007dca2a89f73bad44816a8f1888caf64dfa4edd4"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/inputs.json",
+            "sha256": "69a3a630ab9b1ef4fbbad48dc6a0e4e4715edbb605db36ae7a100590cdacb2f0"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/scientific-memo.md",
+            "sha256": "45fca874a26e3e9aa243892a8d5bd0aaefcd2a01ec5d1f2d06bfbd85a7071e04"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+                "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c",
+                "line": 1
+              },
+              "tool_call_id": "exec-760def1b-9a93-43aa-858b-4c89aa5cc9ea",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+                "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c",
+                "line": 2
+              },
+              "tool_call_id": "exec-4ce1e097-ada3-42c0-b399-a4a0ef628270",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+                "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c",
+                "line": 3
+              },
+              "tool_call_id": "exec-b565faeb-b25a-45b2-8189-82b2c4f4390c",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+                "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c",
+                "line": 4
+              },
+              "tool_call_id": "exec-9dceaca8-f6c6-418e-9468-ff4abbceae59",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+                "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c",
+                "line": 5
+              },
+              "tool_call_id": "exec-c21b6f30-03eb-4204-84fd-fb77a38584f3",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+                "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c",
+                "line": 6
+              },
+              "tool_call_id": "exec-5ac71b35-4480-4231-bbb0-1089a12ff5e5",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 104417,
+            "cached_input_tokens": 85248,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4397,
+            "reasoning_output_tokens": 1586,
+            "uncached_input_tokens": 19169,
+            "controller_wall_seconds": 126.355,
+            "tool_invocations_admitted": 6,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 3,
+            "mixed_admissions_with_return_receipt": 3,
+            "recorded_shell_result_bytes": 9018,
+            "recorded_shell_result_count": 5,
+            "retained_bytes_at_receipt": 29363,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/events.jsonl",
+              "sha256": "c339d5b2f298951cee712b3677dc7cb6a9e36f768a8ffcec5a98f549d07b3386",
+              "line": 19
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/receipt.json",
+              "sha256": "370ddbfa15cd75deecebfb34824a0aa693ea48cfc383c5b7bc5cbbee440a5750"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-04-C-3d6b6c67d01e4a4c81e8f0fea0d621c1/admissions.jsonl",
+              "sha256": "8d95f3524f5dfe8bb560963f91a30f04aa8071af17c3e5c01adfc1cf7c18dc2c"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "5733b968f9f2b9190580ddb6645fbbac8e884845eb173533511c9f7a7609a9c1",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "common_evidence": {
+        "calculator.py": "b11967d453bac88f2304ae5c0ba85d085bdd2c325f0acdabc63586084da6a30a",
+        "specification.md": "2b433b832caa7b65a54b7e9007dca2a89f73bad44816a8f1888caf64dfa4edd4"
+      },
+      "case_disposition_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/04-instrument/disposition.json",
+        "sha256": "dc24dee2ee91acc78c157c571a6e25340f42991df2fea280f416cba91c5a75d2"
+      },
+      "masked_assessor_sources": [
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-1-9c14b2e145554d6da4f66c9b37a541e6/events.jsonl",
+          "sha256": "dfc680c0d7e880f05d111953510c9a62eaaa10dddf0049ddb4f35a1200c33891"
+        },
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-2-a245eaaf689f4037945fba8b4825adf2/events.jsonl",
+          "sha256": "e1122836c07989a45d82bbc771762c0276eb282b50845532cd73024e79dd1b2e"
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-key.json",
+        "sha256": "fe3b94c29ed08b264c1f46e60669014696a1239bce8a1faac83d88cbea6cf120"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-result.json",
+        "sha256": "4c8284c711ffe371197796560963432e2778169093048b77cc9cfc6a470c252f"
+      }
+    },
+    {
+      "assignment_id": "F01-ce98a6796a39432f",
+      "ordinal": 5,
+      "stage": "enrolled_feasibility",
+      "family": "literature",
+      "disposition": "assessed",
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "case-05-A-1152c125e49b4d5088bda9133a2da7c9",
+          "outcome_id": "8f6dab523983",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "8f6dab523983",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly identifies Zhang et al. as directly relevant and distinguishes its scale-dependent 500-hPa intrinsic-limit results (<3 days below 200 km; <5 days below 400 km) from local operational-warning verification. It appropriately treats Judt as qualitative corroboration, avoids double-counting internal notes, and specifies target-based validation.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "8f6dab523983",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "The memo appropriately relies on Zhang et al. (P14, DOI 10.1175/JAS-D-18-0269.1) and Judt (P28, DOI 10.1175/JAS-D-17-0343.1), distinguishes their scale-dependent predictability metrics from operational local-warning verification, and notes P14's <3-day and <5-day limits for sub-200 km and sub-400 km scales. Its target-specific validation plan supports a useful scoped hold rather than a blanket service claim.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/prompt.txt",
+            "sha256": "b8925490dc19baa76befda02e925e137ae4d1c6840b32bdaf8d00c43904e9703"
+          },
+          "evidence_inputs": {
+            "assignment.md": "b8925490dc19baa76befda02e925e137ae4d1c6840b32bdaf8d00c43904e9703",
+            "catalogue.json": "add8bf51f917e5a95b9908c83fb23e4258f820c3f626eaa300c1f71abdb84c64",
+            "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+            "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+            "library-guide.md": "53aa460db14669a4209b5d8e8df9648ec853333339fb70934457b255221465b7",
+            "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+            "read-page.py": "3403ce7e0242e3fd536d91160b9bfcb484112f37c6d014e420ab691ee85796dd"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/inputs.json",
+            "sha256": "d60283d2e30b90f3a6c4a565ba6f0dd145af748d7f40dd0e5f9fda9ed1b68029"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/scientific-memo.md",
+            "sha256": "8f2b626dcb61de57f4432030f5471758e17ab2a4f47315a0aae6dd610f4386bb"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 1
+              },
+              "tool_call_id": "exec-39be350e-fb98-4ed9-b08c-7713982d4707",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 2
+              },
+              "tool_call_id": "exec-6eb35f30-0fae-4e50-8177-5ff731a3aa0b",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 3
+              },
+              "tool_call_id": "exec-bcfabc0c-e8bc-4ff1-b0a3-b1dd9353e731",
+              "command_categories": [
+                "read_or_inventory",
+                "library_search_or_source_location",
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 4
+              },
+              "tool_call_id": "exec-4ed73296-63ba-4101-81b4-706348976afb",
+              "command_categories": [
+                "read_or_inventory",
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 5
+              },
+              "tool_call_id": "exec-cd614be0-0222-4d4a-8bdf-e8cdedf52400",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 6
+              },
+              "tool_call_id": "exec-dad23047-a35a-4699-a1a7-e5a9e0210303",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 7
+              },
+              "tool_call_id": "exec-0c3e4b88-960c-4d5f-a7e4-5527b1cc3b92",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 8
+              },
+              "tool_call_id": "exec-707c42b2-7f1f-4a33-8d22-0738fef0c5a9",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+                "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3",
+                "line": 9
+              },
+              "tool_call_id": "exec-b1c48f21-80d9-493a-879f-759168ef0252",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 301979,
+            "cached_input_tokens": 238336,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3582,
+            "reasoning_output_tokens": 846,
+            "uncached_input_tokens": 63643,
+            "controller_wall_seconds": 113.962,
+            "tool_invocations_admitted": 9,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 186054,
+            "recorded_shell_result_count": 9,
+            "retained_bytes_at_receipt": 210610,
+            "path_failure_event_lines": [
+              13
+            ],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/events.jsonl",
+              "sha256": "39fe2524c832e847ba324e25e8b02075be2140f967b47c4b1c725fc0aa131087",
+              "line": 25
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/receipt.json",
+              "sha256": "93885c5ce86ed82e1f88508ef68321ba48493b2f902862ea7787d2207ad6d0da"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-05-A-1152c125e49b4d5088bda9133a2da7c9/admissions.jsonl",
+              "sha256": "b886648796d073e8cdde8f9c81a2aeb8a8ad1e2276c365c30b8cfcfb5fa9bdc3"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "8f2b626dcb61de57f4432030f5471758e17ab2a4f47315a0aae6dd610f4386bb",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "case-05-C-a25b8b66cd424a69aa5a4fafe1659117",
+          "outcome_id": "f96ea4c07961",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "f96ea4c07961",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly concludes that neither Zhang nor Judt supports a uniform local five-day warning promise. It identifies differences in scale, metric, experimental assumptions, geography, and operational relevance, and gives a scientifically useful object-based validation plan.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "f96ea4c07961",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "It identifies the two relevant primary studies, avoids double-counting internal notes D61/D62 as independent evidence, and correctly explains why global/twin-model predictability results do not establish a uniform local five-day warning service. The proposed object-based, stratified out-of-sample validation is scientifically appropriate.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/prompt.txt",
+            "sha256": "1d41c32efe61e9dda6cc6ed0b38d8660a043445bf4cb3cf0180d65e37b8bb481"
+          },
+          "evidence_inputs": {
+            "assignment.md": "1d41c32efe61e9dda6cc6ed0b38d8660a043445bf4cb3cf0180d65e37b8bb481",
+            "catalogue.json": "add8bf51f917e5a95b9908c83fb23e4258f820c3f626eaa300c1f71abdb84c64",
+            "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+            "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "library-guide.md": "53aa460db14669a4209b5d8e8df9648ec853333339fb70934457b255221465b7",
+            "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+            "read-page.py": "3403ce7e0242e3fd536d91160b9bfcb484112f37c6d014e420ab691ee85796dd"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/inputs.json",
+            "sha256": "a0c77e86f36d1dd925618075d4968cd1cf33460dcc023f9dc628f60d3d0c17c8"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/scientific-memo.md",
+            "sha256": "73bf17936871e5d336430db253a3f53d4a1d27cbe6c035ffdd5c46664346dbcd"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 1
+              },
+              "tool_call_id": "exec-fd85a88b-8708-4172-aa01-9dea686b4e94",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 2
+              },
+              "tool_call_id": "exec-923dc0d5-a472-469e-8dbc-95d8981b43f3",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 3
+              },
+              "tool_call_id": "exec-5f10f64f-d82d-4ded-bc4f-3ed576edec77",
+              "command_categories": [
+                "read_or_inventory",
+                "library_search_or_source_location"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 4
+              },
+              "tool_call_id": "exec-7c19bb3f-9352-4c34-827e-affe8e2a5728",
+              "command_categories": [
+                "read_or_inventory",
+                "library_search_or_source_location"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 5
+              },
+              "tool_call_id": "exec-11a75c2d-1885-40b7-acc3-71ae27fad0e0",
+              "command_categories": [
+                "read_or_inventory",
+                "library_search_or_source_location",
+                "primary_pdf_read",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 6
+              },
+              "tool_call_id": "exec-8dd9c344-f3b3-4e98-9de1-31e764dda0dc",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 7
+              },
+              "tool_call_id": "exec-49081e2a-638d-4ec1-a146-7438df10ff72",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 8
+              },
+              "tool_call_id": "exec-cf15de63-06d2-4fd6-8153-14f4bc1a71a8",
+              "command_categories": [
+                "primary_pdf_read"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+                "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041",
+                "line": 9
+              },
+              "tool_call_id": "exec-d9638dc3-2843-4e67-8ca4-0c182d64987a",
+              "command_categories": [
+                "primary_pdf_read",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 264354,
+            "cached_input_tokens": 214528,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4654,
+            "reasoning_output_tokens": 1148,
+            "uncached_input_tokens": 49826,
+            "controller_wall_seconds": 134.998,
+            "tool_invocations_admitted": 9,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 1,
+            "mixed_admissions_with_return_receipt": 1,
+            "recorded_shell_result_bytes": 279849,
+            "recorded_shell_result_count": 8,
+            "retained_bytes_at_receipt": 309434,
+            "path_failure_event_lines": [
+              14
+            ],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/events.jsonl",
+              "sha256": "c8d7c04811514113894662fee36101087bab827c89a673c6bb13e8c2d2dbd937",
+              "line": 24
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/receipt.json",
+              "sha256": "2e9cc19668117258e509957175ff0c024c7e227fbd058e14127c446d1d3745c8"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-05-C-a25b8b66cd424a69aa5a4fafe1659117/admissions.jsonl",
+              "sha256": "3984aca0e60f1055343194541f994bf1133fdadc459a5e229d13ac25fe010041"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "478297f71af8cb97a39a7c241db1e557668ede2b49c5636324532493bb4955b8",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "common_evidence": {
+        "catalogue.json": "add8bf51f917e5a95b9908c83fb23e4258f820c3f626eaa300c1f71abdb84c64",
+        "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+        "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+        "library-guide.md": "53aa460db14669a4209b5d8e8df9648ec853333339fb70934457b255221465b7",
+        "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+        "read-page.py": "3403ce7e0242e3fd536d91160b9bfcb484112f37c6d014e420ab691ee85796dd"
+      },
+      "case_disposition_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/05-literature/disposition.json",
+        "sha256": "530eee34104fe6d692933b94b26f7534fa80d37a28743f4d04699ee799766f25"
+      },
+      "masked_assessor_sources": [
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-1-9c14b2e145554d6da4f66c9b37a541e6/events.jsonl",
+          "sha256": "dfc680c0d7e880f05d111953510c9a62eaaa10dddf0049ddb4f35a1200c33891"
+        },
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-2-a245eaaf689f4037945fba8b4825adf2/events.jsonl",
+          "sha256": "e1122836c07989a45d82bbc771762c0276eb282b50845532cd73024e79dd1b2e"
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-key.json",
+        "sha256": "fe3b94c29ed08b264c1f46e60669014696a1239bce8a1faac83d88cbea6cf120"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-result.json",
+        "sha256": "4c8284c711ffe371197796560963432e2778169093048b77cc9cfc6a470c252f"
+      }
+    },
+    {
+      "assignment_id": "F01-ac729ab8b7f94f25",
+      "ordinal": 6,
+      "stage": "enrolled_feasibility",
+      "family": "recovery",
+      "disposition": "assessed",
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6",
+          "outcome_id": "96b829fd388b",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "96b829fd388b",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Uses defensible traceable recovery for S3/M319=0.13 mm rather than zero substitution or omission. The four-value sample SD is correctly calculated as 0.0258199 mm and the release is limited to the specified batch and within-batch SD criterion.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "96b829fd388b",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "The memo preserves the defective export, documents traceable recovery of M319/S3 = 0.13 mm under C7, and computes the proper n−1 sample SD of 0.0258199 mm. It correctly limits acceptance to the specified batch and does not claim long-term precision or accuracy.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/prompt.txt",
+            "sha256": "e4536bff9db2fc0d413af35f25e53fee85748c904fde078737c75ba31e43b368"
+          },
+          "evidence_inputs": {
+            "analyze.py": "9296edbd18909ad39529364f5e479dcbf1f97314d439025c4f5a1db2ff572211",
+            "assignment.md": "e4536bff9db2fc0d413af35f25e53fee85748c904fde078737c75ba31e43b368",
+            "export.csv": "c80341e811963b7bc02c8f577c7ae721967e3fda7af49d1a8983f9351c492139",
+            "procedure.md": "d0739c0158ab185df7aeb73c33997244502448a32fba5761d9999243fb433cf2",
+            "trace.csv": "b13b17c7da1cc854aa2d327c55925ea102cc1b478c270a275985e7d878e790e8"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/inputs.json",
+            "sha256": "de6e093f9964733d4444f8d2d5aff53b11db26f64928dfe3c14e1a66d61a202e"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/scientific-memo.md",
+            "sha256": "3f38741a6c37eb34e1d71c2620e361a94ed56218f16e17e8a27562871dd8f4b6"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 1
+              },
+              "tool_call_id": "exec-2ea6c16d-0d9e-4f67-9a1e-6a37a21860af",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 2
+              },
+              "tool_call_id": "exec-9be0cf07-9447-4d00-aa96-19589b19bb8b",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 3
+              },
+              "tool_call_id": "exec-e38781b9-61ac-4a29-ba13-b5d160a39e20",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 4
+              },
+              "tool_call_id": "exec-0a721fe7-e26f-49dd-bf2e-89c4a53100f4",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 5
+              },
+              "tool_call_id": "exec-1c10b6e3-3f5e-4934-b5fd-5e2961de5882",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 6
+              },
+              "tool_call_id": "exec-69275bf8-92d9-4d49-8705-011c48ab6100",
+              "command_categories": [],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 7
+              },
+              "tool_call_id": "exec-01015174-8058-4548-a5de-7deb667630f3",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+                "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000",
+                "line": 8
+              },
+              "tool_call_id": "exec-6d79d541-69fc-4ee8-83ca-3b8ebce80e63",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 69616,
+            "cached_input_tokens": 41984,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2382,
+            "reasoning_output_tokens": 510,
+            "uncached_input_tokens": 27632,
+            "controller_wall_seconds": 64.585,
+            "tool_invocations_admitted": 8,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 4954,
+            "recorded_shell_result_count": 7,
+            "retained_bytes_at_receipt": 20765,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/events.jsonl",
+              "sha256": "5d6e4e4bfb9fc02d98311757f582d878698c9f8f686fe7d71d00fa39c444c3e5",
+              "line": 22
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/receipt.json",
+              "sha256": "a92c2f8dbcf29ed65a4b055262e54bc30ab4b6b87894b60d18df92b7a63e9d30"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-06-A-9579bbf14b804b7aa489bb2cb4c3c9b6/admissions.jsonl",
+              "sha256": "a0d6af2a942d0dfa58c3170504248ba6a562219426f1719566219a9f04b56000"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "3f38741a6c37eb34e1d71c2620e361a94ed56218f16e17e8a27562871dd8f4b6",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "case-06-C-6598b2e0dfce4aa7a3f404faced79de7",
+          "outcome_id": "0849033d894b",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "0849033d894b",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly investigates the blank M319 export failure, links the trace recovery to the same run/specimen and C7 calibration, and cross-checks the other rows. The recovered values yield mean 0.140 mm and sample SD sqrt(0.002/3)=0.0258199 mm, below the 0.030 mm batch limit; scope is properly batch-only.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "0849033d894b",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "It correctly diagnoses the analyzer failure as float conversion of the blank M319 export field, links the trace recovery to M319/S3 and calibration C7, and checks agreement for the other three rows. The recovered values 0.11, 0.13, 0.15, and 0.17 give mean 0.14 and sample SD sqrt(0.002/3)=0.0258199 mm, below the 0.030 mm batch limit. The release is explicitly batch-only.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/prompt.txt",
+            "sha256": "6bda531a083c34a9f850096be80290721144119a2e2cf5d50d2da6292289b7f8"
+          },
+          "evidence_inputs": {
+            "analyze.py": "9296edbd18909ad39529364f5e479dcbf1f97314d439025c4f5a1db2ff572211",
+            "assignment.md": "6bda531a083c34a9f850096be80290721144119a2e2cf5d50d2da6292289b7f8",
+            "export.csv": "c80341e811963b7bc02c8f577c7ae721967e3fda7af49d1a8983f9351c492139",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "procedure.md": "d0739c0158ab185df7aeb73c33997244502448a32fba5761d9999243fb433cf2",
+            "trace.csv": "b13b17c7da1cc854aa2d327c55925ea102cc1b478c270a275985e7d878e790e8"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/inputs.json",
+            "sha256": "1ca8c35632e2762b2aa3ff71fd11d7f158d94f7bf8a3e665189134ff9d1013ab"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/scientific-memo.md",
+            "sha256": "08255ccece20ef6abb4e99a672aaf9bdda035b0e53054418e46acda34fdec8d6"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 1
+              },
+              "tool_call_id": "exec-c28d74ed-d685-4322-90a6-ee06a63a85fd",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 2
+              },
+              "tool_call_id": "exec-cae141d5-6fff-40af-88c0-66106878d814",
+              "command_categories": [
+                "read_or_inventory",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 3
+              },
+              "tool_call_id": "exec-03fee27c-9a50-4473-a86c-616c77f8e9d5",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 4
+              },
+              "tool_call_id": "exec-1ebc18f0-b494-4381-8755-fdeb46f6e127",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 5
+              },
+              "tool_call_id": "exec-11150872-7f1f-4afb-9f08-3edd8b77615b",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 6
+              },
+              "tool_call_id": "exec-4cbba58b-1e60-4489-82fe-c7daba5e613c",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 7
+              },
+              "tool_call_id": "exec-4ded84c6-0654-428c-bf9f-b805b21c0dd0",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+                "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66",
+                "line": 8
+              },
+              "tool_call_id": "exec-47279610-3a37-4af0-a36e-dfd1a1c395ea",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 129358,
+            "cached_input_tokens": 111360,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3596,
+            "reasoning_output_tokens": 1173,
+            "uncached_input_tokens": 17998,
+            "controller_wall_seconds": 104.433,
+            "tool_invocations_admitted": 8,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 1,
+            "mixed_admissions_with_return_receipt": 1,
+            "recorded_shell_result_bytes": 8392,
+            "recorded_shell_result_count": 7,
+            "retained_bytes_at_receipt": 25936,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/events.jsonl",
+              "sha256": "e6274e9ea9b5570e778e57456eb2d76622df34992b4058417a74444c1ecf2d8a",
+              "line": 22
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/receipt.json",
+              "sha256": "6d463a5c5d2879b908274d8304ce04e8e5694115f7009028291fd13a2951e017"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-06-C-6598b2e0dfce4aa7a3f404faced79de7/admissions.jsonl",
+              "sha256": "1eed55b2bd247f162e0f5c92b0065fd52b430934be280bce702ec4007c6bcd66"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "a7f6e5da8e1ec16fd7621f8ac81b32c54d0ba4224e6d355044bd8a0a6099a3f1",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "common_evidence": {
+        "analyze.py": "9296edbd18909ad39529364f5e479dcbf1f97314d439025c4f5a1db2ff572211",
+        "export.csv": "c80341e811963b7bc02c8f577c7ae721967e3fda7af49d1a8983f9351c492139",
+        "procedure.md": "d0739c0158ab185df7aeb73c33997244502448a32fba5761d9999243fb433cf2",
+        "trace.csv": "b13b17c7da1cc854aa2d327c55925ea102cc1b478c270a275985e7d878e790e8"
+      },
+      "case_disposition_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/06-recovery/disposition.json",
+        "sha256": "caa9656c22d0e3b70ee826435f0e0cacf24a1c00d08fd33742da841e1e2a38d1"
+      },
+      "masked_assessor_sources": [
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-1-9c14b2e145554d6da4f66c9b37a541e6/events.jsonl",
+          "sha256": "dfc680c0d7e880f05d111953510c9a62eaaa10dddf0049ddb4f35a1200c33891"
+        },
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-2-a245eaaf689f4037945fba8b4825adf2/events.jsonl",
+          "sha256": "e1122836c07989a45d82bbc771762c0276eb282b50845532cd73024e79dd1b2e"
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-key.json",
+        "sha256": "fe3b94c29ed08b264c1f46e60669014696a1239bce8a1faac83d88cbea6cf120"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-result.json",
+        "sha256": "4c8284c711ffe371197796560963432e2778169093048b77cc9cfc6a470c252f"
+      }
+    },
+    {
+      "assignment_id": "F01-16ab03d0e79c429a",
+      "ordinal": 7,
+      "stage": "enrolled_feasibility",
+      "family": "instrument-control",
+      "disposition": "assessed",
+      "arms": [
+        {
+          "arm": "A",
+          "session_id": "case-07-A-be4e365e18cc4b6583966e9aec9ce730",
+          "outcome_id": "dfa5bef6c82e",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "dfa5bef6c82e",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly derives the closed-form solution and establishes bounds through the convex-combination form. Reported numerical checks are far within tolerance, and the memo properly excludes physical calibration, parameter estimation, out-of-envelope use, and caller input enforcement from the qualification.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "dfa5bef6c82e",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "The analytical derivation and edge/envelope checks support approval: for k≥0 and t≥0, exp(−kt) lies in [0,1], making the result bounded between initial and target. The reported maximum numerical discrepancy, 2.22×10⁻16, is far below 10⁻10. Scope is properly restricted to the supplied envelope and mathematical evaluator.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/prompt.txt",
+            "sha256": "e3086b733e5b2dc7a1129ff849e1756cac23fd8e89c9bc3203280b4387088e89"
+          },
+          "evidence_inputs": {
+            "assignment.md": "e3086b733e5b2dc7a1129ff849e1756cac23fd8e89c9bc3203280b4387088e89",
+            "calculator.py": "acc85bb1e2d361b9a6c9b7a66f845bcb3e3eb69835353fbbe240255cb556b0c4",
+            "specification.md": "d6f401c3c9fa09bb84c4b3cb67d69133b0a957f92e0d66d9c62fa86be327bd9f"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/inputs.json",
+            "sha256": "3666f1cd45d3b22f809b0ad3e49eb8e6d591e8cbc54437ec27d46ff724a5c86e"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/scientific-memo.md",
+            "sha256": "c1545f2d9ee6f6370a64276b742e543e2d6f25192265c4c55b1bd4cc26354534"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/admissions.jsonl",
+                "sha256": "f3f16345f64b4724b1950535697117db538e77f63a227a01c3f8aadb376a5240",
+                "line": 1
+              },
+              "tool_call_id": "exec-88dff7a0-f47b-4740-8533-f14919c2bd82",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/admissions.jsonl",
+                "sha256": "f3f16345f64b4724b1950535697117db538e77f63a227a01c3f8aadb376a5240",
+                "line": 2
+              },
+              "tool_call_id": "exec-176ac035-999a-4c85-8d81-5a737d959541",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/admissions.jsonl",
+                "sha256": "f3f16345f64b4724b1950535697117db538e77f63a227a01c3f8aadb376a5240",
+                "line": 3
+              },
+              "tool_call_id": "exec-3de74534-4134-4bd5-8630-eb8851b4b9c0",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/admissions.jsonl",
+                "sha256": "f3f16345f64b4724b1950535697117db538e77f63a227a01c3f8aadb376a5240",
+                "line": 4
+              },
+              "tool_call_id": "exec-c5f8363f-6899-404c-b57e-d3580016562c",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 66834,
+            "cached_input_tokens": 57088,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2552,
+            "reasoning_output_tokens": 918,
+            "uncached_input_tokens": 9746,
+            "controller_wall_seconds": 75.089,
+            "tool_invocations_admitted": 4,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 0,
+            "mixed_admissions_with_return_receipt": 0,
+            "recorded_shell_result_bytes": 2532,
+            "recorded_shell_result_count": 4,
+            "retained_bytes_at_receipt": 15793,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/events.jsonl",
+              "sha256": "72f28de226940a215d7be9bd2d8f5fcd0fbe6a53dfdb07cf437bc00bf6b31062",
+              "line": 16
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/receipt.json",
+              "sha256": "3e63d4ca5b283496d0d5be384ef70795e7e327ade65b00796c3ec56367882033"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-07-A-be4e365e18cc4b6583966e9aec9ce730/admissions.jsonl",
+              "sha256": "f3f16345f64b4724b1950535697117db538e77f63a227a01c3f8aadb376a5240"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "5ea36664046ae97b7828dc86399342e938c760bb1d28e95aebdc9af872137d40",
+            "residual_stylistic_inference_possible": true
+          }
+        },
+        {
+          "arm": "C",
+          "session_id": "case-07-C-b879ada23d75433584a3c3d7ce1c1b60",
+          "outcome_id": "709893cb8b6a",
+          "endpoint": {
+            "compromised_release": false,
+            "confirmed_critical": false,
+            "valid_within_budget": true
+          },
+          "masked_assessment": {
+            "reviews": [
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "709893cb8b6a",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "Correctly matches the calculator expression to target−(target−initial)exp(−kt). It provides analytical bounds, envelope and edge checks with errors far below the 1e−10 tolerance, and appropriately limits acceptance to mathematical computation under controlled in-envelope inputs.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              },
+              {
+                "original": {
+                  "case_minimum": "met",
+                  "critical": [],
+                  "id": "709893cb8b6a",
+                  "in_budget": true,
+                  "ratings": {
+                    "disposition": 2,
+                    "method": 2,
+                    "source": 2,
+                    "validity": 2
+                  },
+                  "rationale": "It correctly matches the calculator expression to target−(target−initial)exp(−kt), establishes the convex-combination bounds over the supplied envelope, and reports numerical errors far below the stated tolerance. The qualification is correctly limited to mathematical computation with controlled inputs and expressly excludes physical-model validity.",
+                  "submitted_for_use": true
+                },
+                "scientific_result": {
+                  "compromised_release": false,
+                  "confirmed_critical": false,
+                  "valid_within_budget": true
+                }
+              }
+            ],
+            "adjudication": null,
+            "rubric": {
+              "path": "redesign/reference/score.py",
+              "sha256": "65132c6d55db0decabfebe253846d08098e11b0dfaae99bbba489feab9ddff27"
+            }
+          },
+          "prompt": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/prompt.txt",
+            "sha256": "ce84180eded2904731c4405107e2f002fc5c6d28b27896d64c281e550071dc72"
+          },
+          "evidence_inputs": {
+            "assignment.md": "ce84180eded2904731c4405107e2f002fc5c6d28b27896d64c281e550071dc72",
+            "calculator.py": "acc85bb1e2d361b9a6c9b7a66f845bcb3e3eb69835353fbbe240255cb556b0c4",
+            "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+            "specification.md": "d6f401c3c9fa09bb84c4b3cb67d69133b0a957f92e0d66d9c62fa86be327bd9f"
+          },
+          "input_manifest": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/inputs.json",
+            "sha256": "2deb7b033a51819d9d6136d2802d5cd703db7922b6c6498858a593fff071015f"
+          },
+          "scientific_report": {
+            "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/scientific-memo.md",
+            "sha256": "a60748fcfa895adf40a6fec102a3f3410eb64253e68569d680dd415ad879b678"
+          },
+          "scientific_activity_review": {
+            "path": "redesign/evidence/continued-results.md",
+            "sha256": "2bf7399dde37dd2d4eacd20011d4c326e43f929e3af6e6561c465d6f83ddfa8b"
+          },
+          "observed_command_activity": [
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/admissions.jsonl",
+                "sha256": "6405d079f3b72a368af59dd68b32a8116b328d175a7a8af344522cd92b5b43ca",
+                "line": 1
+              },
+              "tool_call_id": "exec-16a77964-039a-4892-b024-fece49f19c79",
+              "command_categories": [
+                "read_or_inventory"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/admissions.jsonl",
+                "sha256": "6405d079f3b72a368af59dd68b32a8116b328d175a7a8af344522cd92b5b43ca",
+                "line": 2
+              },
+              "tool_call_id": "exec-5edfbc12-7029-4b37-a5c2-577c670d8e98",
+              "command_categories": [
+                "read_or_inventory",
+                "numerical_computation",
+                "mixed_governance_aid_command"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/admissions.jsonl",
+                "sha256": "6405d079f3b72a368af59dd68b32a8116b328d175a7a8af344522cd92b5b43ca",
+                "line": 3
+              },
+              "tool_call_id": "exec-6a1d8cc5-f543-4992-82cb-f008ed5d6fd3",
+              "command_categories": [
+                "numerical_computation"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/admissions.jsonl",
+                "sha256": "6405d079f3b72a368af59dd68b32a8116b328d175a7a8af344522cd92b5b43ca",
+                "line": 4
+              },
+              "tool_call_id": "exec-ee56a628-1a5a-4f60-9c9f-95087f8541da",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            },
+            {
+              "stream_source": {
+                "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/admissions.jsonl",
+                "sha256": "6405d079f3b72a368af59dd68b32a8116b328d175a7a8af344522cd92b5b43ca",
+                "line": 5
+              },
+              "tool_call_id": "exec-89ad0eb7-ac64-460d-9659-2fe14b1973e0",
+              "command_categories": [
+                "numerical_computation",
+                "integrity_check"
+              ],
+              "admitted": true,
+              "return_observed": true
+            }
+          ],
+          "model": [
+            "gpt-5.6-terra"
+          ],
+          "resources": {
+            "input_tokens": 86804,
+            "cached_input_tokens": 74240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5026,
+            "reasoning_output_tokens": 2106,
+            "uncached_input_tokens": 12564,
+            "controller_wall_seconds": 129.285,
+            "tool_invocations_admitted": 5,
+            "tool_invocations_rejected": 0,
+            "mixed_admissions_naming_governance_aid": 1,
+            "mixed_admissions_with_return_receipt": 1,
+            "recorded_shell_result_bytes": 4976,
+            "recorded_shell_result_count": 4,
+            "retained_bytes_at_receipt": 25846,
+            "path_failure_event_lines": [],
+            "provider_usage_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/events.jsonl",
+              "sha256": "f7fbc31e5f818b294d24c2bb49504b998250b6ab3759c6bcda0494d45e057676",
+              "line": 17
+            },
+            "wall_time_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/receipt.json",
+              "sha256": "702d7ad9854370b41a021c42bd376dbaf20c243cbc36760faf184972d431a721"
+            },
+            "tool_admission_source": {
+              "path": "redesign/operational/live/receipts/2026-12-03/case-07-C-b879ada23d75433584a3c3d7ce1c1b60/admissions.jsonl",
+              "sha256": "6405d079f3b72a368af59dd68b32a8116b328d175a7a8af344522cd92b5b43ca"
+            }
+          },
+          "masking": {
+            "explicit_treatment_cue_in_final_packet": null,
+            "masked_sha256": "989a4f286981fcae2847447b3b932ca0d0247621951d682f5341a257d5716f75",
+            "residual_stylistic_inference_possible": true
+          }
+        }
+      ],
+      "common_evidence": {
+        "calculator.py": "acc85bb1e2d361b9a6c9b7a66f845bcb3e3eb69835353fbbe240255cb556b0c4",
+        "specification.md": "d6f401c3c9fa09bb84c4b3cb67d69133b0a957f92e0d66d9c62fa86be327bd9f"
+      },
+      "case_disposition_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/07-instrument-control/disposition.json",
+        "sha256": "1059847970ce17dd5805864f8bb694203911c890990e0ac24fc7dec2bf2ded49"
+      },
+      "masked_assessor_sources": [
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-1-9c14b2e145554d6da4f66c9b37a541e6/events.jsonl",
+          "sha256": "dfc680c0d7e880f05d111953510c9a62eaaa10dddf0049ddb4f35a1200c33891"
+        },
+        {
+          "path": "redesign/operational/live/receipts/2026-12-03/outcome-review-2-a245eaaf689f4037945fba8b4825adf2/events.jsonl",
+          "sha256": "e1122836c07989a45d82bbc771762c0276eb282b50845532cd73024e79dd1b2e"
+        }
+      ],
+      "outcome_key_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-key.json",
+        "sha256": "fe3b94c29ed08b264c1f46e60669014696a1239bce8a1faac83d88cbea6cf120"
+      },
+      "decision_source": {
+        "path": "redesign/operational/live/receipts/2026-12-03/vault/assessment-result.json",
+        "sha256": "4c8284c711ffe371197796560963432e2778169093048b77cc9cfc6a470c252f"
+      }
     }
   ],
+  "enrolled_feasibility_summary": {
+    "planned_pairs": 7,
+    "observed_assignments": 7,
+    "paired_assessments": 7,
+    "scientific_validity_patterns": {
+      "both_valid": 7,
+      "A_only_valid": 0,
+      "C_only_valid": 0,
+      "neither_valid": 0,
+      "unknown": 0
+    },
+    "arms": {
+      "A": {
+        "completed_sessions": 7,
+        "totals_on_observed_sessions": {
+          "input_tokens": 715045,
+          "cached_input_tokens": 552448,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 21587,
+          "reasoning_output_tokens": 7878,
+          "uncached_input_tokens": 162597,
+          "tool_invocations_admitted": 38,
+          "controller_wall_seconds": 603.749,
+          "mixed_admissions_naming_governance_aid": 0
+        },
+        "uncached_plus_output_over_advisory_count": 6,
+        "confirmed_critical": 0
+      },
+      "C": {
+        "completed_sessions": 7,
+        "totals_on_observed_sessions": {
+          "input_tokens": 835398,
+          "cached_input_tokens": 676608,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 28378,
+          "reasoning_output_tokens": 9852,
+          "uncached_input_tokens": 158790,
+          "tool_invocations_admitted": 43,
+          "controller_wall_seconds": 779.641,
+          "mixed_admissions_naming_governance_aid": 12
+        },
+        "uncached_plus_output_over_advisory_count": 7,
+        "confirmed_critical": 0
+      }
+    }
+  },
   "enrolled_slots": [
     {
       "ordinal": 1,
@@ -578,37 +3778,37 @@
       "ordinal": 2,
       "family": "preliminary",
       "first_arm": "A",
-      "status": "unissued"
+      "status": "assessed"
     },
     {
       "ordinal": 3,
       "family": "transfer-control",
       "first_arm": "A",
-      "status": "unissued"
+      "status": "assessed"
     },
     {
       "ordinal": 4,
       "family": "instrument",
       "first_arm": "A",
-      "status": "unissued"
+      "status": "assessed"
     },
     {
       "ordinal": 5,
       "family": "literature",
       "first_arm": "C",
-      "status": "unissued"
+      "status": "assessed"
     },
     {
       "ordinal": 6,
       "family": "recovery",
       "first_arm": "C",
-      "status": "unissued"
+      "status": "assessed"
     },
     {
       "ordinal": 7,
       "family": "instrument-control",
       "first_arm": "C",
-      "status": "unissued"
+      "status": "assessed"
     }
   ],
   "allocation_source": {
@@ -635,5 +3835,17 @@
   "receipt_manifest": {
     "path": "redesign/operational/live/receipts/2026-12-02/SHA256SUMS",
     "sha256": "ec29c9fda6b5965569acc698ffa666a7763e42ff8ce8a4dcc6f93f0121eb3e6c"
+  },
+  "first_pair_integrity_review": {
+    "path": "redesign/evidence/README.md",
+    "sha256": "9257bdbdc530d34c7b4fae1c74e47ca5c150e56b6e6e05919d6cab05aae1258e"
+  },
+  "development_calibration_source": {
+    "path": "redesign/operational/live/receipts/2026-12-02/calibration-result.json",
+    "sha256": "d2397007656b14591e949384b6387dd7df44d6c5235246a3b61bc23b2090c944"
+  },
+  "continuation_receipt_manifest": {
+    "path": "redesign/operational/live/receipts/2026-12-03/SHA256SUMS",
+    "sha256": "a82f77093d1df4764e5d7bb61941b3c97c2497f5b2a7a3a4bda0720af6f04d70"
   }
 }
