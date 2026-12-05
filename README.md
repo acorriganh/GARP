@@ -12,6 +12,8 @@ Good Agentic Research Practices is GARP Institute’s scientific assurance and r
 - [First academic research publication and institutional register](publication/academic/README.md)
 - [Scientific Assurance Division charter and operating records](audit/scientific-assurance/README.md)
 - [AUD-005 first operational specialist audit of BIO-003](audit/AUD-005/README.md)
+- [AUD-006 independent examination of BIO-004](audit/AUD-006/README.md)
+- [GARP-FV-001 Formal Verification Unit](formal-verification/README.md)
 - [AUD-001 independent scientific audit](audit/AUD-001/director-report.md) and [Director disposition](audit/AUD-001/director-disposition.md)
 - [AUD-002 independent audit of IMP-001](audit/AUD-002/director-report.md)
 - [GARP-VAL-001 Director redesign submission](redesign/README.md) · Phase IV execution suspended

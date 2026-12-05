@@ -1,0 +1,183 @@
+{
+  "source": "mcp__codex_app__read_thread",
+  "thread_id": "01a23dd5-2ae6-7c52-9ec5-29eb1ae0444a",
+  "title": "Launch biology discovery research",
+  "turn_id": "01a24079-3915-7a73-ad6d-12a5424eec83",
+  "turn_start_utc": "2026-12-04T09:53:36.000Z",
+  "turn_complete_utc": "2026-12-04T10:21:25.000Z",
+  "ordering_note": "The platform item sequence can place a long-running command at completion. The initial protocol command also launched initial alignments, which the geometry messages inspected while they ran. Use command dependencies and archive/HTTP timestamps as corroboration.",
+  "items": [
+    {
+      "platform_index": 8,
+      "role": "control acquisition command",
+      "id": "exec-d3f6cf7f-76ab-4570-8c10-54ca3c185515",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 22442
+    },
+    {
+      "platform_index": 58,
+      "role": "first strict-geometry commentary",
+      "id": "msg_0159bb465db8b892016b128fe3f03887d2a4d7cc1bf557e36b",
+      "type": "agentMessage",
+      "commentary": "Igolkina et al. established the broader reference-bias mechanism, including errors near complex variation. I found no matched breakpoint-distance comparison in their Figure 8 or Supplementary Note 7. The first chromosome 1 geometry check produced only seven strict same-event pairs, so I’m testing whether the full cohort can meet the coverage gate before opening any historical calls for those sites."
+    },
+    {
+      "platform_index": 62,
+      "role": "two-accession geometry execution",
+      "id": "exec-de45c76f-8ba1-4ed0-95a9-4260543baf1a",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1847,
+      "stdout_excerpt": "CP138086.1\nCP137946.1\n{\n  \"7328\": {\n    \"strict_n\": 7,\n    \"local_n\": 37,\n    \"local_geometry\": {\n      \"far_reciprocal\": 817,\n      \"near_reciprocal\": 338,\n      \"near_gene_flanks\": 228,\n      \"far_gene_flanks\": 357,\n      \"max_pairs\": 37\n    },\n    \"events\": {\n      \"forward_segments_eligible\": 398,\n      \"SNP:eligible\": 68976,\n      \"other_indel_events_outside_scope\": 15831,\n      \"INS:eligible\": 87,\n      \"INS:insufficient_insertion_anchors_or_span\": 102,\n      \"forward_segments_ineligible\": 1416,\n      \"SNP:overlapping_alternative_alignment\": 81,\n      \"SNP:base_or_sequence_mismatch\": 101,\n      \"SNP:no_unique_reciprocal_event\": 260,\n      \"INS:no_unique_reciprocal_event\": 2\n    }\n  },\n  \"7419\": {\n    \"strict_n\": 3,\n    \"local_n\": 45,\n    \"local_geometry\": {\n      \"far_reciprocal\": 941,\n      \"near_reciprocal\": 329,\n      \"near_gene_flanks\": 202,\n      \"far_gene_flanks\": 347,\n      \"max_pairs\": 45\n    },\n    \"events\": {\n      \"forward_segments_eligible\": 367,\n      \"SNP:eligible\": 65223,\n      \"other_indel_events_outside_scope\": 14999,\n      \"INS:eligible\": 115,\n      \"SNP:overlapping_alternative_alignment\": 34,\n      \"INS:insufficient_insertion_anchors_or_span\": 102,\n      \"f"
+    },
+    {
+      "platform_index": 66,
+      "role": "amendment write, SHA-256 and reserve/assessor implementation",
+      "id": "exec-0f7041a3-16b5-4868-8c70-78b3bd7f2db3",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "command": "/bin/zsh -lc 'd=evidence/arabidopsis-ascertainment/bio-004-001\ncat > \"$d/protocol-amendment.md\" <<'\"'EOF'\n# BIO-004 outcome-blind amendment\n\nThe original same-event comparison is retained as a strict feasibility benchmark. Geometry-only checks of the first two pre-ranked accessions yielded seven and three strict pairs. The same reciprocal SNP and insertion filters produced 228 and 202 near-window gene-flank SNPs and 357 and 347 far-window gene-flank SNPs. This locates the bottleneck in within-insertion matching, before any historical outcome was accessed. The five previously ranked reserve accessions are enrolled in rank order, for ten in total. Original and reserve inputs follow identical filters. The thresholds of 200 jointly callable matched pairs and five eligible accessions and the five-point target remain fixed.\n\nIf the strict design produces fewer than 200 geometric pairs, use the alternative neighborhood comparison, which asks about proximal versus distal SNP ascertainment within matched short genomic neighborhoods even if the two SNPs flank different insertions. Permit a far SNP within 250 kb of the near SNP in the same accession, subject to the same gene-distance bin, density caliper, distance bands and reciprocal uniqueness criteria. Use maximum bipartite matching without reusing loci. Resolve multiple maximum assignments by the deterministic sparse-graph traversal based on sorted SNP positions. Take up to 140 pairs per accession by SHA-256 order. Record the near and far event for every pair. A broader local contrast has less direct control of individual insertion context and is an explicitly different estimand. No new historical outcomes had been consulted for the frozen target loci when choosing this approach.\n\nCluster shared insertion events across both arms by the same 20 bp linkage rule. For a pair connected to two distinct clusters, use the product of the two event weights when resampling. Use one weight when the pair shares a cluster. Retain the accession co-resampling and leave-one-accession-out estimates. Require a census of at least 200 complete callable pairs and at least five accessions with at least ten such pairs each, within the prespecified ten accession candidate set. Exclude sparser accessions from the conditional estimate without discarding descriptive calls, and record those exclusions. This fixes the accessor threshold operation before any outcomes. Report the strict geometry coverage regardless of the choice. If neither design reaches geometric eligibility, close the empirical comparison without querying the target outcomes.\nEOF\nshasum -a 256 \\\"\"'$d/protocol-amendment.md\" > \"$d/protocol-amendment.sha256\"\npython3 - <<'\"'PY'\nfrom pathlib import Path\np=Path('experiments/arabidopsis-ascertainment/align.py')\ns=p.read_text()\ns=s.replace('def align(run, exe):','def align(run, exe, reserve=False):')\ns=s.replace(\\\"['selected']\\\",\\\"['reserve' if reserve else 'selected']\\\")\ns=s.replace(\\\"(run/'alignment-receipt.json').write_text\\\",\\\"(run/('alignment-reserve-receipt.json' if reserve else 'alignment-receipt.json')).write_text\\\")\ns=s.replace(\\\"    args = parser.parse_args()\\\", \\\"    parser.add_argument('--reserve', action='store_true')\\\\n    args = parser.parse_args()\\\")\ns=s.replace('align(args.run, args.minimap2)','align(args.run, args.minimap2, args.reserve)')\np.write_text(s)\np=Path('experiments/arabidopsis-ascertainment/local_pairs.py')\ns=p.read_text()\ns=s.replace(\\\"align=json.loads((run/'alignment-receipt.json').read_text())\\\\n        subset=[(a['label'].split('-')[0],a['chr1']) for a in align['commands'][::2]]\\\",\\\"receipts = [run/'alignment-receipt.json', run/'alignment-reserve-receipt.json']\\\\n        subset=[(a['label'].split('-')[0],a['chr1']) for path in receipts if path.exists()\\\\n                for a in json.loads(path.read_text())['commands'][::2]]\\\")\np.write_text(s)\np=Path('experiments/arabidopsis-ascertainment/assess.py')\ns=p.read_text()\nold=\\\"\\\"\\\"    ordered=sorted(pairs,key=lambda r:int(r['cut_after_tair10_base']))\n    event_idx=-1\n    prev=-10**9\n    for row in ordered:\n        cut=int(row['cut_after_tair10_base'])\n        if cut-prev>20:\n            event_idx+=1\n        prev=cut\n        effect=int(row['near_state']=='explicit_reference')-int(row['far_state']=='explicit_reference')\n        by_accession[row['accession']].append((event_idx,effect))\\\"\\\"\\\"\nnew=\\\"\\\"\\\"    landmarks=sorted({int(row[key]) for row in pairs for key in\n                      ('cut_after_tair10_base', 'far_cut_after_tair10_base') if key in row})\n    clusters={}\n    event_idx=-1\n    prev=-10**9\n    for cut in landmarks:\n        if cut-prev>20:\n            event_idx+=1\n        clusters[cut]=event_idx\n        prev=cut\n    for row in pairs:\n        near=int(row['cut_after_tair10_base'])\n        far=int(row.get('far_cut_after_tair10_base',near))\n        effect=int(row['near_state']=='explicit_reference')-int(row['far_state']=='explicit_reference')\n        by_accession[row['accession']].append((clusters[near],clusters[far],effect))\\\"\\\"\\\"\nassert old in s\ns=s.replace(old,new).replace('r[:,1].mean()', 'r[:,2].mean()')\ns=s.replace(\\\"            w=weights[a[:,0]]\\\\n            if w.sum():\\\\n                vals.append(float(np.average(a[:,1],weights=w)))\\\",\\\"            w=weights[a[:,0]] * np.where(a[:,0]==a[:,1],1,weights[a[:,1]])\\\\n            if w.sum():\\\\n                vals.append(float(np.average(a[:,2],weights=w)))\\\")\ns=s.replace('    unknown=[]\\\\n','').replace('            if state not in PRIMARY:\\\\n                unknown.append((sid,side,state))\\\\n','')\ns=s.replace(\\\"    # The design has exactly five study accessions. A sixth could only be enrolled before the query freeze.\\\\n    eligible=(len(short)>=200 and len(per_accession)>=5 and min(per_accession.values())>=10)\\\",\\\"    qualifying={sid for sid,n in per_accession.items() if n>=10}\\\\n    included=[r for r in short if r['accession'] in qualifying]\\\\n    eligible=(len(included)>=200 and len(qualifying)>=5)\\\")\ns=s.replace(\\\"callable_pairs_by_accession=per_accession,eligibility_gate=bool(eligible)\\\",\\\"callable_pairs_by_accession=per_accession,callable_pairs_after_accession_gate=len(included),\\\\n                qualifying_accessions=sorted(qualifying),eligibility_gate=bool(eligible)\\\")\ns=s.replace('uncertainty(short)','uncertainty(included)')\np.write_text(s)\nPY\""
+    },
+    {
+      "platform_index": 85,
+      "role": "initial protocol write, SHA-256 and alignment launch; command preview truncated after protocol",
+      "id": "exec-dc372af5-f243-4d62-a070-30c6349984d7",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 424344,
+      "commandTruncated": true,
+      "command": "/bin/zsh -lc 'd=evidence/arabidopsis-ascertainment/bio-004-001\ncat > \"$d/protocol.md\" <<'\"'EOF'\n# BIO-004 pre-outcome chromosome 1 protocol\n\n## Question and decision\n\nIgolkina et al. Figure 8 and final Supplementary Note 7 compare 27 whole-genome alignments with newly generated, high-coverage PCR-free short reads across references. They quantify historical undercount and illustrate mapping-, duplication- and alignment-related error. The supplement does not report the matched insertion-distance contrast below. The narrow question is whether the historical release explicitly called reference more often at known non-reference SNPs near reciprocal, isolated insertions among loci with explicit high-quality historical genotypes on both sides of the comparison. The broad historical failure outcome receives a descriptive audit. In the disjoint API control, many missing genotypes had no sample-specific depth. Therefore missing genotypes without depth or another callable record cannot be distinguished from low coverage or nonalignment. Retain the five-point target and 200-per-stratum eligibility threshold for the narrower endpoint. Changes precede access to primary historical outcomes.\n\n## Cohort and truth assignment\n\nUse the first five Lian HiFi assemblies at the highest assembly QV among exact case-insensitive name and geography matches (latitude and longitude each within 0.1 degrees), with one historical v3.1 accession, chromosome-level GenBank release, an ENA long-read run, QV≥40 and BUSCO≥98%. Link to the published assembly workbook and NCBI/ENA records. Different seed lots may still differ. Limit to chromosome 1. Target full reference and full assembly during reciprocal mappings to detect substantial alternative-chromosome mappings. Download compiled assembly sequence only, without raw reads. Compare Ensembl TAIR10 Chr1 directly with CP002684.1 and use the pinned Araport11-based GFF3 for protein-coding genes. Assemblies can be reference-scaffolded, and independent measurements come from the long-read sequence and reciprocal local alignment.\n\nAlign full TAIR10 versus each assembly Chr1, and each full assembly versus TAIR10 Chr1, separately with minimap2 v2.30 asm5, CIGAR and short cs tags. Accept collinear forward-strand segments on the expected chromosome with MAPQ≥50, primary tag, ≥10 kb aligned span and ≥95% approximate identity. Require a reciprocal substitution with identical inverted base and coordinates. Require direct reference and assembly FASTA base agreement. An insertion is a 50–10,000 bp query insertion relative to TAIR10 with the exactly reciprocal deletion of the same sequence and coordinates. This is a relative insertion, without an ancestral direction claim. Require invariant blocks directly adjacent to both edges of at least 15 bases, and at least 2 kb of segment coverage on both sides in both orientations. Exclude SNPs or insertion boundaries with overlapping competing alignments over ±50 bp in either orientation, ambiguous bases and any SNP nearer a second eligible insertion. Check placement elsewhere through alternative-alignment output. The tested unique alignment is operational, conditional on mapper sensitivity. Exclude candidates closer than 10 bases to the breakpoint in order to avoid edge placement ambiguity. A source row identifies each accepted or rejected substitution/insertion from each paired alignment.\n\n## Eligibility and matching\n\nNear means 10–249 bases to the nearest side of the insertion cut, within the Director's 250 bp window. Far means 1,000–1,999 bases. Keep intergenic SNPs ≤2 kb from the nearest annotated protein-coding gene. Within each accession and each insertion, match one pair per side when possible. Require the same distance-to-gene bin (0–249, 250–499, 500–999, 1,000–1,999), absolute difference ≤4 in local density (number of reciprocal SNPs within ±500 bp), and the same mappability eligibility rule. Prefer pairs closest in density then in gene distance, breaking ties by reference coordinate. Limit by a stable SHA-256 ordering of event and side to 140 pairs per accession. A reference position can be used once per accession. Freeze candidate pairs and queries before retrieving corresponding historic calls. Stratify by accession inherently. Nearby genetic variants and complex events may still confound the distance contrast.\n\n## Historical outcome and uncertainty\n\nConfirm from source header that INFO depth can aggregate samples and use only sample FORMAT depth. Eligible callable genotype is PASS, sample DP≥3, GQ≥20 and exact homozygous allele with compatible SNP representation. Keep explicit other alternative, filter/low quality, missing with positive reported depth, explicitly low depth or zero depth, no-call with absent depth, missing VCF record, and incompatible representation separately. An absent row or unmeasured depth leaves callability unresolved. For the primary conditional endpoint include complete matched pairs with both states exact ALT or explicit REF. Estimate the equally weighted mean across accessions of paired reference-call risk differences. Require ≥200 callable pairs distributed over ≥5 accessions with ≥10 each. The descriptive broad endpoint counts every truth pair and reports each observed call state without relabelling unresolved depth. No class is inferred as a biological absence.\n\nEstimate a two-way crossed accession/event-cluster percentile interval with 4,000 draws and seed 20261204. Group nearby reference insertion cuts into shared events by a 20 bp single-linkage distance, including across accessions. Independently draw accession and event-cluster counts with replacement, and within each selected accession average paired effects using event counts as weights. Average those accession effects using accession counts. Retain leave-one-accession-out estimates and state sparse-cluster limitations. An estimate ≥5 percentage points with a 95% lower bound above zero would warrant further study. An upper bound below five points rules out that target only for this conditional population. Otherwise treat the target as unresolved. If the eligibility gate fails, report observed call-state counts without a primary estimate. No endpoint change after query freeze.\n\nA historical comparison observes named release ascertainment. Candidate unlisted variants would require reads or independent assembly confirmation and dated catalogue checks before stronger description. No functional claims are in scope.\nEOF\nshasum -a 256 \\\"\"'$d/protocol.md\" > \"$d/protocol.sha256\"\ncat > experiments/arabidopsis-ascertainment/align.py <<'\"'PY'\n\\\"\\\"\\\"Generate bounded reciprocal chromosome 1 PAF records against both full assemblies.\\\"\\\"\\\"\nimport argparse\nimport gzip\nimport json\nfrom pathlib import Path\nimport resource\nimport shutil\nimport subprocess\nimport tempfile\nfrom time import monotonic\nfrom zipfile import ZipFile\n\n\ndef chromosome(source, destination, seq_id):\n    writing = False\n    found = False\n    with gzip.open(source, 'rb') as reader, destination.open('wb') as writer:\n        for line in reader:\n            if line.startswith(b'>'):\n                if writing:\n                    break\n                writing = line[1:].split()[0].decode() == seq_id\n                found |= writing\n            if writing:\n                writer.write(line)\n    assert found, (source, seq_id)\n\n\ndef get_assembly(run, row, work):\n    sid = str(row['historical_id'])\n    p = run / 'inputs'\n    seq = p / f'{sid}-seq.json'\n    if seq.exists():\n        records = json.loads(seq.read_text())['reports']\n        r = [r for r in records if r['chr_name'] == '1' and r['role'] == 'assembled-molecule']\n        assert len(r) == 1 and r[0]['assembly_accession'] == row['genome']\n        name = r[0]['genbank_accession']\n        length = r[0]['length']\n    else:\n        raw = (p / f'{sid}-ftp-report.txt').read_text()\n        assert row['genome'] in raw and row['accession'] in raw\n        r = [line.split('\\\\t') for line in raw.splitlines() if line.start"
+    },
+    {
+      "platform_index": 99,
+      "role": "versioned historical archive control",
+      "id": "exec-a940e90d-64cf-452e-9f8b-27c908f8e704",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "stdout_excerpt": "#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\tFORMAT\t88\nOriginal per-accession source returned 965 records in positions 33000–34000\nCounter({'archive and API both reference': 951, 'archive absent; API 88 no-call': 36, 'other joint genotype': 14, 'reference mismatches': 4})\n"
+    },
+    {
+      "platform_index": 117,
+      "role": "historical fetch script displayed including precondition",
+      "id": "exec-872e98e2-f895-4470-b609-49fde08bef8d",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "command": "/bin/zsh -lc \"cat experiments/arabidopsis-ascertainment/{fetch_historical.sh,queries.py}; rg -n 'unexpected|calls_from_vcf|outside|assert' experiments/arabidopsis-ascertainment/assess.py; ls research; ls submissions; head -25 reports/2026-12-04-bio-004.md\""
+    },
+    {
+      "platform_index": 119,
+      "role": "final geometry execution",
+      "id": "exec-c3c7f3aa-6e6e-46bc-b39a-3edcf5cf40dd",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 5812
+    },
+    {
+      "platform_index": 123,
+      "role": "query plan construction and checked pre-outcome manifest",
+      "id": "exec-3cde061c-14d8-4732-a5d0-7c68a28168d5",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 506,
+      "command": "/bin/zsh -lc 'set -eu\nd=evidence/arabidopsis-ascertainment/bio-004-001\ne=experiments/arabidopsis-ascertainment\ncp \"$d/local_pairs.tsv\" \"$d/pairs.tsv\"\nprintf '\"'%s\\\\n' '{\\\"design\\\":\\\"local_neighborhood\\\",\\\"strict_candidate_pairs\\\":68,\\\"local_candidate_pairs\\\":465,\\\"selected_accessions\\\":10,\\\"minimum_geometry_pairs\\\":200}' > \\\"\"'$d/design.json\"\nPYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python \"$e/queries.py\" \"$d\"\ncd \"$d\"\nshasum -a 256 protocol.md protocol-amendment.md cohort.tsv cohort.json alignment-receipt.json alignment-reserve-receipt.json design.json geometry-summary.json strict_pairs.tsv local_pairs.tsv pairs.tsv query-plan.tsv input-manifest.json *-fwd.paf *-rev.paf *-chr1.fa.gz ../../../experiments/arabidopsis-ascertainment/*.py ../../../experiments/arabidopsis-ascertainment/fetch_historical.sh > pre-outcome.sha256\nshasum -a 256 -c pre-outcome.sha256 > pre-outcome-verification.stdout\ndate -u '\"'+Frozen historical query plan verified at %Y-%m-%dT%H:%M:%SZ' > chronology.txt\nwc -l query-plan.tsv\""
+    },
+    {
+      "platform_index": 124,
+      "role": "freeze before target fetch reported in commentary",
+      "id": "msg_0159bb465db8b892016b12925f4b5c87d2b75b9bbd2668d661",
+      "type": "agentMessage",
+      "commentary": "The full cohort produced 68 same-insertion pairs and 465 neighborhood-matched pairs. The strict design fell short of the 200-pair gate. I’ve frozen the neighborhood pairs and am retrieving the historical calls to see how many qualify for the comparison."
+    },
+    {
+      "platform_index": 128,
+      "role": "partially populated target acquisition receipts",
+      "id": "exec-6241798f-099f-4dac-bac7-e4dcedffb6ef",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "stdout_excerpt": "evidence/arabidopsis-ascertainment/bio-004-001/acquisition/historical/6986-01.vcf.alNGah/stdout\nevidence/arabidopsis-ascertainment/bio-004-001/acquisition/historical/6986-01.vcf.alNGah/stderr\nevidence/arabidopsis-ascertainment/bio-004-001/acquisition/historical/6986-01.vcf.alNGah/headers\nevidence/arabidopsis-ascertainment/bio-004-001/acquisition/historical/6986-02.vcf.jkTj3G/stdout\nevidence/arabidopsis-ascertainment/bio-004-001/acquisition/historical/6986-02.vcf.jkTj3G/stderr\nevidence/arabidopsis-ascertainment/bio-004-001/acquisition/historical/6986-02.vcf.jkTj3G/headers\nThe initial proposed eligibility requirements are:\n\n- At least five eligible accessions.\n- At least 200 validated alternative SNPs in each comparison stratum.\n- Auditable insertion boundaries.\n- Unambiguous accession and coordinate mapping.\n- Sufficient callability information to distinguish relevant error categories.\n\nThe proposed scientifically meaningful effect is a near-versus-far difference of at least five percentage points.\n\nEvaluate these criteria for scientific suitability before inspecting the primary outcome.\n\nDocument and justify any necessary changes prospectively.\n\n## 7. Discovery opportunities\n\nDurin"
+    },
+    {
+      "platform_index": 150,
+      "role": "19 VCFs present before completed asynchronous retrieval",
+      "id": "exec-4a3d1203-7ef1-4f63-b597-2d482d3c61a2",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "stdout_excerpt": "      19\n"
+    },
+    {
+      "platform_index": 151,
+      "role": "target retrieval execution completion",
+      "id": "exec-351169ce-ade5-41fb-9efa-b922431d59a5",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 99846,
+      "command": "/bin/zsh -lc 'd=evidence/arabidopsis-ascertainment/bio-004-001\n/usr/bin/time -p sh experiments/arabidopsis-ascertainment/fetch_historical.sh \"$d\" > \"$d/historical-fetch.stdout\" 2> \"$d/historical-fetch.stderr\"'"
+    },
+    {
+      "platform_index": 152,
+      "role": "frozen parser execution failure",
+      "id": "exec-7dc2ff49-d982-42f6-bc0a-48afa2a7bc5e",
+      "type": "commandExecution",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 0,
+      "command": "/bin/zsh -lc \"set -eu\nd=evidence/arabidopsis-ascertainment/bio-004-001\ne=experiments/arabidopsis-ascertainment\nexport PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\ndate -u '+Historical target retrieval completed by %Y-%m-%dT%H:%M:%SZ' >> \\\"\"'$d/chronology.txt\"\n/usr/bin/time -p /opt/anaconda3/bin/python \"$e/assess.py\" \"$d\" > \"$d/assessment.stdout\" 2> \"$d/assessment.stderr\"\n/usr/bin/time -p /opt/anaconda3/bin/python \"$e/check.py\" \"$d\" > \"$d/check.stdout\" 2> \"$d/check.stderr\"\n/usr/bin/time -p /opt/anaconda3/bin/python \"$e/candidates.py\" \"$d\" > \"$d/candidates.stdout\" 2> \"$d/candidates.stderr\"'"
+    },
+    {
+      "platform_index": 153,
+      "role": "first failed parser traceback",
+      "id": "exec-087c973f-a792-48f3-8e09-63d856654b7d",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "stdout_excerpt": "Traceback (most recent call last):\n  File \"/Users/aaroncorrigan-heyes/Documents/GitHub/IMPOSSIBLE/experiments/arabidopsis-ascertainment/assess.py\", line 160, in <module>\n    assess(parser.parse_args().run)\n    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/aaroncorrigan-heyes/Documents/GitHub/IMPOSSIBLE/experiments/arabidopsis-ascertainment/assess.py\", line 112, in assess\n    old=calls_from_vcf(run/'historical'/fn,sites,batch['accession'])\n  File \"/Users/aaroncorrigan-heyes/Documents/GitHub/IMPOSSIBLE/experiments/arabidopsis-ascertainment/assess.py\", line 29, in calls_from_vcf\n    assert len(row) == 10 and row[0] == '1' and int(row[1]) in sites, (path,num)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (PosixPath('evidence/arabidopsis-ascertainment/bio-004-001/historical/6986-01.vcf'), 19)\nreal 0.05\nuser 0.04\nsys 0.01\n##fileformat=VCFv4.1\n##FILTER=<ID=PASS,Description=\"All filters passed\">\n##FILTER=<ID=q30,Description=\"Quality below 30\">\n##INFO=<ID=DP,Number=1,Type=Integer,Description=\"Total Depth\">\n##FORMAT=<ID=GT,Number=1,Type=String,Description=\"Genotype\">\n##FORMAT=<ID=GQ,Number=1,Type=Integer,Description=\"Genotype Quality\">\n##FORMAT=<ID=DP,"
+    },
+    {
+      "platform_index": 157,
+      "role": "parser repair and execution",
+      "id": "exec-d7dae878-4868-4fb6-93b9-f332d93b4e78",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 4634,
+      "command": "/bin/zsh -lc 'd=evidence/arabidopsis-ascertainment/bio-004-001\ne=experiments/arabidopsis-ascertainment\nmv \"$d/assessment.stdout\" \"$d/assessment-attempt-01.stdout\"\nmv \"$d/assessment.stderr\" \"$d/assessment-attempt-01.stderr\"\ncp \"$e/assess.py\" \"$e/assess_exact.py\"\npython3 - <<'\"'PY'\nfrom pathlib import Path\np=Path('experiments/arabidopsis-ascertainment/assess_exact.py')\ntext=p.read_text()\ntext=text.replace('    entries = defaultdict(list)\\\\n','    entries = defaultdict(list)\\\\n    spanning_records = 0\\\\n',1)\ntext=text.replace(\\\"\\\"\\\"        assert len(row) == 10 and row[0] == '1' and int(row[1]) in sites, (path,num)\n        entries[int(row[1])].append((num,row))\n    return entries\\\"\\\"\\\",\\\"\\\"\\\"        assert len(row) == 10 and row[0] == '1', (path,num)\n        pos = int(row[1])\n        if pos in sites:\n            entries[pos].append((num,row))\n        else:\n            assert any(pos < target < pos + len(row[3]) for target in sites), (path,num)\n            spanning_records += 1\n    return entries, spanning_records\\\"\\\"\\\")\ntext=text.replace(\\\"    mapping={}\\\\n\\\",\\\"    mapping={}\\\\n    spanning_records={}\\\\n\\\",1)\ntext=text.replace(\\\"        old=calls_from_vcf(run/'historical'/fn,sites,batch['accession'])\\\",\\\"        old, spanning_records[fn] = calls_from_vcf(run/'historical'/fn,sites,batch['accession'])\\\")\ntext=text.replace(\\\"historical_api_files=len(files),\\\",\\\"historical_api_files=len(files),\\\\n                off_position_spanning_records=spanning_records,\\\")\np.write_text(text)\nPY\nsed -i '' 's|\\\"\"'$experiment/assess.py\"|\"$experiment/assess_exact.py\"|'\"' \\\"\"'$d/replay.sh\"\ncat >> \"$d/chronology.txt\" <<'\"'EOF'\nThe frozen parser aborted before computing outcomes because the API also returns deletion records starting upstream and spanning requested sites. The exact-position endpoint is unchanged. The corrected parser retains those source records, tallies them as off-position and uses the exact position for the SNP. If an exact-position record is absent its state remains missing, without attributing the spanning row to the target SNP. The original source and failed attempt are preserved.\nEOF\nshasum -a 256 \\\"\"'$e/assess_exact.py\" > \"$d/implementation-correction.sha256\"\nexport PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1\n/usr/bin/time -p /opt/anaconda3/bin/python \"$e/assess_exact.py\" \"$d\" > \"$d/assessment.stdout\" 2> \"$d/assessment.stderr\" && /usr/bin/time -p /opt/anaconda3/bin/python \"$e/check.py\" \"$d\" > \"$d/check.stdout\" 2> \"$d/check.stderr\" && /usr/bin/time -p /opt/anaconda3/bin/python \"$e/candidates.py\" \"$d\" > \"$d/candidates.stdout\" 2> \"$d/candidates.stderr\"'"
+    },
+    {
+      "platform_index": 168,
+      "role": "exploratory catalogue output",
+      "id": "exec-a4988814-33dc-4b42-94ff-276b404e8993",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0
+    },
+    {
+      "platform_index": 187,
+      "role": "hypothesis registry update",
+      "id": "exec-1efb29a6-e5af-453d-b301-87f1caa51332",
+      "type": "commandExecution",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 0,
+      "commandTruncated": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Frozen historical query plan verified at 2026-12-04T10:13:50Z
+Historical target retrieval completed by 2026-12-04T10:15:46Z
+The frozen parser aborted before computing outcomes because the API also returns deletion records starting upstream and spanning requested sites. The exact-position endpoint is unchanged. The corrected parser retains those source records, tallies them as off-position and uses the exact position for the SNP. If an exact-position record is absent its state remains missing, without attributing the spanning row to the target SNP. The original source and failed attempt are preserved.

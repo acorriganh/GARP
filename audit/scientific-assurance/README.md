@@ -14,6 +14,10 @@ The Division examines whether scientific claims deserve acceptance at their stat
 | **GARP-SV · Scientific Validity** | Examine discipline-specific methodology, assumptions, measurement validity, biological or physical plausibility, independent experimental replication, causal interpretation, scientific generalisation and study limitations. Decide what conclusion the evidence supports, including when calculations are correct. In mathematics, check the alignment of the question, definitions, theorem scope and interpretation. |
 | **GARP-OR · Originality and Scientific Contribution** | Verify primary literature, source versions, corrections and withdrawals. Examine precedence, equivalent formulations, priority, significance, manuscript suitability, external specialist review and publication and AI disclosure requirements. Distinguish new contributions, reproductions, elementary derivations, quantitative refinements and established mechanisms. A bounded search can establish its coverage and results. Priority requires affirmative evidence. |
 
+### Formal Verification Unit
+
+GARP-CV houses the permanent Formal Verification Unit under GARP-FV-001. It maintains the Lean instrument, proof and certificate workflows and declaration-level qualification records. [Unit and workflow](../../formal-verification/README.md)
+
 ## Chief Scientific Auditor
 
 The Chief commissions the audit, approves claim identifiers and evidence scope, routes decisions, and assigns one lead for each overlapping check. The Chief protects independent first assessments, coordinates proportionate follow-up, and reports claim-level acceptance recommendations, limitations, open issues and resource use to the Founding Director. Scientific disagreement is resolved by identifying the disputed assumption or evidence and, where useful, commissioning a focused check within scope. The report retains each position and its evidential basis even if the Chief recommends one disposition. The Chief preserves adverse findings and records the rationale for any decision to defer, narrow or end examination. The Director records final decisions separately.

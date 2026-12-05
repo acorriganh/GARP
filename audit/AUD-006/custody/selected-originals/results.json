@@ -1,0 +1,245 @@
+{
+  "matched_pairs": 465,
+  "historical_api_files": 20,
+  "off_position_spanning_records": {
+    "6986-01.vcf": 2,
+    "6986-02.vcf": 3,
+    "7111-01.vcf": 4,
+    "7111-02.vcf": 3,
+    "7273-01.vcf": 3,
+    "7328-01.vcf": 3,
+    "7328-02.vcf": 2,
+    "7377-01.vcf": 8,
+    "7377-02.vcf": 3,
+    "7419-01.vcf": 6,
+    "7419-02.vcf": 9,
+    "763-01.vcf": 5,
+    "763-02.vcf": 11,
+    "763-03.vcf": 3,
+    "9125-01.vcf": 9,
+    "9125-02.vcf": 8,
+    "9764-01.vcf": 7,
+    "9764-02.vcf": 3,
+    "9969-01.vcf": 6,
+    "9969-02.vcf": 2
+  },
+  "states_by_distance": {
+    "near": {
+      "correct_alternative": 331,
+      "missing_depth_unresolved": 90,
+      "explicit_reference": 33,
+      "incompatible_reference_representation": 4,
+      "explicit_low_depth": 1,
+      "missing_with_depth": 3,
+      "ambiguous_multiple_rows": 2,
+      "other_alternative": 1
+    },
+    "far": {
+      "correct_alternative": 334,
+      "missing_depth_unresolved": 84,
+      "incompatible_reference_representation": 13,
+      "explicit_reference": 22,
+      "missing_with_depth": 8,
+      "ambiguous_multiple_rows": 3,
+      "explicit_low_depth": 1
+    }
+  },
+  "states_by_accession": {
+    "7328": {
+      "near": {
+        "correct_alternative": 28,
+        "missing_depth_unresolved": 6,
+        "explicit_reference": 3
+      },
+      "far": {
+        "correct_alternative": 29,
+        "missing_depth_unresolved": 5,
+        "incompatible_reference_representation": 1,
+        "explicit_reference": 1,
+        "missing_with_depth": 1
+      }
+    },
+    "7419": {
+      "near": {
+        "correct_alternative": 31,
+        "incompatible_reference_representation": 2,
+        "missing_depth_unresolved": 12
+      },
+      "far": {
+        "correct_alternative": 38,
+        "missing_depth_unresolved": 5,
+        "ambiguous_multiple_rows": 1,
+        "incompatible_reference_representation": 1
+      }
+    },
+    "6986": {
+      "near": {
+        "correct_alternative": 28,
+        "explicit_low_depth": 1,
+        "missing_depth_unresolved": 11,
+        "missing_with_depth": 1,
+        "ambiguous_multiple_rows": 1
+      },
+      "far": {
+        "correct_alternative": 34,
+        "missing_depth_unresolved": 6,
+        "incompatible_reference_representation": 2
+      }
+    },
+    "9764": {
+      "near": {
+        "correct_alternative": 42,
+        "missing_depth_unresolved": 7,
+        "missing_with_depth": 1
+      },
+      "far": {
+        "correct_alternative": 37,
+        "missing_depth_unresolved": 10,
+        "missing_with_depth": 2,
+        "incompatible_reference_representation": 1
+      }
+    },
+    "7111": {
+      "near": {
+        "correct_alternative": 19,
+        "explicit_reference": 14,
+        "missing_depth_unresolved": 4,
+        "ambiguous_multiple_rows": 1,
+        "other_alternative": 1
+      },
+      "far": {
+        "explicit_reference": 12,
+        "correct_alternative": 24,
+        "missing_depth_unresolved": 3
+      }
+    },
+    "7377": {
+      "near": {
+        "correct_alternative": 34,
+        "missing_depth_unresolved": 7,
+        "incompatible_reference_representation": 1
+      },
+      "far": {
+        "correct_alternative": 34,
+        "missing_depth_unresolved": 6,
+        "missing_with_depth": 2
+      }
+    },
+    "9125": {
+      "near": {
+        "correct_alternative": 45,
+        "missing_depth_unresolved": 10
+      },
+      "far": {
+        "correct_alternative": 45,
+        "missing_depth_unresolved": 6,
+        "incompatible_reference_representation": 2,
+        "ambiguous_multiple_rows": 1,
+        "missing_with_depth": 1
+      }
+    },
+    "7273": {
+      "near": {
+        "correct_alternative": 11,
+        "explicit_reference": 16,
+        "missing_with_depth": 1,
+        "missing_depth_unresolved": 4
+      },
+      "far": {
+        "correct_alternative": 20,
+        "incompatible_reference_representation": 1,
+        "explicit_reference": 9,
+        "missing_with_depth": 1,
+        "missing_depth_unresolved": 1
+      }
+    },
+    "9969": {
+      "near": {
+        "missing_depth_unresolved": 20,
+        "correct_alternative": 27,
+        "incompatible_reference_representation": 1
+      },
+      "far": {
+        "missing_depth_unresolved": 27,
+        "correct_alternative": 18,
+        "incompatible_reference_representation": 3
+      }
+    },
+    "763": {
+      "near": {
+        "correct_alternative": 66,
+        "missing_depth_unresolved": 9
+      },
+      "far": {
+        "explicit_low_depth": 1,
+        "correct_alternative": 55,
+        "missing_depth_unresolved": 15,
+        "ambiguous_multiple_rows": 1,
+        "incompatible_reference_representation": 2,
+        "missing_with_depth": 1
+      }
+    }
+  },
+  "callable_pairs": 281,
+  "callable_pairs_by_accession": {
+    "7328": 27,
+    "7419": 26,
+    "6986": 23,
+    "9764": 31,
+    "7111": 30,
+    "7377": 26,
+    "9125": 37,
+    "7273": 24,
+    "9969": 10,
+    "763": 47
+  },
+  "callable_pairs_after_accession_gate": 281,
+  "qualifying_accessions": [
+    "6986",
+    "7111",
+    "7273",
+    "7328",
+    "7377",
+    "7419",
+    "763",
+    "9125",
+    "9764",
+    "9969"
+  ],
+  "eligibility_gate": true,
+  "primary": {
+    "estimate": 0.0325,
+    "interval": [
+      -0.05,
+      0.15627997314084274
+    ],
+    "accession_estimates": {
+      "7328": 0.0,
+      "7419": 0.0,
+      "6986": 0.0,
+      "9764": 0.0,
+      "7111": 0.03333333333333333,
+      "7377": 0.0,
+      "9125": 0.0,
+      "7273": 0.2916666666666667,
+      "9969": 0.0,
+      "763": 0.0
+    },
+    "leave_one_out": {
+      "7328": 0.036111111111111115,
+      "7419": 0.036111111111111115,
+      "6986": 0.036111111111111115,
+      "9764": 0.036111111111111115,
+      "7111": 0.03240740740740741,
+      "7377": 0.036111111111111115,
+      "9125": 0.036111111111111115,
+      "7273": 0.003703703703703704,
+      "9969": 0.036111111111111115,
+      "763": 0.036111111111111115
+    },
+    "event_clusters": 180,
+    "replicates": 4000,
+    "seed": 20261204
+  },
+  "decision": "target unresolved"
+}

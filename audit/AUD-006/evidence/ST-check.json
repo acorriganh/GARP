@@ -1,0 +1,310 @@
+{
+  "strict_geometry_pairs": 68,
+  "neighborhood_geometry": {
+    "pairs": 465,
+    "same_cut": 132,
+    "min_separation": 765,
+    "median_separation": 90588,
+    "max_separation": 249248
+  },
+  "no0_matching_check": {
+    "near_candidates": 200,
+    "far_candidates": 316,
+    "edges": 181,
+    "independently_computed_max": 32
+  },
+  "arm_callability_status": {
+    "YY": 281,
+    "NY": 75,
+    "NN": 26,
+    "YN": 83
+  },
+  "primary": {
+    "n": 281,
+    "near_only": 16,
+    "far_only": 8,
+    "both_ref": 11,
+    "estimate": 0.0325
+  },
+  "point_by_accession": {
+    "7328": {
+      "n": 27,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 1,
+      "estimate": 0.0,
+      "matched": 37
+    },
+    "7419": {
+      "n": 26,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 45
+    },
+    "6986": {
+      "n": 23,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 42
+    },
+    "9764": {
+      "n": 31,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 50
+    },
+    "7111": {
+      "n": 30,
+      "near_only": 8,
+      "far_only": 7,
+      "both_ref": 4,
+      "estimate": 0.03333333333333333,
+      "matched": 39
+    },
+    "7377": {
+      "n": 26,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 42
+    },
+    "9125": {
+      "n": 37,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 55
+    },
+    "7273": {
+      "n": 24,
+      "near_only": 8,
+      "far_only": 1,
+      "both_ref": 6,
+      "estimate": 0.2916666666666667,
+      "matched": 32
+    },
+    "9969": {
+      "n": 10,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 48
+    },
+    "763": {
+      "n": 47,
+      "near_only": 0,
+      "far_only": 0,
+      "both_ref": 0,
+      "estimate": 0.0,
+      "matched": 75
+    }
+  },
+  "no0_leave_out": {
+    "n": 257,
+    "near_only": 8,
+    "far_only": 7,
+    "both_ref": 5,
+    "estimate": 0.003703703703703704
+  },
+  "no0_discordant": {
+    "near_cuts_for_near_only": [
+      1523120,
+      5988148,
+      8308941,
+      18276366,
+      26944118,
+      29694414
+    ],
+    "near_cuts_for_all_discordances": [
+      1523120,
+      5988148,
+      8308941,
+      18276366,
+      26076354,
+      26944118,
+      29694414
+    ],
+    "far_cuts": [
+      1380830,
+      5843679,
+      8266825,
+      18297471,
+      26200607,
+      27135097,
+      29808503
+    ],
+    "same_cut_pairs": 0
+  },
+  "same_exact_cut": {
+    "n": 84,
+    "near_only": 2,
+    "far_only": 2,
+    "both_ref": 6,
+    "estimate": 0.0
+  },
+  "different_exact_cut": {
+    "n": 197,
+    "near_only": 14,
+    "far_only": 6,
+    "both_ref": 5,
+    "estimate": 0.0392156862745098
+  },
+  "all_geometry_descriptive_calls": {
+    "near": {
+      "correct_alternative": 331,
+      "missing_depth_unresolved": 90,
+      "explicit_reference": 33,
+      "incompatible_reference_representation": 4,
+      "explicit_low_depth": 1,
+      "missing_with_depth": 3,
+      "ambiguous_multiple_rows": 2,
+      "other_alternative": 1
+    },
+    "far": {
+      "correct_alternative": 334,
+      "missing_depth_unresolved": 84,
+      "incompatible_reference_representation": 13,
+      "explicit_reference": 22,
+      "missing_with_depth": 8,
+      "ambiguous_multiple_rows": 3,
+      "explicit_low_depth": 1
+    }
+  },
+  "shared_clusters_across_accessions": 52,
+  "shared_snp_coordinates": {
+    "total": 59,
+    "different_arm": 0,
+    "different_cut_cluster": 0
+  },
+  "candidate_cuts_vs_complete_cuts": {
+    "candidate": 217,
+    "complete": 184
+  },
+  "candidate_cut_nonempty_groups": 180,
+  "frozen_bootstrap": {
+    "group_count": 180,
+    "same_group_pairs": 84,
+    "interval": [
+      -0.05,
+      0.15627997314084274
+    ],
+    "zero_weight_draws": {
+      "7377": 1
+    },
+    "zero_weight_selected": {
+      "7377": 1
+    },
+    "omitted_selected_copies_per_draw": {
+      "0": 3999,
+      "1": 1
+    },
+    "interval_for_draws_without_omissions": [
+      -0.05,
+      0.15628665435621952
+    ],
+    "max_absolute_delta_vs_archived": 0.0,
+    "archived_interval": [
+      -0.05,
+      0.15627997314084274
+    ]
+  },
+  "sensitivities": {
+    "crossed_snp_tiles_250000_shift_0": {
+      "group_count": 79,
+      "same_group_pairs": 186,
+      "interval": [
+        -0.044002941176470585,
+        0.1411764705882353
+      ],
+      "zero_weight_draws": {
+        "9969": 6
+      },
+      "zero_weight_selected": {
+        "9969": 5
+      },
+      "omitted_selected_copies_per_draw": {
+        "0": 3995,
+        "1": 3,
+        "2": 2
+      },
+      "interval_for_draws_without_omissions": [
+        -0.04401764705882352,
+        0.1411764705882353
+      ]
+    },
+    "crossed_snp_tiles_250000_shift_125000": {
+      "group_count": 81,
+      "same_group_pairs": 164,
+      "interval": [
+        -0.04466173469387755,
+        0.15
+      ],
+      "zero_weight_draws": {
+        "9969": 9,
+        "7377": 2
+      },
+      "zero_weight_selected": {
+        "9969": 8,
+        "7377": 1
+      },
+      "omitted_selected_copies_per_draw": {
+        "0": 3991,
+        "2": 5,
+        "1": 3,
+        "4": 1
+      },
+      "interval_for_draws_without_omissions": [
+        -0.04449659863945578,
+        0.15
+      ]
+    },
+    "crossed_snp_tiles_500000_shift_0": {
+      "group_count": 50,
+      "same_group_pairs": 229,
+      "interval": [
+        -0.04,
+        0.1371660401002507
+      ],
+      "zero_weight_draws": {
+        "9969": 6
+      },
+      "zero_weight_selected": {
+        "9969": 1
+      },
+      "omitted_selected_copies_per_draw": {
+        "0": 3999,
+        "1": 1
+      },
+      "interval_for_draws_without_omissions": [
+        -0.04,
+        0.13718922305764386
+      ]
+    },
+    "accession_only": {
+      "group_count": 1,
+      "same_group_pairs": 281,
+      "interval": [
+        0.0,
+        0.09416666666666666
+      ],
+      "zero_weight_draws": {},
+      "zero_weight_selected": {},
+      "omitted_selected_copies_per_draw": {
+        "0": 4000
+      },
+      "interval_for_draws_without_omissions": [
+        0.0,
+        0.09416666666666666
+      ]
+    }
+  }
+}

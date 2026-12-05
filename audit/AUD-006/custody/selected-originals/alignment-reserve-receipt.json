@@ -1,0 +1,199 @@
+{
+  "commands": [
+    {
+      "label": "7377-fwd",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "evidence/arabidopsis-ascertainment/bio-004-001/inputs/reference-genome.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/7377-chr1.fa"
+      ],
+      "wall_seconds": 33.262399165992974,
+      "chr1": "CP138091.1",
+      "chr1_length": 33899420
+    },
+    {
+      "label": "7377-rev",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/7377.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/tair10-chr1.fa"
+      ],
+      "wall_seconds": 29.043836541997734,
+      "chr1": "CP138091.1",
+      "chr1_length": 33899420
+    },
+    {
+      "label": "9125-fwd",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "evidence/arabidopsis-ascertainment/bio-004-001/inputs/reference-genome.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/9125-chr1.fa"
+      ],
+      "wall_seconds": 37.60276779200649,
+      "chr1": "CM072572.1",
+      "chr1_length": 32690734
+    },
+    {
+      "label": "9125-rev",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/9125.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/tair10-chr1.fa"
+      ],
+      "wall_seconds": 32.55711904200143,
+      "chr1": "CM072572.1",
+      "chr1_length": 32690734
+    },
+    {
+      "label": "7273-fwd",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "evidence/arabidopsis-ascertainment/bio-004-001/inputs/reference-genome.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/7273-chr1.fa"
+      ],
+      "wall_seconds": 36.14382170799945,
+      "chr1": "CP138076.1",
+      "chr1_length": 34124826
+    },
+    {
+      "label": "7273-rev",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/7273.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/tair10-chr1.fa"
+      ],
+      "wall_seconds": 28.154083583998727,
+      "chr1": "CP138076.1",
+      "chr1_length": 34124826
+    },
+    {
+      "label": "9969-fwd",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "evidence/arabidopsis-ascertainment/bio-004-001/inputs/reference-genome.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/9969-chr1.fa"
+      ],
+      "wall_seconds": 39.57382445799885,
+      "chr1": "CP138141.1",
+      "chr1_length": 33656486
+    },
+    {
+      "label": "9969-rev",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/9969.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/tair10-chr1.fa"
+      ],
+      "wall_seconds": 39.68851924999035,
+      "chr1": "CP138141.1",
+      "chr1_length": 33656486
+    },
+    {
+      "label": "763-fwd",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "evidence/arabidopsis-ascertainment/bio-004-001/inputs/reference-genome.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/763-chr1.fa"
+      ],
+      "wall_seconds": 37.77679783401254,
+      "chr1": "CP138026.1",
+      "chr1_length": 32947990
+    },
+    {
+      "label": "763-rev",
+      "command": [
+        "/private/tmp/impossible-bio004-minimap2",
+        "-t",
+        "2",
+        "-x",
+        "asm5",
+        "-c",
+        "--cs=short",
+        "-N",
+        "8",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/763.fa.gz",
+        "/var/folders/mk/3c2n9hw53j1dtmztfcq_qdj00000gn/T/bio004-align-ankaj0j4/tair10-chr1.fa"
+      ],
+      "wall_seconds": 33.74799812499259,
+      "chr1": "CP138026.1",
+      "chr1_length": 32947990
+    }
+  ],
+  "elapsed_seconds": 362.36755595798604,
+  "child_user_seconds": 349.268944,
+  "child_system_seconds": 3.156505,
+  "child_peak_rss_bytes": 2636890112,
+  "reference_chr1_length": 30427671
+}

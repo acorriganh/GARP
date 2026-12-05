@@ -1,0 +1,230 @@
+{
+  "7328": {
+    "strict_n": 7,
+    "local_n": 37,
+    "local_geometry": {
+      "far_reciprocal": 817,
+      "near_reciprocal": 338,
+      "near_gene_flanks": 228,
+      "far_gene_flanks": 357,
+      "max_pairs": 37
+    },
+    "events": {
+      "forward_segments_eligible": 398,
+      "SNP:eligible": 68976,
+      "other_indel_events_outside_scope": 15831,
+      "INS:eligible": 87,
+      "INS:insufficient_insertion_anchors_or_span": 102,
+      "forward_segments_ineligible": 1416,
+      "SNP:overlapping_alternative_alignment": 81,
+      "SNP:base_or_sequence_mismatch": 101,
+      "SNP:no_unique_reciprocal_event": 260,
+      "INS:no_unique_reciprocal_event": 2
+    }
+  },
+  "7419": {
+    "strict_n": 3,
+    "local_n": 45,
+    "local_geometry": {
+      "far_reciprocal": 941,
+      "near_reciprocal": 329,
+      "near_gene_flanks": 202,
+      "far_gene_flanks": 347,
+      "max_pairs": 45
+    },
+    "events": {
+      "forward_segments_eligible": 367,
+      "SNP:eligible": 65223,
+      "other_indel_events_outside_scope": 14999,
+      "INS:eligible": 115,
+      "SNP:overlapping_alternative_alignment": 34,
+      "INS:insufficient_insertion_anchors_or_span": 102,
+      "forward_segments_ineligible": 1080,
+      "SNP:no_unique_reciprocal_event": 263,
+      "SNP:base_or_sequence_mismatch": 1,
+      "INS:no_unique_reciprocal_event": 1
+    }
+  },
+  "6986": {
+    "strict_n": 5,
+    "local_n": 42,
+    "local_geometry": {
+      "near_reciprocal": 332,
+      "far_reciprocal": 847,
+      "near_gene_flanks": 228,
+      "far_gene_flanks": 370,
+      "max_pairs": 42
+    },
+    "events": {
+      "forward_segments_eligible": 371,
+      "SNP:eligible": 64519,
+      "other_indel_events_outside_scope": 14737,
+      "INS:eligible": 101,
+      "forward_segments_ineligible": 1146,
+      "INS:insufficient_insertion_anchors_or_span": 88,
+      "SNP:no_unique_reciprocal_event": 5,
+      "SNP:overlapping_alternative_alignment": 29,
+      "SNP:base_or_sequence_mismatch": 1
+    }
+  },
+  "9764": {
+    "strict_n": 10,
+    "local_n": 50,
+    "local_geometry": {
+      "far_reciprocal": 1319,
+      "near_reciprocal": 385,
+      "near_gene_flanks": 208,
+      "far_gene_flanks": 542,
+      "max_pairs": 50
+    },
+    "events": {
+      "forward_segments_ineligible": 1769,
+      "forward_segments_eligible": 479,
+      "other_indel_events_outside_scope": 17322,
+      "SNP:eligible": 79964,
+      "INS:insufficient_insertion_anchors_or_span": 107,
+      "INS:eligible": 102,
+      "SNP:no_unique_reciprocal_event": 19,
+      "INS:no_unique_reciprocal_event": 2,
+      "SNP:base_or_sequence_mismatch": 100,
+      "SNP:overlapping_alternative_alignment": 37
+    }
+  },
+  "7111": {
+    "strict_n": 7,
+    "local_n": 39,
+    "local_geometry": {
+      "far_reciprocal": 920,
+      "near_reciprocal": 358,
+      "near_gene_flanks": 239,
+      "far_gene_flanks": 324,
+      "max_pairs": 39
+    },
+    "events": {
+      "forward_segments_eligible": 351,
+      "other_indel_events_outside_scope": 14901,
+      "SNP:eligible": 64903,
+      "INS:eligible": 106,
+      "INS:insufficient_insertion_anchors_or_span": 105,
+      "forward_segments_ineligible": 1092,
+      "SNP:overlapping_alternative_alignment": 39,
+      "SNP:base_or_sequence_mismatch": 100,
+      "SNP:no_unique_reciprocal_event": 264,
+      "INS:no_unique_reciprocal_event": 1
+    }
+  },
+  "7377": {
+    "strict_n": 4,
+    "local_n": 42,
+    "local_geometry": {
+      "far_reciprocal": 1090,
+      "near_reciprocal": 347,
+      "near_gene_flanks": 201,
+      "far_gene_flanks": 509,
+      "max_pairs": 42
+    },
+    "events": {
+      "forward_segments_eligible": 368,
+      "SNP:eligible": 65400,
+      "other_indel_events_outside_scope": 14688,
+      "SNP:base_or_sequence_mismatch": 101,
+      "INS:insufficient_insertion_anchors_or_span": 103,
+      "INS:eligible": 114,
+      "forward_segments_ineligible": 1067,
+      "SNP:no_unique_reciprocal_event": 136,
+      "SNP:overlapping_alternative_alignment": 34,
+      "INS:no_unique_reciprocal_event": 1,
+      "INS:overlapping_alternative_alignment": 1
+    }
+  },
+  "9125": {
+    "strict_n": 7,
+    "local_n": 55,
+    "local_geometry": {
+      "far_reciprocal": 881,
+      "near_reciprocal": 333,
+      "near_gene_flanks": 232,
+      "far_gene_flanks": 356,
+      "max_pairs": 55
+    },
+    "events": {
+      "forward_segments_eligible": 386,
+      "other_indel_events_outside_scope": 15265,
+      "SNP:eligible": 66874,
+      "forward_segments_ineligible": 1210,
+      "INS:insufficient_insertion_anchors_or_span": 104,
+      "INS:eligible": 102,
+      "SNP:overlapping_alternative_alignment": 30,
+      "SNP:base_or_sequence_mismatch": 101,
+      "SNP:no_unique_reciprocal_event": 2
+    }
+  },
+  "7273": {
+    "strict_n": 4,
+    "local_n": 32,
+    "local_geometry": {
+      "far_reciprocal": 835,
+      "near_reciprocal": 322,
+      "near_gene_flanks": 200,
+      "far_gene_flanks": 316,
+      "max_pairs": 32
+    },
+    "events": {
+      "forward_segments_eligible": 367,
+      "SNP:eligible": 66269,
+      "other_indel_events_outside_scope": 15155,
+      "SNP:base_or_sequence_mismatch": 101,
+      "INS:eligible": 102,
+      "forward_segments_ineligible": 1103,
+      "INS:insufficient_insertion_anchors_or_span": 92,
+      "SNP:overlapping_alternative_alignment": 58,
+      "INS:no_unique_reciprocal_event": 3,
+      "SNP:no_unique_reciprocal_event": 276
+    }
+  },
+  "9969": {
+    "strict_n": 9,
+    "local_n": 48,
+    "local_geometry": {
+      "far_reciprocal": 863,
+      "near_reciprocal": 301,
+      "near_gene_flanks": 196,
+      "far_gene_flanks": 378,
+      "max_pairs": 48
+    },
+    "events": {
+      "forward_segments_eligible": 391,
+      "SNP:eligible": 72809,
+      "other_indel_events_outside_scope": 16436,
+      "INS:eligible": 98,
+      "INS:insufficient_insertion_anchors_or_span": 101,
+      "forward_segments_ineligible": 1143,
+      "SNP:overlapping_alternative_alignment": 38,
+      "SNP:no_unique_reciprocal_event": 17,
+      "SNP:base_or_sequence_mismatch": 101,
+      "INS:no_unique_reciprocal_event": 1
+    }
+  },
+  "763": {
+    "strict_n": 12,
+    "local_n": 75,
+    "local_geometry": {
+      "far_reciprocal": 757,
+      "near_reciprocal": 374,
+      "near_gene_flanks": 272,
+      "far_gene_flanks": 356,
+      "max_pairs": 75
+    },
+    "events": {
+      "forward_segments_ineligible": 1217,
+      "forward_segments_eligible": 375,
+      "SNP:eligible": 64315,
+      "other_indel_events_outside_scope": 14696,
+      "INS:eligible": 93,
+      "INS:insufficient_insertion_anchors_or_span": 87,
+      "SNP:overlapping_alternative_alignment": 61,
+      "SNP:no_unique_reciprocal_event": 17,
+      "SNP:base_or_sequence_mismatch": 100
+    }
+  }
+}

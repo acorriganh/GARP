@@ -1,0 +1,5 @@
+# Aristotle service boundary
+
+Checked against Harmonic's official documentation on 4 December 2026. Its current SDK is `aristotlelib`. The current service accepts C, Rust and Verilog verification projects. Lean-only projects and pure mathematical work are unsupported. Prior Aristotle mathematical capabilities and legacy client methods do not establish current service availability. Projects can consume credits. [Official FAQ](https://docs.harmonic.fun/faq) · [SDK reference](https://aristotle.harmonic.fun/docs/api) · [Official repository](https://github.com/harmonic-ai/aristotle)
+
+The local adapter reports an offline capability decision using the documented language contract. Exit 2 means the service does not support the proposed language. Exit 3 means the language is supported and outbound work requires separate authorisation. It reads no source file or credentials and contains no transport. GARP-FV-001 uses local Lean for mathematical proof checking. A live adapter would require a confirmed service, reviewed data and credit boundaries, explicit authorised inputs, a pinned SDK and local checking of every resulting proof.

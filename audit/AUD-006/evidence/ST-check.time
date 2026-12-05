@@ -1,0 +1,4 @@
+{"python": "3.13.5", "numpy": "2.1.3", "platform": "darwin", "elapsed_main_seconds": 1.2091932079929393, "user_cpu_seconds": 1.211488, "system_cpu_seconds": 0.027725999999999997, "peak_rss": 44138496, "peak_rss_unit": "bytes"}
+real 1.30
+user 1.22
+sys 0.02

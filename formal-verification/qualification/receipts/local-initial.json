@@ -1,0 +1,258 @@
+{
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "inspected_axioms": {
+    "GarpFV.sidon_iff_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.checkWitness_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.checkExhaustion_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.omission_witnesses_179": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.semiprime_retained_factor_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.semiprime_card_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.omission_witnesses_through_185": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.g82_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.h34_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.h125_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.h178_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.g200_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.h256_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.ten_windows_infeasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GarpFV.IMP002.h126_infeasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "inputs_sha256": {
+    "GarpFV/Certificate.lean": "4101946b6f9deea70076bb576ffe199e768cc840890e55b85d827fe9ca7f7ed3",
+    "GarpFV/Definitions.lean": "8fad04d04625cc2d558b0e01bd5c8ff84cf663fe5679fdcd9b71573b3b1feb13",
+    "GarpFV/IMP002.lean": "778fd141279153906f2ac43440605620f72a628b002fe2490cd6ed8587839584",
+    "GarpFV/LowerThresholds.lean": "cd76a6fde8aa003dc498acd8ba7050b04b70949ef943ced1de74144b75253438",
+    "GarpFV/Semiprime.lean": "172142591ceeb68075f7463d7e74593c5aa6b9151f42a2bff9924af845d7fc88",
+    "GarpFV/Thresholds.lean": "d2d54e8c1ff82f5c6669698f3408b3276a8827344c6f18a8e8334b92693d6e18",
+    "GarpFV/Trace.lean": "c01ec1ed869d47acf54ba1bd4e593c4baaa1176d93d8fd7629e5d7e12da7ce15",
+    "GarpFV/Upper126.lean": "8fda71f82dbbc7aeb4058b700be71bb25814186f76c0c489afaa9c4315aef62b",
+    "GarpFV/WindowRefutation.lean": "8b6b80757ceb1928e089e9c7c088e6c27a1c6151405d05989f4966d48bab60ea",
+    "GarpFV/WindowWitness.lean": "cdca6bdbeadd2109c03527e4699fb46783224fd1fb1e8f909e5c9b95a656a95a",
+    "GarpFV.lean": "edaa662305c6a84074d83bda4f1658acc21ccc6a365a1c43ba42a54f825bcace",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "lake-manifest.json": "cf528143a72f9015a0d64d32e53db54b33feeccf5ce123ba69d2692eb631a702",
+    "lakefile.toml": "967fbb5bd6e750fd9ea8c33d3ac9763530d7fea4dcd21c3bd3288c6f9c6f542c",
+    "qualification/Scope.lean": "41e31b0497e009293e1f230386ca9095a347276ffa637f688cb54310c469e124",
+    "qualification/run.py": "56a6f85c0e595bf11c5d1292c60f9a2b7a4181f58ca11ff7f535cecc9803901d",
+    "qualification/fixtures/AlteredStatement.lean": "7d06068ee4a8ac58693e6109d0c8d6f0c7e66605efe1fd8b2f3aca783d1abd49",
+    "qualification/fixtures/Incomplete.lean": "c810688ad0ea6f57dbee4aad5f9c0cb444a786d9e1cbb54f85bd6c4424e38c01",
+    "qualification/fixtures/IncorrectCertificate.lean": "487adb76864f948986274fa5377c6af1ffc880cb91292f23993b3a8b5375d100",
+    "qualification/fixtures/OmittedBranch.lean": "6d4c766362b6a6b83d7086d0e08d6095caf68b9c0841204b05128d127f74a7d1",
+    "qualification/fixtures/Sorry.lean": "2474d7080eb179d6f57812aed696fbfde7ec0af0cffaea9e4cb58739c8f09b73",
+    "qualification/fixtures/UnauthorizedAxiom.lean": "9751cbee759900f48bb0c9249d2bf8ef3c18b3cb2f276fcb0d303c0931767dc1",
+    "qualification/fixtures/Valid.lean": "459f4191ada59108801bc90103b48e8052614509d979b30900eb3585a9a92577"
+  },
+  "checks": [
+    {
+      "name": "Lean version",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 0.559,
+      "output": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)\n"
+    },
+    {
+      "name": "Lake version",
+      "command": [
+        "lake",
+        "--version"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 0.055,
+      "output": "Lake version 5.0.0-src+797c613 (Lean version 4.24.0)\n"
+    },
+    {
+      "name": "Local build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 3.814,
+      "output": "\u2714 [734/736] Built GarpFV.Upper126 (2.3s)\n\u2714 [735/736] Built GarpFV (838ms)\nBuild completed successfully (736 jobs).\n"
+    },
+    {
+      "name": "Statement and transitive axiom inspection",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/Scope.lean"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 1.688,
+      "output": "'GarpFV.sidon_iff_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.checkWitness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.checkExhaustion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.omission_witnesses_179' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.semiprime_retained_factor_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.semiprime_card_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.omission_witnesses_through_185' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.g82_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.h34_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.h125_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.h178_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.g200_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.h256_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.ten_windows_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GarpFV.IMP002.h126_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "Valid proof and certificate controls",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/Valid.lean"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 1.531,
+      "output": ""
+    },
+    {
+      "name": "Incomplete",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/Incomplete.lean"
+      ],
+      "exit_code": 1,
+      "passed": true,
+      "elapsed_seconds": 0.621,
+      "output": "qualification/fixtures/Incomplete.lean:1:56: error: unsolved goals\na b : Nat\n\u22a2 a = b\n"
+    },
+    {
+      "name": "AlteredStatement",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/AlteredStatement.lean"
+      ],
+      "exit_code": 1,
+      "passed": true,
+      "elapsed_seconds": 0.645,
+      "output": "qualification/fixtures/AlteredStatement.lean:4:27: error: Type mismatch\n  submitted_bound\nhas type\n  4 < 7\nbut is expected to have type\n  4 < 6\n"
+    },
+    {
+      "name": "IncorrectCertificate",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/IncorrectCertificate.lean"
+      ],
+      "exit_code": 1,
+      "passed": true,
+      "elapsed_seconds": 1.325,
+      "output": "qualification/fixtures/IncorrectCertificate.lean:5:2: error: Tactic `decide` proved that the proposition\n  GarpFV.checkWitness 4 2 \u2205 (GarpFV.interiorStarts 4 2) {1, 2, 4} = true\nis false\n"
+    },
+    {
+      "name": "OmittedBranch",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/OmittedBranch.lean"
+      ],
+      "exit_code": 1,
+      "passed": true,
+      "elapsed_seconds": 1.249,
+      "output": "qualification/fixtures/OmittedBranch.lean:5:2: error: Tactic `decide` proved that the proposition\n  GarpFV.checkExhaustion 1 1 \u2205 \u2205 {\u2205} = true\nis false\n"
+    },
+    {
+      "name": "Sorry rejected by axiom policy",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/Sorry.lean"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 0.6,
+      "output": "qualification/fixtures/Sorry.lean:2:8: warning: declaration uses 'sorry'\n'qualification_sorry' depends on axioms: [sorryAx]\n"
+    },
+    {
+      "name": "UnauthorizedAxiom rejected by axiom policy",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "qualification/fixtures/UnauthorizedAxiom.lean"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 0.605,
+      "output": "'qualification_uses_unauthorized' depends on axioms: [qualification_unauthorized]\n"
+    }
+  ]
+}

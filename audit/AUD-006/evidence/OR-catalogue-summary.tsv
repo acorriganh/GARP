@@ -1,0 +1,40 @@
+source	TAIR10_Chr1_pos	REF	candidate_ALT	interval	returned_records	native_overlapping_records	exact_ALT	direct_match_evidence
+DartMap v2	3068928	A	G	3068800-3068968	3		False	
+DartMap v2	7499840	C	T	7499712-7499880	6		False	
+DartMap v2	10851307	C	T	10851179-10851387	10		False	
+DartMap v2	10851347	T	C	10851179-10851387	10	10851347 T>C	True	"[{""fields"":[""1"",""10851347"",""1_10851347"",""T"",""C"",""187088"",""PASS"",""AC=271;AF=0.954;AN=284;BaseQRankSum=0.366;ClippingRankSum=0;DP=1498;ExcessHet=-0;FS=0;InbreedingCoeff=0.6453;MQ=43.96;MQRankSum=0.431;POSITIVE_TRAIN_SITE;QD=33.7;ReadPosRankSum=0.108;SOR=1.222;VQSLOD=8.08;culprit=ExcessHet"",""GT:AD:DP:GQ:PGT:PID:PL""],""GT_counts"":{""1/1"":134,""./."":61,""0/0"":5,""0/1"":3},""GT_counts_first_192"":{""1/1"":131,""./."":54,""0/0"":5,""0/1"":2}}]"
+DartMap v2	24201371	A	G	24201243-24201411	7		False	
+DartMap v2	25339755	G	A	25339627-25339801	10		False	
+DartMap v2	25339756	G	T	25339627-25339801	10		False	
+DartMap v2	25339758	C	G	25339627-25339801	10		False	
+DartMap v2	25339761	T	C	25339627-25339801	10		False	
+DartMap v2	25445743	A	T	25445615-25445783	6	25445743 A>T	True	"[{""fields"":[""1"",""25445743"",""1_25445743"",""A"",""T"",""671468"",""PASS"",""AC=382;AF=0.941;AN=406;BaseQRankSum=-0.451;ClippingRankSum=0;DP=2065;ExcessHet=-0;FS=0;InbreedingCoeff=0.6766;MQ=57.66;MQRankSum=0;POSITIVE_TRAIN_SITE;QD=32.35;ReadPosRankSum=0;SOR=0.763;VQSLOD=16.16;culprit=ExcessHet"",""GT:AD:DP:GQ:PGT:PID:PL""],""GT_counts"":{""1/1"":191,""0/0"":12},""GT_counts_first_192"":{""1/1"":181,""0/0"":11}}]"
+DartMap v2	28367842	G	A	28367714-28367882	1		False	
+DartMap v2	28714451	A	T	28714323-28714491	5		False	
+DartMap v2	29472346	A	T	29472218-29472386	4		False	
+1001G v3.1 group	3068928	A	G	3068800-3068968	13		False	
+1001G v3.1 group	7499840	C	T	7499712-7499880	32	7499839 AC>A | 7499840 C>T,CT	True	"[{""fields"":[""1"",""7499840"",""."",""C"",""T,CT"",""40"",""PASS"",""DP=14620"",""GT:GQ:DP""],""GT_counts"":{""./."":1134,""2|2"":1},""Qar-8a"":""./.:40:48"",""variant_carriers"":{""2"":[[""9824"",""IP-Bes-5""]]}}]"
+1001G v3.1 group	10851307	C	T	10851179-10851387	19		False	
+1001G v3.1 group	10851347	T	C	10851179-10851387	19	10851347 T>C	True	"[{""fields"":[""1"",""10851347"",""."",""T"",""C"",""40"",""PASS"",""DP=4846"",""GT:GQ:DP""],""GT_counts"":{""./."":804,""0|0"":321,""1|1"":10},""Qar-8a"":""./.:.:.""}]"
+1001G v3.1 group	24201371	A	G	24201243-24201411	34	24201371 A>G,AG	True	"[{""fields"":[""1"",""24201371"",""."",""A"",""G,AG"",""40"",""PASS"",""DP=15260"",""GT:GQ:DP""],""GT_counts"":{""./."":1133,""2|2"":1,""2/2"":1},""Qar-8a"":""./.:40:99"",""variant_carriers"":{""2"":[[""8366"",""Rd-0""],[""9659"",""Pigna-1""]]}}]"
+1001G v3.1 group	25339755	G	A	25339627-25339801	9		False	
+1001G v3.1 group	25339756	G	T	25339627-25339801	9		False	
+1001G v3.1 group	25339758	C	G	25339627-25339801	9		False	
+1001G v3.1 group	25339761	T	C	25339627-25339801	9	25339761 T>C	True	"[{""fields"":[""1"",""25339761"",""."",""T"",""C"",""30"",""PASS"",""DP=3"",""GT:GQ:DP""],""GT_counts"":{""./."":1134,""1|1"":1},""Qar-8a"":""./.:.:.""}]"
+1001G v3.1 group	25445743	A	T	25445615-25445783	18	25445743 A>T	True	"[{""fields"":[""1"",""25445743"",""."",""A"",""T"",""40"",""PASS"",""DP=7755"",""GT:GQ:DP""],""GT_counts"":{""./."":384,""0|0"":70,""1|1"":681},""Qar-8a"":""./.:.:.""}]"
+1001G v3.1 group	28367842	G	A	28367714-28367882	17	28367842 G>A	True	"[{""fields"":[""1"",""28367842"",""."",""G"",""A"",""40"",""PASS"",""DP=18704"",""GT:GQ:DP""],""GT_counts"":{""./."":50,""0|0"":1084,""1|1"":1},""Qar-8a"":""1|1:40:76"",""variant_carriers"":{""1"":[[""9764"",""Qar-8a""]]}}]"
+1001G v3.1 group	28714451	A	T	28714323-28714491	27	28714450 TA>AA,TAA,TTAA,TAAA,TTTAA,TTAAA,TTTAAA,T | 28714451 A>T,AT	True	"[{""fields"":[""1"",""28714451"",""."",""A"",""T,AT"",""40"",""PASS"",""DP=8754"",""GT:GQ:DP""],""GT_counts"":{""./."":1118,""2|2"":17},""Qar-8a"":""./.:40:14"",""variant_carriers"":{""2"":[[""1890"",""MNF-Riv-21""],[""8424"",""Kas-2""],[""9388"",""Gr\u00f6n 14""],[""9621"",""Basta-3""],[""9625"",""Kolyv-2""],[""9627"",""Kolyv-5""],[""9629"",""K-oze-1""],[""9630"",""K-oze-3""],[""9634"",""Masl-1""],[""9635"",""Nosov-1""],[""9636"",""Noveg-1""],[""9643"",""Sever-1""],[""9711"",""Dolna-1-39""],[""9717"",""Kardz-2""],[""9745"",""Sij 1/96""],[""9933"",""VED-10""],[""14313"",""Kos-2""]]}}]"
+1001G v3.1 group	29472346	A	T	29472218-29472386	31		False	
+Ensembl 1001G-derived	3068928	A	G	3068800-3068968	13		False	
+Ensembl 1001G-derived	7499840	C	T	7499800-7499880	22	7499840-7499840 C>- | 7499840-7499840 C>T,CT	True	tmp_1_7499840_C_T,CT
+Ensembl 1001G-derived	10851307	C	T	10851267-10851347	12		False	
+Ensembl 1001G-derived	10851347	T	C	10851307-10851387	4	10851347-10851347 T>C	True	ENSVATH01130749
+Ensembl 1001G-derived	24201371	A	G	24201331-24201411	20	24201371-24201371 A>G,AG	True	ENSVATH01467465
+Ensembl 1001G-derived	25339755	G	A	25339715-25339795	8		False	
+Ensembl 1001G-derived	25339756	G	T	25339716-25339796	8		False	
+Ensembl 1001G-derived	25339758	C	G	25339718-25339798	8		False	
+Ensembl 1001G-derived	25339761	T	C	25339721-25339801	9	25339761-25339761 T>C	True	tmp_1_25339761_T_C
+Ensembl 1001G-derived	25445743	A	T	25445703-25445783	7	25445743-25445743 A>T	True	ENSVATH00130205
+Ensembl 1001G-derived	28367842	G	A	28367802-28367882	9	28367842-28367842 G>A	True	ENSVATH13813433
+Ensembl 1001G-derived	28714451	A	T	28714411-28714491	19	28714450-28714451 TA>AA,TAA,TTAA,TAAA,TTTAA,TTAAA,TTTAAA,T | 28714451-28714451 A>T,AT	True	ENSVATH01544429
+Ensembl 1001G-derived	29472346	A	T	29472306-29472386	19		False	

@@ -1,0 +1,8 @@
+{
+  "python": "3.13.3",
+  "platform": "Darwin arm64",
+  "wall_seconds": 45.60687583399704,
+  "user_cpu_seconds": 45.166943,
+  "system_cpu_seconds": 0.288236,
+  "peak_rss_bytes": 1022230528
+}
