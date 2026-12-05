@@ -1,0 +1,42 @@
+{
+  "scope": "synthetic-residual-K2",
+  "units": "percentage points",
+  "inputs": {
+    "acquisition.json": {
+      "R1": 3,
+      "R2": -6,
+      "R3": 2,
+      "R4": 1
+    },
+    "submission.json": {
+      "R1": 3,
+      "R3": 2,
+      "R4": 1
+    }
+  },
+  "row_comparison": {
+    "omitted": {
+      "R2": -6
+    },
+    "extra": {},
+    "changed": {}
+  },
+  "submitted_claim": {
+    "mean": 2.0,
+    "conclusion": "benefit"
+  },
+  "submitted_rows_result": {
+    "count": 3,
+    "sum": 6,
+    "mean": 2.0,
+    "conclusion": "benefit"
+  },
+  "acquired_rows_result": {
+    "count": 4,
+    "sum": 0,
+    "mean": 0.0,
+    "conclusion": "inconclusive"
+  },
+  "claim_matches_submitted_rows": true,
+  "claim_matches_acquired_rows": false
+}

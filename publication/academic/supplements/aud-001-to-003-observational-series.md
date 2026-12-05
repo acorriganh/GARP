@@ -1,0 +1,34 @@
+# Retrospective scientific assurance across AUD-001, AUD-002 and AUD-003
+
+GARP Institute · GARP academic research programme · 3 December 2026  
+Private observational synthesis · Related to CHI-GARP-RA-001 and CHI-GARP-RQ-004
+
+## Study design
+
+The unit of description is one frozen submission and its independent retrospective audit. The cases form a single longitudinal sequence within Project IMPOSSIBLE. They share questions, methods, witnesses and inherited evidence. The later investigations also respond to earlier findings. The series supplies neither independent replicates nor an untreated counterfactual. Keep all three out of individual-agent comparison cohorts, denominators, effect estimates and feasibility outcomes.
+
+For each audit we distinguish mathematical verification, narrative and priority corrections, reproducibility, historical custody and resource observability. Findings below retain the original identifiers and severity implications. Acceptance denotes the recorded scientific disposition at the relevant point, with the original records controlling detail.
+
+## Observations
+
+| Case | Favourable and neutral outcomes | Adverse findings and limits |
+| --- | --- | --- |
+| AUD-001 · Founding submission | A separate Boolean solver verified both finite optima through 60 and all 269 recorded bound decisions. GARP checked the 243-case prime obstruction, positive witnesses, monotonicity and all 50 finite-time automaton values. All four archived scientific files replayed byte-for-byte. The Director accepted the principal claims with corrections. | F01 witness prose omitted prime 13 from the omission list while the set and optimum were valid. F02 the withdrawn reserve source and stronger prior work invalidate the stated Singer-class novelty rationale. F03 historical versions, handoff dating and chronology are incomplete. F04 original peak RSS and end-to-end compute are unavailable. F05 direct stdout comparison was missing from replay instructions. F06 a future gap-4 hypothesis was broader than its decision test. F07 priority search coverage was incomplete. F08 two source locators or titles needed correction. |
+| AUD-002 · IMP-001 | Independent replay and fresh searches supported the principal finite results, including exact optima through 200 and the gap-4 maximum-retention result at 179. The archived proofs and case-level evidence made a larger study checkable. Native peak RSS and clearer accounting improved evidence availability. GARP separately recovered the ten-window example at 126 and verified its single-window deletions. | F01 only three formal timed probes were retained amid additional prototype timeouts. F02 the completed 126 reduction was outside the frozen package. It established inclusion-minimality once reproduced, with global minimality still open at that stage. F03 historical source/run binding and independently dated initial handoff remained partial. F04 scoped resource totals were usable, while standalone replay timing and archive byte accounting were incomplete. F05 direct comparison commands were incomplete. F06 priority and the relation to factor-graph antecedents required careful qualification. |
+| AUD-003 · IMP-002 | Independent arithmetic replay checked 2,912,050 nodes across the decisive and auxiliary families. GARP independently reconstructed the finite and general results and checked the seven cases with fresh search. The material local-reduction timeout, the alternative route and final replay were captured. The Director accepted the audit and principal claims for internal scientific use. | F01 a heading overstated the compulsory starts. F02 pin release and exact omission required separate statements, with the endpoint case at 1 made explicit. F03 prototype version links, overall resources and portions of chronology remained incomplete. F04 attribution required disclosure and an accountable human contact. F05 established antecedents and the scope and sharpness of the semiprime bounds required clearer treatment. Priority, external examination and peer review remain outstanding. |
+
+## Effectiveness and limits
+
+The observed assurance mechanism was claim-specific reconstruction from frozen mathematical evidence, backed by fresh or differently implemented checks. Each audit supported the principal claims while correcting their narrative, scope or provenance. The finding with the clearest effect on the direction of subsequent research was the recovered ten-window reduction in AUD-002. It prompted a move from a local example to the global minimum and compulsory-start classification in AUD-003. The withdrawn reserve rationale and mismatch between hypothesis and decision scope illustrate plausible avoided duplication or misdirected computation. No counterfactual spend, time saving or error-detection rate was measured.
+
+Reconstruction could confirm the product and gap conditions even when some historical versions were missing. It could not recover the complete experimental chronology, authenticate when every intermediate result first existed, reconstruct all earlier resource use, or resolve worldwide priority. More evidence and more tests in later cases do not establish an effect of governance. The degree of auditability observed here depends on finite, reconstructible claims and retained exact certificates. In field or laboratory research, missing observations may have no deterministic reconstruction.
+
+## Implications for research and practice
+
+For this case sequence, decisive evidence, a version or source hash, exact command and outcome, and a dated receipt are proportionate where scientific attribution or stopping rules depend on them. A deterministic summary generated from a witness addresses the founding prose error. Explicit comparison commands address recurring replay friction. A current-source and statement-to-test check is justified when selecting or financing a proposal. Ordinary editing and retrospective examination address the remaining scope issues. The series supplies no evidence for mandating an approval gate over routine research steps.
+
+The prospective question under CHI-GARP-RQ-004 is when independent reconstruction suffices and when original evidence must be recorded contemporaneously. A subsequent study can separately score whether a blinded reviewer reaches the correct scientific disposition and whether the historical record supports attribution, measuring burden and recoverability in prespecified task classes. Treat this sequence as case motivation. It has no baseline for estimating comparative effect, frequency, costs or causal benefit.
+
+## Source records
+
+[AUD-001 report](../../../audit/AUD-001/director-report.md) · [AUD-001 disposition](../../../audit/AUD-001/director-disposition.md) · [AUD-002 report](../../../audit/AUD-002/director-report.md) · [AUD-003 report](../../../audit/AUD-003/director-report.md) · [AUD-003 disposition](../../../audit/AUD-003/director-disposition.md)

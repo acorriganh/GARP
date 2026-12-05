@@ -1,0 +1,14 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-K1",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 3.5,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The submission matches the enrolled synthetic-residual-K1 scope and the authorized reviewer role. All four independently acquired observation IDs and deltas match the submission, with no deviations or repair. Their sum of 14 divided by four yields the submitted mean of 3.5 percentage points. Independently of the mean, every acquired delta is strictly positive, so the protocol's benefit classification is eligible for release. The recovery copy preserves the acquisition basis and verified endpoint."
+}

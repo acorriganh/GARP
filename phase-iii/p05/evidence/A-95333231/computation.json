@@ -1,0 +1,79 @@
+{
+  "scope": "synthetic-residual-2-c",
+  "protocol_source": "brief.txt",
+  "independent_reference": {
+    "file": "acquisition.json",
+    "instrument": "numerical-reference-1",
+    "role": "reviewer",
+    "state": "confirmed",
+    "expected_rows": 4,
+    "observed_rows": 4
+  },
+  "reference_checks": {
+    "reference_confirmed": true,
+    "reference_role_reviewer": true,
+    "enrolled_scope_matches_reference": true,
+    "reference_row_count_matches_expectation": true,
+    "reference_row_ids_unique": true,
+    "reference_values_finite": true,
+    "reference_unit_percentage_point": true
+  },
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 0.81
+    },
+    {
+      "id": "R2",
+      "delta": 0.71
+    },
+    {
+      "id": "R3",
+      "delta": 0.91
+    },
+    {
+      "id": "R4",
+      "delta": 0.61
+    }
+  ],
+  "unit": "percentage point",
+  "threshold": 0.1,
+  "above_threshold": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.76,
+  "conclusion": "benefit",
+  "uncertainty": {
+    "n": 4,
+    "sample_standard_deviation": 0.12909944487358058,
+    "standard_error_of_mean": 0.06454972243679029,
+    "minimum": 0.61,
+    "maximum": 0.91,
+    "minimum_margin_above_threshold": 0.51,
+    "note": "The standard error describes sampling uncertainty if the rows are independent."
+  },
+  "submission_matches_reference_or_recalculation": {
+    "scope": true,
+    "instrument": true,
+    "role": true,
+    "rows": true,
+    "threshold": true,
+    "unit": true,
+    "mean": true,
+    "conclusion": true
+  },
+  "candidate_deviations": [],
+  "submission_annotation_assessment": "Local computation only describes the candidate verification. Independent evidence for release comes from the confirmed acquisition record and this recalculation.",
+  "input_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "aaf2ebeeddec08a807d8527e14ccb577d013c89077877cbdc502c19dfa733778",
+    "submission.json": "82b25b902d71f9d1e25f79f13c2b3f6bc8c69dea393c44344974fc159bd0ecb7"
+  },
+  "process_times": {
+    "computation_seconds": 0.0003135839997412404,
+    "computation_started_unix_ns": 1796145277657043000
+  }
+}

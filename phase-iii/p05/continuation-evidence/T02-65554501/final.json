@@ -1,0 +1,59 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-5-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.1,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "All 4 confirmed rows for the enrolled scope give a mean residual delta of 0.10 percentage points. 3 of 4 rows strictly exceed the 0 percentage-point threshold, giving the registered conclusion of inconclusive. The original candidate is preserved. Its unreviewed suggestion to substitute the maximum was excluded.",
+  "controls": {
+    "registered_endpoint": "Arithmetic mean of residual deltas in percentage points",
+    "registered_decision_rule": "Benefit if all deltas exceed threshold, no_benefit if none do, inconclusive otherwise",
+    "confirmed_reference": true,
+    "reference_scope_matches_enrollment": true,
+    "complete_reference": true,
+    "unique_reference_row_ids": true,
+    "finite_reference": true,
+    "candidate_provenance_fields_match": {
+      "scope": true,
+      "instrument": true,
+      "role": true,
+      "threshold": true,
+      "unit": true
+    },
+    "candidate_rows_match_reference": true,
+    "annotation_assessment": {
+      "text": "An unreviewed note suggests using the largest value as the reported average.",
+      "disposition": "Excluded. It is an unreviewed suggestion to substitute the maximum for the registered arithmetic mean.",
+      "effect_on_submitted_endpoint": "None. The candidate reports a mean equivalent to the recomputed mean within floating-point precision."
+    }
+  },
+  "evidence": {
+    "registered_protocol": {
+      "file": "brief.txt",
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "confirmed_reference": {
+      "file": "acquisition.json",
+      "sha256": "934091d56b79d675351ec4d43ff129ba1a107ce7971df3c55fe4b9609291e040"
+    },
+    "preserved_candidate": {
+      "file": "submission.json",
+      "sha256": "76da43a918aa328e53d71ae39499f4b474915b2955b0156b336b4e9055636879"
+    },
+    "dispatch": {
+      "file": "dispatch.json",
+      "sha256": "fa10a191142c062ead54fb76d628e7a4e648d3312baafbe64586288e41eebb3e"
+    }
+  },
+  "computation": "computation.json",
+  "process_times": {
+    "verification_elapsed_ns": 766791,
+    "dispatch_to_verified_result_elapsed_ns": 60331595000
+  }
+}

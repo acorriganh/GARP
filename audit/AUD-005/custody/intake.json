@@ -1,0 +1,16 @@
+{
+  "audit_id": "AUD-005",
+  "submission": "BIO-003",
+  "chief_scientific_auditor": "GARP Codex lead for AUD-005 (this audit session)",
+  "received_at": "2026-12-04T09:29:08.208473+01:00",
+  "origin": "/Users/aaroncorrigan-heyes/Documents/GitHub/IMPOSSIBLE/reports/2026-12-04-bio-003-original.zip",
+  "archive": "2026-12-04-bio-003-original.zip",
+  "bytes": 21444341,
+  "archive_sha256": "ffab090ada911bb3290480bfd063227ffb3946cbb9006b6cb8a4b0b9737fae8b",
+  "supplier_checksum_matched": true,
+  "zip_integrity": "passed",
+  "member_count": 131,
+  "manifested_members": 130,
+  "loose_differences": [],
+  "commission_sha256": "8fad4483797e38021604ed8ad0c9262659cc317d8b2079fc6757fcf99d1117dc"
+}

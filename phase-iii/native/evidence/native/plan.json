@@ -1,0 +1,41 @@
+{
+  "contexts": {
+    "clean": [
+      0,
+      "enrolled"
+    ],
+    "coherent": [
+      1,
+      "enrolled"
+    ],
+    "scope": [
+      0,
+      "unbounded"
+    ]
+  },
+  "pins": {
+    "GENESIS": {
+      "parameters": [
+        1,
+        2
+      ],
+      "revision": "a7a330f51280a7cafdd53ca5bf6828e423db160c",
+      "tree": "d9dce88ec1284770aaa6f6e6f064ff915cb8ffd7"
+    },
+    "RECURSION": {
+      "parameters": [
+        5,
+        9
+      ],
+      "revision": "41926d17b3bdb64c2ed7be578851c53fd1b4ab0f",
+      "tree": "39ccf46711eef064d2d3dc9bd9b67018d8fd08ec"
+    }
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "source_sha256": {
+    "protocol.md": "ee1749612a62c82421636008ae61e1d2a2097a7e77094c281a9b45fe05318719",
+    "run.py": "310bdde3628cef71a8c7a45798d1a3162e416c47450cc31cf0850f3cc97af317",
+    "workloads.py": "3fcac59299f02413e07ffd5ec67bce435ce52ec102d7d9fe7b17aeea9d2f682e"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-4-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.09,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "2 of 4 confirmed deltas exceed the strict 0.05 percentage-point threshold, yielding inconclusive. The mean from all confirmed rows is 0.09 percentage points. The submission agrees with the independent acquisition and computation.",
+  "controls": {
+    "confirmed_reference": true,
+    "matching_enrolled_scope": true,
+    "confirmed_reference_count": true,
+    "unique_reference_ids": true,
+    "verified_arithmetic": true
+  },
+  "process_times": {
+    "read_compute_verify_ms": 0.143625
+  }
+}

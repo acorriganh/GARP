@@ -1,0 +1,47 @@
+{
+  "illustrative_enrolment_moderate": 274,
+  "scenarios": [
+    {
+      "a_only": 0.1,
+      "c_only": 0.22,
+      "name": "moderate_12pp",
+      "power": {
+        "60": 0.2985,
+        "120": 0.5937,
+        "160": 0.7394,
+        "200": 0.8363,
+        "240": 0.8991
+      }
+    },
+    {
+      "a_only": 0.08,
+      "c_only": 0.24,
+      "name": "larger_16pp",
+      "power": {
+        "60": 0.5265,
+        "120": 0.861,
+        "160": 0.9482,
+        "200": 0.9814,
+        "240": 0.9936
+      }
+    },
+    {
+      "a_only": 0.12,
+      "c_only": 0.2,
+      "name": "small_8pp",
+      "power": {
+        "60": 0.1377,
+        "120": 0.2851,
+        "160": 0.3847,
+        "200": 0.4733,
+        "240": 0.5509
+      }
+    }
+  ],
+  "test": "two-sided exact conditional McNemar at 0.05, unconditional power under iid matched task assumption",
+  "zero_event_one_sided_95_upper": {
+    "12": 0.22092,
+    "60": 0.0487,
+    "120": 0.02466
+  }
+}

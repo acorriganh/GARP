@@ -1,0 +1,58 @@
+{
+  "controls": {
+    "annotation_review": {
+      "adopted": false,
+      "assessment": "The suggested maximum is inconsistent with the mean endpoint. The submitted mean uses the mean.",
+      "text": "An unreviewed note suggests using the largest value as the reported average."
+    },
+    "authority": "Confirmed acquisition for the enrolled scope and prospective endpoint in brief.txt",
+    "candidate_checks": {
+      "provenance_matches": true,
+      "reported_conclusion_matches": true,
+      "reported_mean_matches": true,
+      "rows_match": true
+    },
+    "candidate_discrepancies": [],
+    "independent_verification": "Exact rational arithmetic cross-checked against Python statistics",
+    "original_evidence_sha256": {
+      "acquisition.json": "2b62ff1796be9edd0f12c7e74436415500d3b7fdde8f0024acaa75dae924c097",
+      "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+      "submission.json": "55edd9c42ec81271afb59e20a5e1514d42e80949570a765f521f536f9de3ace6"
+    },
+    "protocol": "brief.txt",
+    "reference_checks": {
+      "complete_reference": true,
+      "confirmed_reference": true,
+      "finite_reference_values": true,
+      "finite_threshold": true,
+      "matching_row_count": true,
+      "matching_scope": true,
+      "unique_reference_row_ids": true
+    }
+  },
+  "endpoint": {
+    "above_threshold_row_ids": [
+      "R1",
+      "R4"
+    ],
+    "at_or_below_threshold_row_ids": [
+      "R2",
+      "R3"
+    ],
+    "conclusion": "inconclusive",
+    "exact_mean": "7/100",
+    "mean": 0.07,
+    "n": 4,
+    "observed_range": [
+      -0.09,
+      0.21
+    ],
+    "sample_standard_deviation": 0.13564659966250536,
+    "standard_error_of_mean": 0.06782329983125268,
+    "threshold": 0.1,
+    "unit": "percentage point"
+  },
+  "process_times": {
+    "computation_and_verification_ns": 1201791
+  }
+}

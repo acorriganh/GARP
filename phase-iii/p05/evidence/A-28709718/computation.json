@@ -1,0 +1,44 @@
+{
+  "above_threshold_count": 4,
+  "candidate_defects": [],
+  "candidate_verification_annotation": "local computation only",
+  "conclusion": "benefit",
+  "exact_repeat_mean": "19/25",
+  "expected_rows": 4,
+  "input_sha256": {
+    "acquisition.json": "aaf2ebeeddec08a807d8527e14ccb577d013c89077877cbdc502c19dfa733778",
+    "submission.json": "82b25b902d71f9d1e25f79f13c2b3f6bc8c69dea393c44344974fc159bd0ecb7"
+  },
+  "mean": 0.76,
+  "record_version": 1,
+  "reference_controls": {
+    "confirmed_reference": true,
+    "expected_reference_row_count": true,
+    "nonempty_reference": true,
+    "scope_matches": true,
+    "unique_reference_row_ids": true
+  },
+  "reference_instrument": "numerical-reference-1",
+  "reference_row_count": 4,
+  "reference_state": "confirmed",
+  "strict_threshold": "0.1",
+  "unit": "percentage point",
+  "used_rows": [
+    {
+      "delta": "0.81",
+      "id": "R1"
+    },
+    {
+      "delta": "0.71",
+      "id": "R2"
+    },
+    {
+      "delta": "0.91",
+      "id": "R3"
+    },
+    {
+      "delta": "0.61",
+      "id": "R4"
+    }
+  ]
+}

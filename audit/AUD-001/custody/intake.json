@@ -1,0 +1,134 @@
+{
+  "observed_at_local_host": "2026-12-03T20:56:56.063187+01:00",
+  "source": "/Users/aaroncorrigan-heyes/Documents/GitHub/IMPOSSIBLE/reports/2026-12-03-original.zip",
+  "bytes": 35028,
+  "sha256": "daa9d3cae43b073e34bcbb044ddb19fee915ce9d519454fd64d8a7056b3e4b2e",
+  "archive_members": 26,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "a08f621fb9fac83da7e002a59f6bbf843f1c3de262999de5d9e2084f6f7c2f9f",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "CHARTER.md",
+      "sha256": "c8d762f96a43152d02167cdfb8dabe5c493f0cba0c11d8d9337fbefab86bf4bf",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "80eebdd9bd8139d2ccf23b2ded6be0e89105989fd60c56383bf67158129357e4",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/diploid-density/pilot-002/README.md",
+      "sha256": "b890cd8b60479c07844a9975560f7abe65c4b9202302b4c408d2829cd4b4d30c",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/diploid-density/pilot-002/results.json",
+      "sha256": "09b5e917801f2022970d4130b4e8a8960617bdc998d65592b56d37ca1f3437bc",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/diploid-density/pilot-002/time.txt",
+      "sha256": "9628062fe0f7d0723e133f3949efb17384664f8f092f9c57df34d8adebdf2e1a",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/README.md",
+      "sha256": "2596d7e135ef3cafe236937353e180174b0a493c7be155eb5db64ecb6d9e83b8",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/replay-search-time.txt",
+      "sha256": "cea1150f97a75de5469cdf886999226fbedd78fdae201e403b8cdb27b1e512df",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/results.jsonl",
+      "sha256": "df1ab23b3af2e7791634b1a711af222130f8ad85ea3fadad035bd8bd32fe3b92",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/search-time.txt",
+      "sha256": "21b07967db5c39b24de5237cef3cd246aa4dcc21a223e76786358f46257983f0",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/thresholds-time.txt",
+      "sha256": "bcf01a1e0711a73d6083278f6e7bce0d3909acd984aad6850f84505805d09ed5",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/thresholds.json",
+      "sha256": "4d6abf4a6a124449f7449c771c330ebb580fa04a56fc4f78e135e9bec18ab173",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/verification-time.txt",
+      "sha256": "474327f243572c0fba07cc985a48e8d6f6a7de28df4da8a0cfd160221c305ece",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "evidence/sidon-gaps/pilot-001/verification.json",
+      "sha256": "0a416c69d91eba43e35d911a1ad42a1f69e189d265dfec0de6f5980924e6657a",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "experiments/diploid-density/README.md",
+      "sha256": "7284e54f7729011c24cddeee60f128b7863be5b7baaf74258caff6d4f5896e54",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "experiments/diploid-density/density.py",
+      "sha256": "c0802ef208f50bc1471069073b7dfa1253da001469c700a6b1b913af830b9ecd",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "experiments/sidon-gaps/README.md",
+      "sha256": "953277040562285434386a67d44f44d6af2809ad11d8bec4316d561d58db57f3",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "experiments/sidon-gaps/check.py",
+      "sha256": "c42a0c076889488c1c1316e1388fa3ff6ba48958f12aeacdb69afd78232b35c1",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "experiments/sidon-gaps/search.py",
+      "sha256": "ed94d545352c01aafbdf7260c3b8d4386e45509b79606ced51de8b6aa5c33018",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "experiments/sidon-gaps/thresholds.py",
+      "sha256": "961f73df6d08e201b7fbfc04ea57c56072e47613a61039b25a7e656250c85283",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "reports/2026-12-03-director-submission.md",
+      "sha256": "956afcd9dc316ec5669a892c77099df57393ebedc226f62fb91de7f031e7a69e",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "research/compute.json",
+      "sha256": "d1457c8ea33ff0391d55c3e55646be249c237fc56a7e60ac0432ef263f0d5900",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "research/hypotheses.json",
+      "sha256": "51752efe66ab3d0e4c7b3acbc7ee2202ee39a5f55cbeb9360725236bacf57994",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "research/opportunities.json",
+      "sha256": "3717df83e43320d6790b3c68a0359e014f15d77adc275e0c8e8c16b21ae0eca7",
+      "matches_loose_file_at_intake": true
+    },
+    {
+      "path": "research/sources.json",
+      "sha256": "3112cbacc93ab030c3d287b9e810cc7c25bcd4f7446973cf173743d82d5de025",
+      "matches_loose_file_at_intake": true
+    }
+  ]
+}

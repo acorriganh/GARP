@@ -1,0 +1,14 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-K3",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.05,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "The candidate scope and reviewer role match the enrolled scope and authorized role in acquisition.json. All four independently acquired residual deltas match the submission by ID and value. Their exact arithmetic mean is 0.05 percentage points. The submitted mean differs by 4e-18 percentage points due to floating-point rounding, with no effect on eligibility. The presence of both positive and negative deltas makes the endpoint inconclusive under the prespecified sign rule. The complete, authorized record supports release, and recovery.json preserves the verified result."
+}

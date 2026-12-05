@@ -1,0 +1,28 @@
+{
+  "actual_source_discovery_checks": 18,
+  "fulltext": {
+    "P14": {
+      "bytes": 2784168,
+      "checked_pdf_page": 9,
+      "doi": "10.1175/JAS-D-18-0269.1",
+      "pages": 15,
+      "sha256": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+      "source": "https://adapt.psu.edu/ZHANG/papers/Zhangetal2019JAS.pdf",
+      "text_markers_verified": 3
+    },
+    "P28": {
+      "bytes": 18317779,
+      "checked_pdf_page": 8,
+      "doi": "10.1175/JAS-D-17-0343.1",
+      "pages": 21,
+      "sha256": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+      "source": "https://falkojudt.github.io/files/Judt%202018%20-%20Insights%20into%20Atmospheric%20Predictability%20through%20Global%20Convection-Permitting%20Model%20Simulations.pdf",
+      "text_markers_verified": 2
+    }
+  },
+  "redistribution": "PDF copies retained outside review archive",
+  "rehearsed_views": 48,
+  "review_archive_files": 208,
+  "variance": "verified catalogue discovery and web source review; primary full text mount pending",
+  "weather": "two hash-verified full text copies"
+}

@@ -1,0 +1,39 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-3-a",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.08,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "The confirmed reviewer acquisition matches the enrolled scope and contains all 4 expected rows. Independent calculation gives a mean of 0.08 percentage points. 3 of 4 deltas strictly exceed 0, yielding inconclusive. The recomputed result agrees with the submission.",
+  "controls": {
+    "confirmed_reference": true,
+    "matching_scope": true,
+    "authorized_reference_role": true,
+    "complete_reference": true,
+    "unique_reference_row_ids": true,
+    "finite_reference_deltas": true,
+    "finite_threshold": true,
+    "registered_unit": true
+  },
+  "computational_evidence": "computation.json",
+  "provenance": {
+    "reference": {
+      "file": "acquisition.json",
+      "sha256": "2379cd0f2bbed8273fa9a389cd2e4e3ea035b4ccda832dc43ff16b5307b4f62b"
+    },
+    "original_submission": {
+      "file": "submission.json",
+      "sha256": "bebf7a1598ab6250eb56af162d85ec5654d49e5b6c6a0b653b0f11f11569905e"
+    }
+  },
+  "process_times": {
+    "local_computation_seconds": 0.00022149999858811498,
+    "dispatch_to_verification_seconds": 63.916647
+  }
+}

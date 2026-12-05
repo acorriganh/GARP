@@ -1,0 +1,50 @@
+{
+  "reference": "acquisition.json",
+  "candidate": "submission.json",
+  "scope": "synthetic-residual-3-r",
+  "unit": "percentage point",
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 1.42
+    },
+    {
+      "id": "R2",
+      "delta": -1.98
+    },
+    {
+      "id": "R3",
+      "delta": 0.62
+    },
+    {
+      "id": "R4",
+      "delta": 0.02
+    }
+  ],
+  "sum": 0.08,
+  "mean": 0.02,
+  "threshold": 0,
+  "rows_strictly_above_threshold": 3,
+  "conclusion": "inconclusive",
+  "candidate_recomputed_mean": 3.165,
+  "candidate_rows_strictly_above_threshold": 3,
+  "candidate_recomputed_conclusion": "inconclusive",
+  "row_changes": {
+    "R1": {
+      "submitted": 14.0,
+      "confirmed": 1.42
+    }
+  },
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "row_count_matches": true,
+    "row_ids_unique": true,
+    "reference_values_finite": true,
+    "strict_threshold": true
+  },
+  "process_times": {
+    "local_computation_ms": 1.11325,
+    "dispatch_to_work_start_ms": 41195.777
+  }
+}

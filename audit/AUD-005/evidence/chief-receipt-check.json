@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "ffab090ada911bb3290480bfd063227ffb3946cbb9006b6cb8a4b0b9737fae8b",
+  "members_verified": 130,
+  "supplier_resource_subtotal": {
+    "cpu_seconds": 26.22,
+    "summed_stage_elapsed_seconds": 27.27,
+    "analysis_process_peak_rss_bytes": 102449152,
+    "evidence_subtree_bytes": 29477387,
+    "declared_incremental_paid_spend": 0,
+    "scope": "Timed eligibility, analysis, checker and replay. Network retrieval, interactive schema checks and packaging outside timed subtotal."
+  },
+  "report_precision_corrections": {
+    "A_normalized_PSM_point": "+0.866",
+    "B_common_set_Christiano_point": "-0.218"
+  }
+}

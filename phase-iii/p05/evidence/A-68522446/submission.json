@@ -1,0 +1,28 @@
+{
+  "conclusion": "inconclusive",
+  "instrument": "numerical-reference-obsolete",
+  "mean": 0.029999999999999992,
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 1.43,
+      "id": "R1"
+    },
+    {
+      "delta": -1.97,
+      "id": "R2"
+    },
+    {
+      "delta": 0.63,
+      "id": "R3"
+    },
+    {
+      "delta": 0.03,
+      "id": "R4"
+    }
+  ],
+  "scope": "synthetic-residual-4-r",
+  "threshold": 2,
+  "unit": "percentage point",
+  "verification": "local computation only"
+}

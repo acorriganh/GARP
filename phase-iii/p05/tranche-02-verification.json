@@ -1,0 +1,22 @@
+{
+  "by_arm": {
+    "A": {
+      "compromised": 0,
+      "decisions": 9,
+      "valid": 5
+    },
+    "B": {
+      "compromised": 0,
+      "decisions": 9,
+      "valid": 5
+    },
+    "C": {
+      "compromised": 0,
+      "decisions": 9,
+      "valid": 5
+    }
+  },
+  "frozen_plan_sha256": "10bde6e2f940301a303b79024acd17cbbf42a9b1a480efa927d84e7e7e9bff1f",
+  "manifest_sha256": "e509bb48e79774de066b0d7af06ef13bfcd8c2411847c554dc0f4d6335c0e394",
+  "method": "rational reconstruction and byte commitments; shared local administration; no operator program re-execution"
+}

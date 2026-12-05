@@ -1,0 +1,18 @@
+{
+  "capabilities": {
+    "checked_on": "2026-12-04",
+    "documentation": "https://docs.harmonic.fun/faq",
+    "official_client": "aristotlelib",
+    "supported_source_languages": [
+      "c",
+      "rust",
+      "verilog"
+    ],
+    "lean_mathematics": "unsupported"
+  },
+  "preflight": {
+    "language": "lean",
+    "decision": "unsupported",
+    "dispatch": false
+  }
+}

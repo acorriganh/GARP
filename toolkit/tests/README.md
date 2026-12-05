@@ -1,0 +1,5 @@
+# GARP-TOOL-001 test disposition
+
+On 1 December 2026, Python 3.13.3 on arm64 macOS passed all ten standard-library tests. The checks cover archive membership for empty files, exact release eligibility, altered evidence, authority revocation with an active hold, exact revisions and expiry, concurrent deviation numbering, corrective action history, ledger integrity, invalid paths and missing references, and invalid state rejection. A CLI run in a fresh temporary project initialized the registry, registered a protocol and deviation, and audited two events with one open deviation and zero audit issues.
+
+The first run surfaced an unresolved macOS temporary-directory path alias in the file boundary check. The implementation now resolves the configured root before verifying the file stays in it. The failed test and its resolution are recorded in the [Phase II deviation register](../../phase-ii/deviations.md). A passing suite demonstrates local prototype behaviours under these fixtures. It supplies no operational qualification decision.

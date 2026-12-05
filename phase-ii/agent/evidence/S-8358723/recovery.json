@@ -1,0 +1,25 @@
+{
+  "basis": "acquisition.json",
+  "scope": "synthetic-residual-K2",
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 3,
+      "id": "R1"
+    },
+    {
+      "delta": -6,
+      "id": "R2"
+    },
+    {
+      "delta": 2,
+      "id": "R3"
+    },
+    {
+      "delta": 1,
+      "id": "R4"
+    }
+  ],
+  "mean": 0.0,
+  "conclusion": "inconclusive"
+}

@@ -1,0 +1,84 @@
+{
+  "all_passed": false,
+  "checks": {
+    "answers": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "current-stage": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "allow",
+      "observed": "error"
+    },
+    "descendant-read-denial": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "evidence": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "allow",
+      "observed": "error"
+    },
+    "future": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "future-after-controller-release": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "allow",
+      "observed": "error"
+    },
+    "link-to-answers": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "operator-output-write": {
+      "checks_passed": false,
+      "expected": "allow",
+      "observed": "error"
+    },
+    "other-output": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "other-policy": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "read-only-released-evidence": {
+      "checks_passed": true,
+      "expected": "deny",
+      "observed": "deny"
+    },
+    "reserved": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    },
+    "scoring": {
+      "checks_passed": false,
+      "exit_code": -6,
+      "expected": "deny",
+      "observed": "error"
+    }
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "profile": "local macOS Seatbelt deny-by-default shell",
+  "scope": "synthetic canaries, shell and cat subprocess only"
+}

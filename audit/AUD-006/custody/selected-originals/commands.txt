@@ -1,0 +1,30 @@
+Working directory was the repository root except when validating relative hashes. Python science calls used /opt/anaconda3/bin/python with PYTHONDONTWRITEBYTECODE=1. Final analysis and replay limited OpenBLAS/OMP to one thread. Use the experiment README for full replay.
+
+Cohort
+  python experiments/arabidopsis-ascertainment/cohort.py RUN/inputs RUN
+
+Alignment
+  make -j2 arm_neon=1 aarch64=1
+  python experiments/arabidopsis-ascertainment/align.py RUN /private/tmp/impossible-bio004-minimap2
+  python experiments/arabidopsis-ascertainment/align.py RUN /private/tmp/impossible-bio004-minimap2 --reserve
+  Individual mapper arguments and source indexing are in both alignment receipts.
+
+Historical outcome freeze and retrieval
+  python experiments/arabidopsis-ascertainment/local_pairs.py RUN
+  cp RUN/local_pairs.tsv RUN/pairs.tsv
+  python experiments/arabidopsis-ascertainment/queries.py RUN
+  (cd RUN && shasum -a 256 -c pre-outcome.sha256)
+  sh experiments/arabidopsis-ascertainment/fetch_historical.sh RUN
+
+Endpoint calculation and reproducibility
+  python experiments/arabidopsis-ascertainment/assess.py RUN
+  python experiments/arabidopsis-ascertainment/check.py RUN
+  python experiments/arabidopsis-ascertainment/candidates.py RUN
+  PYTHON=/opt/anaconda3/bin/python sh RUN/replay.sh RUN experiments/arabidopsis-ascertainment
+
+The frozen assess.py aborted before computing outcomes. The exact-position compatibility correction ran as:
+  python experiments/arabidopsis-ascertainment/assess_exact.py RUN
+Exploratory independent-assembly witnesses were queried for exact ALT occurrence once a positive control confirmed the panel endpoint:
+  sh RUN/fetch-catalogue.sh RUN
+  python experiments/arabidopsis-ascertainment/catalogue.py RUN
+The first request batch included the positive control and 12 candidates, and the second added the remaining five. Every independently corroborated candidate was queried. The response JSON and catalogue query plan permit local replay.

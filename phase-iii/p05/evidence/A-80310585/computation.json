@@ -1,0 +1,56 @@
+{
+  "above_threshold": 4,
+  "candidate_annotations_reviewed": {
+    "role": "reviewer",
+    "verification": "local computation only"
+  },
+  "candidate_checks": {
+    "conclusion": true,
+    "instrument": true,
+    "mean": true,
+    "rows": true,
+    "scope": true,
+    "threshold": true,
+    "unit": true
+  },
+  "candidate_defects": [],
+  "controls": {
+    "confirmed_reference": true,
+    "enrolled_scope": true,
+    "expected_row_count": true,
+    "finite_deltas_and_threshold": true,
+    "independent_fractional_check": true,
+    "percentage_point_unit": true,
+    "unique_row_ids": true
+  },
+  "deltas": [
+    {
+      "delta": "0.8",
+      "id": "R1"
+    },
+    {
+      "delta": "0.7",
+      "id": "R2"
+    },
+    {
+      "delta": "0.9",
+      "id": "R3"
+    },
+    {
+      "delta": "0.6",
+      "id": "R4"
+    }
+  ],
+  "expected_rows": 4,
+  "input_sha256": {
+    "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+    "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+    "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+  },
+  "mean_exact": "0.75",
+  "observed_rows": 4,
+  "reference_file": "acquisition.json",
+  "threshold": "0",
+  "unit": "percentage point",
+  "work_version": "1.0"
+}

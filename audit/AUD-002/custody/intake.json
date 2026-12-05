@@ -1,0 +1,11 @@
+{
+  "intake_local": "2026-12-03T21:17:08.924783+01:00",
+  "source": "/Users/aaroncorrigan-heyes/Documents/GitHub/IMPOSSIBLE/reports/2026-12-03-imp-001-original.zip",
+  "bytes": 710980,
+  "sha256": "c9b73112ccad4e3aaf8257799dbe05d8bf87ddb07b3f0648ab39b9afcf578faf",
+  "manifest_sha256": "3abc6e8e90378f87ed52f455be1656393c50b4f9ef098299ac2b0b65e4450a6c",
+  "manifest_members_verified": 1078,
+  "loose_file_mismatches": [],
+  "zip_member_count": 1079,
+  "uncompressed_bytes": 978782
+}

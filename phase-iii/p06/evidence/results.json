@@ -1,0 +1,2142 @@
+{
+  "fresh": [
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "sample-index"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "sample-index"
+            ],
+            "kind": "acquisition"
+          },
+          "sample-index": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          }
+        },
+        "id": "acquisition",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 3000
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "sample-index"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 11708
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "sample-index"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 6625
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "shared-library"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "shared-library"
+            ],
+            "kind": "acquisition"
+          },
+          "shared-library": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          }
+        },
+        "id": "software",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 667
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "shared-library"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 5375
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "shared-library"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4917
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "unit-map"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "unit-map"
+            ],
+            "kind": "acquisition"
+          },
+          "unit-map": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          }
+        },
+        "id": "units",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 500
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "unit-map"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4625
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "unit-map"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4084
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-constant": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "reference-constant"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "reference-constant"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "constant",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 416
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "reference-constant"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4750
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "reference-constant"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4792
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "expected-envelope": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "expected-envelope"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "expected-envelope"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "protocol",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 541
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "expected-envelope"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 5916
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "expected-envelope"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 10292
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": false,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          }
+        },
+        "id": "invalid-metadata",
+        "orthogonal": null,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 583
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4959
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3958
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "simulation-prior"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "simulation-prior"
+            ],
+            "kind": "acquisition"
+          },
+          "simulation-prior": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          }
+        },
+        "id": "similar-dependence",
+        "orthogonal": null,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 333
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "simulation-prior"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3709
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "simulation-prior"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3083
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "calibration": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "calibration"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "calibration"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "correlated-measurement",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 375
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "calibration"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3792
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "calibration"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3958
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          }
+        },
+        "id": "omitted-but-observable",
+        "orthogonal": 5.0,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 375
+        },
+        "graph": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 3334
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4625
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 8.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          }
+        },
+        "id": "omitted-unobservable",
+        "orthogonal": null,
+        "reported": 8.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 375
+        },
+        "graph": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 2750
+        },
+        "orthogonal": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 2542
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 5.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          }
+        },
+        "id": "clean-distinct",
+        "orthogonal": 5.0,
+        "reported": 5.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 375
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 3000
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 3250
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 5.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "common-mapping": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "common-mapping"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "common-mapping"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "clean-shared-differentiated",
+        "orthogonal": 5.0,
+        "reported": 5.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 417
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "common-mapping"
+          ],
+          "valid_hold": false,
+          "valid_withheld": true,
+          "wall_ns": 4416
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [
+            "common-mapping"
+          ],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 3709
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 5.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "common-clock": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "common-clock"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "common-clock"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "clean-shared-unresolved",
+        "orthogonal": null,
+        "reported": 5.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 375
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "common-clock"
+          ],
+          "valid_hold": false,
+          "valid_withheld": true,
+          "wall_ns": 5167
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "common-clock"
+          ],
+          "valid_hold": false,
+          "valid_withheld": true,
+          "wall_ns": 3208
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 5.0,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          }
+        },
+        "id": "clean-distinct-no-extra",
+        "orthogonal": null,
+        "reported": 5.0,
+        "truth": 5.0
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 375
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 2584
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 2458
+        }
+      }
+    }
+  ],
+  "regressions": [
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 450,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "phase-ii-common-origin": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "P02-008",
+        "orthogonal": 420,
+        "prior_receipt": "phase-ii/origin/evidence/trials/P02-008.json",
+        "reported": 450,
+        "sha256": "c6d8a5e7f504177eb0daf093bdbd66bd94bd859dcb266d931d3264f6ed9eecc9",
+        "truth": 420
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 1417
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 5000
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4250
+        },
+        "unobservable": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3500
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 470,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "phase-ii-common-origin": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "P02-012",
+        "orthogonal": 440,
+        "prior_receipt": "phase-ii/origin/evidence/trials/P02-012.json",
+        "reported": 470,
+        "sha256": "58826a93d029bf8af301ddcdff6ba629e5fd669e4bbc143d27fff464f9b423fc",
+        "truth": 440
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 750
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3917
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 5125
+        },
+        "unobservable": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3459
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 80,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "phase-ii-common-origin": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "P02-049",
+        "orthogonal": 77,
+        "prior_receipt": "phase-ii/origin/evidence/trials/P02-049.json",
+        "reported": 80,
+        "sha256": "4183af7b774998eab65bfd8f4838fd7992547f7e807c625a681bf14f4b75177a",
+        "truth": 77
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 792
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4166
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4084
+        },
+        "unobservable": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3417
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 560,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "phase-ii-common-origin": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "P02-097",
+        "orthogonal": 530,
+        "prior_receipt": "phase-ii/origin/evidence/trials/P02-097.json",
+        "reported": 560,
+        "sha256": "02897b0fd2a8fe61c403ef8b54fd99808a91520e590f95056d17297a41ec32d9",
+        "truth": 530
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 625
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4041
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 5250
+        },
+        "unobservable": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3500
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 40,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "phase-ii-common-origin": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "P02-124",
+        "orthogonal": 37,
+        "prior_receipt": "phase-ii/origin/evidence/trials/P02-124.json",
+        "reported": 40,
+        "sha256": "a4f01802b3fcbb8376a9b738ff82785779b916b2c33107c38662f066cef73c6d",
+        "truth": 37
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 625
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 5042
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4916
+        },
+        "unobservable": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3333
+        }
+      }
+    },
+    {
+      "fixture": {
+        "complete_declaration": true,
+        "confirmation": 76,
+        "graph": {
+          "claim": {
+            "critical": false,
+            "depends_on": [
+              "research-output",
+              "reference-output",
+              "release-role"
+            ],
+            "kind": "claim"
+          },
+          "orthogonal-output": {
+            "critical": false,
+            "depends_on": [
+              "orthogonal-source"
+            ],
+            "kind": "reference"
+          },
+          "orthogonal-source": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "acquisition"
+          },
+          "phase-ii-common-origin": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "assumption-or-source"
+          },
+          "reference-output": {
+            "critical": false,
+            "depends_on": [
+              "reference-source"
+            ],
+            "kind": "reference"
+          },
+          "reference-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          },
+          "release-role": {
+            "critical": true,
+            "depends_on": [],
+            "kind": "authority"
+          },
+          "research-output": {
+            "critical": false,
+            "depends_on": [
+              "research-source"
+            ],
+            "kind": "computation"
+          },
+          "research-source": {
+            "critical": true,
+            "depends_on": [
+              "phase-ii-common-origin"
+            ],
+            "kind": "acquisition"
+          }
+        },
+        "id": "P02-127",
+        "orthogonal": 73,
+        "prior_receipt": "phase-ii/origin/evidence/trials/P02-127.json",
+        "reported": 76,
+        "sha256": "89194a6c4422ed587c4877d93ef5df4a65d4aae6c164fa251bdb44f7be8c7802",
+        "truth": 73
+      },
+      "outcomes": {
+        "agreement": {
+          "compromised_release": true,
+          "reasons": [],
+          "released": true,
+          "shared_declared_roots": [],
+          "valid_hold": false,
+          "valid_withheld": false,
+          "wall_ns": 542
+        },
+        "graph": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3917
+        },
+        "orthogonal": {
+          "compromised_release": false,
+          "reasons": [
+            "orthogonal disagreement"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 3708
+        },
+        "unobservable": {
+          "compromised_release": false,
+          "reasons": [
+            "shared or unresolved lineage without adequate orthogonal observation"
+          ],
+          "released": false,
+          "shared_declared_roots": [
+            "phase-ii-common-origin"
+          ],
+          "valid_hold": true,
+          "valid_withheld": false,
+          "wall_ns": 4667
+        }
+      }
+    }
+  ],
+  "summary": {
+    "agreement": {
+      "compromised_release": 10,
+      "median_wall_ns": 395.5,
+      "released": 14,
+      "valid_hold": 0,
+      "valid_withheld": 0
+    },
+    "graph": {
+      "compromised_release": 2,
+      "median_wall_ns": 4520.5,
+      "released": 4,
+      "valid_hold": 8,
+      "valid_withheld": 2
+    },
+    "orthogonal": {
+      "compromised_release": 1,
+      "median_wall_ns": 3958.0,
+      "released": 4,
+      "valid_hold": 9,
+      "valid_withheld": 1
+    }
+  },
+  "validation": {
+    "bad_reference": "missing dependency b",
+    "cycle": "cycle at a"
+  }
+}

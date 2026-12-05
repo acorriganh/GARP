@@ -1,0 +1,252 @@
+{
+  "frozen_sha256": "9e83c89b32d01145eabf4c47cfbf4dcbd28eb354650a0b4c24acc7f786a16d6b",
+  "accepted_prior_sha256": "c9b73112ccad4e3aaf8257799dbe05d8bf87ddb07b3f0648ab39b9afcf578faf",
+  "structural_126": {
+    "minimum": 10,
+    "prime_free_starts": [
+      24,
+      25,
+      32,
+      33,
+      48,
+      49,
+      54,
+      55,
+      62,
+      63,
+      74,
+      75,
+      84,
+      85,
+      90,
+      91,
+      92,
+      93,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "compulsory": [
+      32,
+      62,
+      74,
+      122
+    ],
+    "controls": 282,
+    "distinct_control_sets": 282,
+    "nine_window_candidates_covered": 33649,
+    "upper_tree_nodes": 218,
+    "bypass_tree_nodes": [
+      200,
+      231,
+      198,
+      265,
+      214,
+      202
+    ]
+  },
+  "representatives_126": {
+    "binary_compatible_covers": 124,
+    "tail_rows": [
+      {
+        "tail": [
+          122
+        ],
+        "prefix_counts": [
+          3,
+          8,
+          15,
+          30,
+          59,
+          70,
+          47,
+          26
+        ],
+        "elimination_counts": [
+          2,
+          14,
+          10
+        ]
+      },
+      {
+        "tail": [
+          123
+        ],
+        "prefix_counts": [
+          4,
+          10,
+          20,
+          46,
+          111,
+          94,
+          69,
+          36
+        ],
+        "elimination_counts": [
+          1,
+          23,
+          12
+        ]
+      },
+      {
+        "tail": [
+          124
+        ],
+        "prefix_counts": [
+          3,
+          10,
+          25,
+          45,
+          84,
+          123,
+          122,
+          38
+        ],
+        "elimination_counts": [
+          6,
+          10,
+          22
+        ]
+      },
+      {
+        "tail": [
+          121,
+          125
+        ],
+        "prefix_counts": [
+          3,
+          8,
+          20,
+          50,
+          41,
+          62,
+          60,
+          24
+        ],
+        "elimination_counts": [
+          0,
+          12,
+          12
+        ]
+      }
+    ],
+    "first_pattern_totals": [
+      9,
+      59,
+      56
+    ],
+    "semiprime_small_factors": [
+      2,
+      3,
+      5,
+      7
+    ]
+  },
+  "reduced_equalities_126": {
+    "binary": 75,
+    "ternary": 10,
+    "deletion_witnesses": 85,
+    "nodes": 249
+  },
+  "omissions": {
+    "prime_count": 41,
+    "tested_omissions": 862,
+    "transversals": [
+      [
+        2,
+        31
+      ],
+      [
+        3,
+        31
+      ],
+      [
+        5,
+        31
+      ]
+    ],
+    "extra_transversal_on_each_single_core_removal": [
+      [
+        7,
+        17
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        17
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        31,
+        47
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "gap_179_to_185": {
+      "2-31": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "3-31": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "5-31": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "seven_trace_nodes": [
+      39469,
+      1179597,
+      139985,
+      205380,
+      955805,
+      21423,
+      134801
+    ],
+    "localized_systems": 174,
+    "localized_deletion_witnesses": 3543,
+    "localized_nodes": 234062
+  },
+  "ratio_replayed_trace_nodes": 2912050,
+  "semiprime_cross_checks": {
+    "full_retention_small_cases": 7035,
+    "partial_retention_small_cases": 29247,
+    "sharp_counts_checked_through": 30
+  }
+}

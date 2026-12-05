@@ -1,0 +1,20 @@
+# Historical deficiency comparison
+
+**AUD-006 · Internal**
+
+The comparison concerns recurrence or mitigation of the underlying assurance problem in BIO-004. The prior findings and source dispositions remain part of the accepted historical record. [AUD-004 findings](../AUD-004/director-report.md#formal-audit-findings) · [AUD-005 findings](../AUD-005/findings.md)
+
+| Historical finding | Status in BIO-004 | Assessment |
+| --- | --- | --- |
+| AUD-004/F01 · Target-derived prediction covariate and ascertainment | Inapplicable to prediction | BIO-004 has no prediction use case. Conditioning on jointly callable observations still changes the scientific target and may select away the strongest ascertainment failures. |
+| AUD-004/F02 · Conditional uncertainty and imperfect exchangeability | Partially addressed | The freeze names the two-way resampling scheme and includes a leave-one-accession-out audit. Sparse informative accessions, linkage across events and conditional genotype eligibility still restrict inference. |
+| AUD-004/F03 · Cohort selection and abbreviated exclusion wording | Partially addressed | Ranked accession inclusion and exclusions, reciprocal eligibility and historical classes are source-located. Grouped accession exclusion labels still obscure distinct causes. Study-specific selection confines the target population. |
+| AUD-004/F04 · Replication language and assay lineage | Partially addressed | Versioned independent assembly projects and the selected published stock names are documented. The second assembly corroborates Qar-8a sequence rather than replicating the statistical comparison or authenticating the historical sample. |
+| AUD-004/F05 · Exploratory selection and annotation label | Addressed in reporting scope | The frozen conditional endpoint and subsequently selected candidate discovery are distinguished. The 17-candidate follow-up and catalogue checks are descriptive, with no confirmatory novelty claim. |
+| AUD-004/F06 · Evidential reach of freeze and resource ledger | Substantially addressed for the observed workflow | Protocol, amendment, target plan and source-code hashes, failure and correction records and scoped timing strengthen the evidence. Full historical activity and source usage are not inferred from the recorded stages. |
+| AUD-005/F01 · Registry retains superseded decision rule | Addressed for the updated hypothesis disposition | BIO-H04 retains the broad combined-failure hypothesis and explicitly closes it unresolved. BIO-H18 records the narrower conditional endpoint and its inconclusive disposition, with the protocol and results supplying the operative rule. |
+| AUD-005/F02 · Supporting half-life incorrectly described as pooled | Inapplicable to the specific measurement | No turnover estimate is used. Retain the analogous distinction between independent assembly, historical sample genotype and catalogue annotation. |
+| AUD-005/F03 · Two secondary point estimates round inconsistently | Addressed for the principal displayed values | The displayed point estimate, interval and No-0 influence are traceable to the retained results. |
+| AUD-005/F04 · Incomplete self-contained first-execution receipt | Substantially addressed | The protocol, amendment and original analysis inputs/sources are hashed before target retrieval. Both the preserved implementation failure and a separate parser correction are traceable. Assess chronology and execution-version gaps separately. |
+| AUD-005/F05 · Grouped exclusion wording obscures row-level source decisions | Partially addressed | Row-level accession work, reciprocal source rows and historical row/classification references are now retained with aggregate totals. Some accession exclusions remain grouped, but their exact causes can be recovered. See AUD-006/F04. |
+| AUD-005/F06 · Closest same-source precedent absent from contribution account | Substantially addressed for the broad effect | BIO-004 expressly examines the Igolkina study and its final supplement. Exact-locus prior art and equivalent variant representations require claim-specific examination. |

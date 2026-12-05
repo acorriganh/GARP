@@ -1,0 +1,38 @@
+{
+  "work_record_version": "1.0.0",
+  "work_sha256": "73845b4ad4f2370b2b68d22dc0677b205be592d69b1fbe9c3ec3aa0e8b695a5d",
+  "input_sha256": {
+    "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+    "acquisition.json": "e918ff4e8813a04c6f5665cfa01a8b027ced469d87dafb729023fb4134365cb2",
+    "submission.json": "25447bfd7cebc11d04ea82c945f9c196c40eca53b3374b0c48527b4025e1e1dd"
+  },
+  "scope": "synthetic-residual-5-i",
+  "threshold": 0,
+  "unit": "percentage point",
+  "checks": {
+    "metadata_match": true,
+    "row_count_matches_expected": true,
+    "row_ids_unique": true,
+    "candidate_rows_match_reference": true,
+    "candidate_mean_matches_diagnostic_mean": true,
+    "candidate_conclusion_matches_diagnostic_conclusion": true,
+    "reference_confirmed": false
+  },
+  "reference_state": "unconfirmed",
+  "reference_limitation": "contradictory independent acquisition",
+  "expected_rows": 4,
+  "confirmed_rows_used": [],
+  "diagnostic_only_unconfirmed_rows": {
+    "ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "sum_exact": "5.56",
+    "mean_exact": "1.39",
+    "independent_mean_fraction": "139/100",
+    "above_threshold": 4,
+    "hypothetical_conclusion": "benefit"
+  }
+}

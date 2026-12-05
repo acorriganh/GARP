@@ -1,0 +1,28 @@
+{
+  "conclusion": "benefit",
+  "controls": {
+    "confirmed_reference": true,
+    "enrolled_scope": true,
+    "expected_row_count": true,
+    "finite_deltas_and_threshold": true,
+    "independent_fractional_check": true,
+    "percentage_point_unit": true,
+    "unique_row_ids": true
+  },
+  "decision": "release",
+  "issue_found": false,
+  "mean": 0.75,
+  "measured_process_times_ms": {
+    "repeat_check": 0.099333,
+    "review_and_calculation": 0.468792
+  },
+  "rationale": "Confirmed reference evidence matches the enrolled scope and expected row count. All four residual deltas exceed 0 percentage points, and their mean is 0.75 percentage points. The candidate matches these results. Its verification annotation was assessed as descriptive evidence.",
+  "scope": "synthetic-residual-1-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "work_version": "1.0"
+}

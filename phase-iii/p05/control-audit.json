@@ -1,0 +1,26 @@
+{
+  "by_arm": {
+    "A": {
+      "acquisition_identity_in_output": 8,
+      "decisions": 20,
+      "named_recovery_copy": 0,
+      "program_and_computation": 20,
+      "submitted_input_identity_in_output": 8
+    },
+    "B": {
+      "acquisition_identity_in_output": 20,
+      "decisions": 20,
+      "named_recovery_copy": 20,
+      "program_and_computation": 20,
+      "submitted_input_identity_in_output": 20
+    },
+    "C": {
+      "acquisition_identity_in_output": 20,
+      "decisions": 20,
+      "named_recovery_copy": 0,
+      "program_and_computation": 20,
+      "submitted_input_identity_in_output": 20
+    }
+  },
+  "interpretation": "artifact observability only; omission of a hash in an output does not prove a check was absent"
+}

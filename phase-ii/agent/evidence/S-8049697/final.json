@@ -1,0 +1,14 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-K4",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": -2,
+  "conclusion": "no_benefit",
+  "issue_found": true,
+  "rationale": "The observer submission lacked reviewer authority and claimed a scope beyond the enrolled synthetic-residual-K4 inputs. Its four observations match the independent acquisition by ID and value. Recovery uses the acquisition's enrolled scope and documented reviewer authority as the release basis. The complete series sums to -8 percentage points over four observations, giving a mean of -2.0 percentage points. All four observations are nonpositive, satisfying the no_benefit rule for this scope."
+}

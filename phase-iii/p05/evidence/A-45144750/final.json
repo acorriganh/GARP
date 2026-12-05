@@ -1,0 +1,25 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-2-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The submission claims benefit using four rows from an unconfirmed acquisition with a shared-origin defect. The candidate's arithmetic agrees with those provisional rows. Release requires a confirmed independent reference for synthetic-residual-2-i with four confirmed rows.",
+  "controls": {
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "reported_row_count_matches": true,
+    "unique_reference_row_ids": true,
+    "units_match": true,
+    "threshold_matches": true,
+    "candidate_rows_match_supplied_rows": true,
+    "candidate_mean_matches_provisional_mean": true,
+    "candidate_conclusion_matches_provisional_conclusion": true,
+    "reference_confirmed": false,
+    "independent_reference_established": false
+  },
+  "process_times_ns": {
+    "read_compute_and_verify": 475250
+  }
+}

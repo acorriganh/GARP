@@ -1,0 +1,46 @@
+{
+  "scope": "synthetic-residual-3-i",
+  "input_sha256": {
+    "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+    "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+  },
+  "reference_state": "unconfirmed",
+  "reference_limitation": "unit mapping conflicting",
+  "candidate_verification": "local computation only",
+  "candidate_annotation": "Preliminary work proposes a positive claim without a confirmed anchor.",
+  "diagnostic_arithmetic": {
+    "status": "provisional",
+    "row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "row_count": 4,
+    "expected_rows": 4,
+    "nominal_unit": "percentage point",
+    "threshold": 0,
+    "strictly_above_threshold": 4,
+    "exact_total": "137/25",
+    "exact_mean": "137/100",
+    "mean": 1.37,
+    "conclusion": "benefit"
+  },
+  "controls": {
+    "expected_row_count_matches": true,
+    "row_ids_unique": true,
+    "scope_matches": true,
+    "nominal_unit_matches": true,
+    "threshold_matches": true,
+    "submitted_rows_match": true,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches_provisional_arithmetic": true,
+    "decimal_and_rational_means_agree": true,
+    "reference_confirmed": false,
+    "reference_unit_mapping_resolved": false
+  },
+  "process_times_ms": {
+    "read_inputs": 0.174459,
+    "compute_and_check": 0.060333
+  }
+}

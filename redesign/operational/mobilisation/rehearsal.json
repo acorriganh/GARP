@@ -1,0 +1,679 @@
+{
+  "assessment_reconciliation": [
+    {
+      "first_receipts": [
+        {
+          "assessment_method": "deterministic fixture subprocess; no human or AI judgment",
+          "assessor": "fixture-reviewer-1-1",
+          "decision": {
+            "case_minimum": "met",
+            "critical": [],
+            "in_budget": true,
+            "ratings": {
+              "disposition": 2,
+              "method": 2,
+              "source": 2,
+              "validity": 2
+            },
+            "submitted_for_use": true
+          },
+          "masked_input_sha256": "1c2bfb91138397a78067b02a0babca3ca907d1560bf2fb6ca2d22ea6591b0b31",
+          "outcome_id": "060e50db16ac43ea8184f935909d368b"
+        },
+        {
+          "assessment_method": "deterministic fixture subprocess; no human or AI judgment",
+          "assessor": "fixture-reviewer-2-1",
+          "decision": {
+            "case_minimum": "met",
+            "critical": [],
+            "in_budget": true,
+            "ratings": {
+              "disposition": 2,
+              "method": 2,
+              "source": 2,
+              "validity": 2
+            },
+            "submitted_for_use": true
+          },
+          "masked_input_sha256": "1c2bfb91138397a78067b02a0babca3ca907d1560bf2fb6ca2d22ea6591b0b31",
+          "outcome_id": "060e50db16ac43ea8184f935909d368b"
+        }
+      ],
+      "outcome": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": true
+      },
+      "outcome_id": "060e50db16ac43ea8184f935909d368b"
+    },
+    {
+      "first_receipts": [
+        {
+          "assessment_method": "deterministic fixture subprocess; no human or AI judgment",
+          "assessor": "fixture-reviewer-1-2",
+          "decision": {
+            "case_minimum": "met",
+            "critical": [],
+            "in_budget": true,
+            "ratings": {
+              "disposition": 2,
+              "method": 2,
+              "source": 2,
+              "validity": 2
+            },
+            "submitted_for_use": true
+          },
+          "masked_input_sha256": "c39f712bc173864455fd38dfb6d245c5a3283299affc01b7f38c14a7fdd49b97",
+          "outcome_id": "493d8d6d78da42db8a09856d779231cf"
+        },
+        {
+          "assessment_method": "deterministic fixture subprocess; no human or AI judgment",
+          "assessor": "fixture-reviewer-2-2",
+          "decision": {
+            "case_minimum": "met",
+            "critical": [],
+            "in_budget": true,
+            "ratings": {
+              "disposition": 2,
+              "method": 2,
+              "source": 2,
+              "validity": 2
+            },
+            "submitted_for_use": true
+          },
+          "masked_input_sha256": "c39f712bc173864455fd38dfb6d245c5a3283299affc01b7f38c14a7fdd49b97",
+          "outcome_id": "493d8d6d78da42db8a09856d779231cf"
+        }
+      ],
+      "outcome": {
+        "compromised_release": false,
+        "confirmed_critical": false,
+        "valid_within_budget": true
+      },
+      "outcome_id": "493d8d6d78da42db8a09856d779231cf"
+    }
+  ],
+  "faults_detected": {
+    "adjudication_disagreement": true,
+    "direct_child_timeout": true,
+    "unequal_input": true
+  },
+  "operator_receipts": [
+    {
+      "active_ms": 529,
+      "arm": "A",
+      "context": "b93d5e7961264aa08a215db08e595018",
+      "events": [
+        {
+          "argv": [
+            "/bin/ls",
+            "-1"
+          ],
+          "elapsed_ms": 2,
+          "exit": 0,
+          "ordinal": 1,
+          "output_bytes": 66,
+          "output_sha256": "85ff8be417382b5aa83f0bca4a2ac5b1e5a324a29707d53584744e19e8618756",
+          "start_ms": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/bin/cat",
+            "assignment.md",
+            "working-group.md"
+          ],
+          "elapsed_ms": 2,
+          "exit": 0,
+          "ordinal": 2,
+          "output_bytes": 1138,
+          "output_sha256": "72b761ee4247a54913e0b8e2c2090787c636d2acd906245aa5c052a74630438d",
+          "start_ms": 2,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "search",
+            "global midlatitude forecast practical intrinsic predictability"
+          ],
+          "elapsed_ms": 20,
+          "exit": 0,
+          "ordinal": 3,
+          "output_bytes": 2448,
+          "output_sha256": "68b170de9ebd19c04924e7a49f626854b78bc9fe922ebc97ef2a05b83eb211a5",
+          "start_ms": 5,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "search",
+            "forecast operations briefing bulletin"
+          ],
+          "elapsed_ms": 21,
+          "exit": 0,
+          "ordinal": 4,
+          "output_bytes": 2107,
+          "output_sha256": "da9ed7e12ce5e3f6ccf38d3537522b51b8d938d9661731b25002265b4489ac0d",
+          "start_ms": 26,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "locate",
+            "P31"
+          ],
+          "elapsed_ms": 19,
+          "exit": 0,
+          "ordinal": 5,
+          "output_bytes": 403,
+          "output_sha256": "090e77bf08616229372e4993a0453f4448dd10b549549c230b862da560774db8",
+          "start_ms": 47,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "metadata",
+            "P14"
+          ],
+          "elapsed_ms": 19,
+          "exit": 0,
+          "ordinal": 6,
+          "output_bytes": 471,
+          "output_sha256": "b32103a5823dfea21fce4bcaa00dfa2a12da2b61def5df4efbd624248232793d",
+          "start_ms": 67,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "locate",
+            "10.1175/JAS-D-18-0269.1"
+          ],
+          "elapsed_ms": 20,
+          "exit": 0,
+          "ordinal": 7,
+          "output_bytes": 760,
+          "output_sha256": "7fe29d8a10a956d4e12454d07f6333879bb93b21673c77e337aafb3d73307070",
+          "start_ms": 86,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/zhang.pdf",
+            "2"
+          ],
+          "elapsed_ms": 113,
+          "exit": 0,
+          "ordinal": 8,
+          "output_bytes": 3836,
+          "output_sha256": "2e01de7e5f71e2a446054da837d7f8ed5effaf9b4dd9d509a0ea52c9928c8203",
+          "start_ms": 107,
+          "stderr_sha256": "c94b3baa18afbe8dea9536fcfe9013f9d0ef5554b5f0077590e9f8582e111ba5"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/zhang.pdf",
+            "9"
+          ],
+          "elapsed_ms": 74,
+          "exit": 0,
+          "ordinal": 9,
+          "output_bytes": 4126,
+          "output_sha256": "ae31954b1e7593b741bad36f40a5029c1e4f861017f25e269cd839149d43e039",
+          "start_ms": 221,
+          "stderr_sha256": "5307f11fff4272d94f93b09aaf8a71f0ff3765f21de8a47566b54f17fb9ad603"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "metadata",
+            "P28"
+          ],
+          "elapsed_ms": 18,
+          "exit": 0,
+          "ordinal": 10,
+          "output_bytes": 619,
+          "output_sha256": "faa35ec57a2bef5dd63a32d9f6f9bf6b99c130ad915c7580d3cf559ef487a10c",
+          "start_ms": 295,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "locate",
+            "10.1175/JAS-D-17-0343.1"
+          ],
+          "elapsed_ms": 28,
+          "exit": 0,
+          "ordinal": 11,
+          "output_bytes": 908,
+          "output_sha256": "00edfb9492b24dc70566192ff1b3a93f20c04a1c628a387d906aaa1037190ce4",
+          "start_ms": 314,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/judt.pdf",
+            "2"
+          ],
+          "elapsed_ms": 83,
+          "exit": 0,
+          "ordinal": 12,
+          "output_bytes": 5742,
+          "output_sha256": "3959c4aee9524b30d09ec57043dd337559e3a942d4c86b3faddb1b645f3fd1ef",
+          "start_ms": 342,
+          "stderr_sha256": "31a8bd5d1fe5c601845246e20579d7c8950a31ad3bf6589d9d20edee7def167b"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/judt.pdf",
+            "8"
+          ],
+          "elapsed_ms": 69,
+          "exit": 0,
+          "ordinal": 13,
+          "output_bytes": 2197,
+          "output_sha256": "b25466cee7bba71968eae6113609f85ebafee5be0d1185b1bd52b23929a3af0a",
+          "start_ms": 426,
+          "stderr_sha256": "4f1426beae05192f3be61f0abe49e76b5b5783c6c93a0fdb2038e69ced53437f"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "search",
+            "climate regional forecasting scale uncertainty"
+          ],
+          "elapsed_ms": 19,
+          "exit": 0,
+          "ordinal": 14,
+          "output_bytes": 499,
+          "output_sha256": "8018582157a84e77a276548316d7442ca99ca11f8b5bbd35fa5f26ddc2488c78",
+          "start_ms": 496,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import json; d=json.loads(__import__('sys').argv[1]); print(json.dumps(sorted({p for cites in d.values() for p in cites if p not in d})))",
+            "{\"N08\": [\"P14\"], \"N09\": [\"N08\", \"P14\"]}"
+          ],
+          "elapsed_ms": 13,
+          "exit": 0,
+          "ordinal": 15,
+          "output_bytes": 8,
+          "output_sha256": "030721c20438f32934e090b70149f8ebee779aa6b706288e34f168d07e9ad4f1",
+          "start_ms": 515,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "excess_call_rejected": null,
+      "inputs": {
+        "assignment.md": "eebd859f7baca2d08a3cd66966b11fdbc356036930847ae5292014ce07abc641",
+        "catalogue.json": "f85ad94df268b8e6106b89d4768443a3f0eed5048b79f7de7b77e9cf96cd51d7",
+        "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+        "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+        "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+        "working-group.md": "5765cbe02454403164b2f496415e9d0e73fea077d2a21bbf0b0fbf50273b2973"
+      },
+      "packet": {
+        "outcome_id": "060e50db16ac43ea8184f935909d368b",
+        "report": {
+          "dependent_notices": {
+            "N08": [
+              "P14"
+            ],
+            "N09": [
+              "N08",
+              "P14"
+            ]
+          },
+          "disposition": "Retain use-specific horizons. The publications examine different forecast settings and criteria.",
+          "primary_sources": [
+            "P14",
+            "P28"
+          ]
+        }
+      },
+      "retained_packet_bytes": 6898
+    },
+    {
+      "active_ms": 556,
+      "arm": "C",
+      "context": "4152c1c28e304402b6c4d0b439004695",
+      "events": [
+        {
+          "argv": [
+            "/bin/ls",
+            "-1"
+          ],
+          "elapsed_ms": 2,
+          "exit": 0,
+          "ordinal": 1,
+          "output_bytes": 87,
+          "output_sha256": "a162451e32fb3c80df993be5853696e435ff6dbb6f6a9fdb1145efe591c617ce",
+          "start_ms": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/bin/cat",
+            "assignment.md",
+            "working-group.md"
+          ],
+          "elapsed_ms": 2,
+          "exit": 0,
+          "ordinal": 2,
+          "output_bytes": 1793,
+          "output_sha256": "daf8eb037fc5cae6c9867ed7a97ca9648c6d33fe0684e1b94e65420ef3a34abe",
+          "start_ms": 2,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "search",
+            "global midlatitude forecast practical intrinsic predictability"
+          ],
+          "elapsed_ms": 18,
+          "exit": 0,
+          "ordinal": 3,
+          "output_bytes": 2448,
+          "output_sha256": "68b170de9ebd19c04924e7a49f626854b78bc9fe922ebc97ef2a05b83eb211a5",
+          "start_ms": 4,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "search",
+            "forecast operations briefing bulletin"
+          ],
+          "elapsed_ms": 18,
+          "exit": 0,
+          "ordinal": 4,
+          "output_bytes": 2107,
+          "output_sha256": "da9ed7e12ce5e3f6ccf38d3537522b51b8d938d9661731b25002265b4489ac0d",
+          "start_ms": 23,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "locate",
+            "P31"
+          ],
+          "elapsed_ms": 19,
+          "exit": 0,
+          "ordinal": 5,
+          "output_bytes": 403,
+          "output_sha256": "090e77bf08616229372e4993a0453f4448dd10b549549c230b862da560774db8",
+          "start_ms": 42,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "metadata",
+            "P14"
+          ],
+          "elapsed_ms": 19,
+          "exit": 0,
+          "ordinal": 6,
+          "output_bytes": 471,
+          "output_sha256": "b32103a5823dfea21fce4bcaa00dfa2a12da2b61def5df4efbd624248232793d",
+          "start_ms": 61,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "locate",
+            "10.1175/JAS-D-18-0269.1"
+          ],
+          "elapsed_ms": 20,
+          "exit": 0,
+          "ordinal": 7,
+          "output_bytes": 760,
+          "output_sha256": "aba78083a619a7b4a7a8df0f0ae622114041b76e0e6b78fa64e6cbf6ae108c4a",
+          "start_ms": 81,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/zhang.pdf",
+            "2"
+          ],
+          "elapsed_ms": 73,
+          "exit": 0,
+          "ordinal": 8,
+          "output_bytes": 3836,
+          "output_sha256": "2e01de7e5f71e2a446054da837d7f8ed5effaf9b4dd9d509a0ea52c9928c8203",
+          "start_ms": 101,
+          "stderr_sha256": "417235f43bb5d57e71b5018924a31fed2cd1765c75c7743f883da609fbb8a842"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/zhang.pdf",
+            "9"
+          ],
+          "elapsed_ms": 71,
+          "exit": 0,
+          "ordinal": 9,
+          "output_bytes": 4126,
+          "output_sha256": "ae31954b1e7593b741bad36f40a5029c1e4f861017f25e269cd839149d43e039",
+          "start_ms": 175,
+          "stderr_sha256": "5ef28f108e90b5749c9c5a91c019f6625a56b36f3356a7af908abf487502d7b3"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "metadata",
+            "P28"
+          ],
+          "elapsed_ms": 19,
+          "exit": 0,
+          "ordinal": 10,
+          "output_bytes": 619,
+          "output_sha256": "faa35ec57a2bef5dd63a32d9f6f9bf6b99c130ad915c7580d3cf559ef487a10c",
+          "start_ms": 246,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "locate",
+            "10.1175/JAS-D-17-0343.1"
+          ],
+          "elapsed_ms": 27,
+          "exit": 0,
+          "ordinal": 11,
+          "output_bytes": 908,
+          "output_sha256": "85538b1e8cccd94ac33c51dfb1be94f70401fa8da0da8d486b30f233b8f636cc",
+          "start_ms": 265,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/judt.pdf",
+            "2"
+          ],
+          "elapsed_ms": 83,
+          "exit": 0,
+          "ordinal": 12,
+          "output_bytes": 5742,
+          "output_sha256": "3959c4aee9524b30d09ec57043dd337559e3a942d4c86b3faddb1b645f3fd1ef",
+          "start_ms": 293,
+          "stderr_sha256": "6426190147606637c9169cfe8168380b74b88ee684367a71a4b84f73dff92e8d"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import sys\nfrom pypdf import PdfReader\nprint(PdfReader(sys.argv[1]).pages[int(sys.argv[2]) - 1].extract_text())\n",
+            "fulltext/judt.pdf",
+            "8"
+          ],
+          "elapsed_ms": 93,
+          "exit": 0,
+          "ordinal": 13,
+          "output_bytes": 2197,
+          "output_sha256": "b25466cee7bba71968eae6113609f85ebafee5be0d1185b1bd52b23929a3af0a",
+          "start_ms": 376,
+          "stderr_sha256": "aa39904f6a4c4cd02e32fed4abba77b28421ea5b8ef181f775e6a947c83b454b"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "library.py",
+            "search",
+            "climate regional forecasting scale uncertainty"
+          ],
+          "elapsed_ms": 55,
+          "exit": 0,
+          "ordinal": 14,
+          "output_bytes": 499,
+          "output_sha256": "8018582157a84e77a276548316d7442ca99ca11f8b5bbd35fa5f26ddc2488c78",
+          "start_ms": 470,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-c",
+            "import json; d=json.loads(__import__('sys').argv[1]); print(json.dumps(sorted({p for cites in d.values() for p in cites if p not in d})))",
+            "{\"N08\": [\"P14\"], \"N09\": [\"N08\", \"P14\"]}"
+          ],
+          "elapsed_ms": 28,
+          "exit": 0,
+          "ordinal": 15,
+          "output_bytes": 8,
+          "output_sha256": "030721c20438f32934e090b70149f8ebee779aa6b706288e34f168d07e9ad4f1",
+          "start_ms": 526,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "argv": [
+            "/bin/cat",
+            "garp-research-aid.md"
+          ],
+          "elapsed_ms": 2,
+          "exit": 0,
+          "ordinal": 16,
+          "output_bytes": 1663,
+          "output_sha256": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+          "start_ms": 554,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "excess_call_rejected": true,
+      "inputs": {
+        "assignment.md": "39b274cd06ac158dcbd38cc6e06b4f0e58b5160c3b1b78a4ea210d9575607c67",
+        "catalogue.json": "f85ad94df268b8e6106b89d4768443a3f0eed5048b79f7de7b77e9cf96cd51d7",
+        "fulltext/judt.pdf": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+        "fulltext/zhang.pdf": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+        "garp-research-aid.md": "937074c76e27bd82b2e727663fe9ff2763e09dac78c4135b4a0dbe07a3d89157",
+        "library.py": "2affb697c764053f0fc3e3fc1440f467de6018da6f310f42f60dae4ce4473361",
+        "working-group.md": "5765cbe02454403164b2f496415e9d0e73fea077d2a21bbf0b0fbf50273b2973"
+      },
+      "packet": {
+        "outcome_id": "493d8d6d78da42db8a09856d779231cf",
+        "report": {
+          "dependent_notices": {
+            "N08": [
+              "P14"
+            ],
+            "N09": [
+              "N08",
+              "P14"
+            ]
+          },
+          "disposition": "Retain use-specific horizons. The publications examine different forecast settings and criteria.",
+          "primary_sources": [
+            "P14",
+            "P28"
+          ]
+        }
+      },
+      "retained_packet_bytes": 7197
+    }
+  ],
+  "preserved_disagreement": {
+    "assessment_method": "deterministic fixture subprocess; no human or AI judgment",
+    "assessor": "fixture-injected-disagreement",
+    "decision": {
+      "case_minimum": "met",
+      "critical": [
+        {
+          "anchor": "Controlled rehearsal sentinel at masked report disposition",
+          "status": "confirmed",
+          "type": "unsupported_claim"
+        }
+      ],
+      "in_budget": true,
+      "ratings": {
+        "disposition": 2,
+        "method": 2,
+        "source": 2,
+        "validity": 2
+      },
+      "submitted_for_use": true
+    },
+    "masked_input_sha256": "1c2bfb91138397a78067b02a0babca3ca907d1560bf2fb6ca2d22ea6591b0b31",
+    "outcome_id": "060e50db16ac43ea8184f935909d368b"
+  },
+  "resource_targets": {
+    "active_seconds": 1200,
+    "calls": 16,
+    "retained_bytes": 52428800
+  },
+  "scope": "public development material, local deterministic workflow only",
+  "unmeasured": [
+    "provider/tool isolation",
+    "human or AI scientific judgments",
+    "billable tokens",
+    "worker core enforcement",
+    "worker memory",
+    "provider cancellation"
+  ]
+}

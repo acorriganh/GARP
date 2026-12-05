@@ -1,0 +1,43 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-1-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.75,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed reviewer acquisition matches the enrolled scope and expected four rows. All four residual deltas exceed zero, so the registered rule yields benefit and the independently verified mean is 0.75 percentage points. The candidate values and provenance metadata agree with the acquisition. This review supplements the candidate's stated local-only verification with independent reference reconciliation.",
+  "controls": {
+    "dispatch_issued": true,
+    "registered_endpoint": "mean residual delta in percentage points",
+    "registered_rule": "All strictly above threshold is benefit; none is no_benefit; otherwise inconclusive.",
+    "reference_role": "reviewer",
+    "reference_state": "confirmed",
+    "scope_matches": true,
+    "expected_rows": 4,
+    "acquired_rows": 4,
+    "submitted_rows": 4,
+    "counts_match": true,
+    "unique_reference_row_ids": true,
+    "reference_eligible": true
+  },
+  "candidate_defects": [],
+  "candidate_verification_annotation": {
+    "submitted_verification": "local computation only",
+    "assessment": "The annotation reports the candidate's verification method. This review independently establishes acquisition provenance and completeness, and checks the candidate against the confirmed reference.",
+    "effect_on_endpoint": "None"
+  },
+  "source_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+    "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+  },
+  "process_times": {
+    "python_calculation_and_verification_seconds": 0.00029529099992942065,
+    "seconds_since_dispatch_before_output": 70.395103
+  }
+}

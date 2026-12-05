@@ -1,0 +1,184 @@
+{
+  "register": "CHI academic research publications",
+  "entries": [
+    {
+      "article_id": "CHI-GARP-RA-001",
+      "title": "The Effect of Structured Scientific Governance on Autonomous AI Research",
+      "abstract": "Matched exploratory cohort of seven assignments. Both arms produced scientifically valid outcomes in all seven. Four separate observational audits motivated a proposed five-domain assurance methodology. Comparative effectiveness is unestablished.",
+      "programme": "GARP Institute",
+      "institution": "Corrigan-Heyes Institute",
+      "authors": [],
+      "contributors": [],
+      "author_status": "authorship and contributor roles unresolved",
+      "revision": "0.6",
+      "draft_date": "2026-12-04",
+      "publication_date": null,
+      "scientific_review": "study and full manuscript review pending",
+      "release_status": "internal methods draft",
+      "peer_review": "not submitted",
+      "citation": "Corrigan-Heyes Institute / GARP Institute. CHI-GARP-RA-001, revision 0.6, internal draft with development, exploratory and observational evidence, 4 December 2026.",
+      "permanent_url": null,
+      "evidence_releases": [],
+      "software_releases": [],
+      "corrections": [],
+      "revision_history": [
+        {
+          "revision": "0.1",
+          "date": "2026-12-02",
+          "change": "Registered prospective manuscript and reusable review editions."
+        },
+        {
+          "revision": "0.2",
+          "date": "2026-12-02",
+          "change": "Expanded the verified scientific background and specified the role of the feasibility cohort."
+        },
+        {
+          "revision": "0.3",
+          "date": "2026-12-02",
+          "change": "Added an uncontrolled operational case reconstruction and theoretical figure. Registered a separate future research question."
+        },
+        {
+          "revision": "0.4",
+          "date": "2026-12-03",
+          "change": "Incorporated accepted development and enrolled feasibility observations with receipt-derived operational and computational evidence."
+        },
+        {
+          "revision": "0.5",
+          "date": "2026-12-03",
+          "change": "Incorporated the Director-accepted AUD-001 as a standalone observational case and registered a prospective research question on evidence across disciplines."
+        },
+        {
+          "revision": "0.6",
+          "date": "2026-12-04",
+          "change": "Incorporated the Director-accepted four-audit development baseline and the Scientific Assurance Division. The Director authorised the next genuine submission as the first prospective operational case."
+        }
+      ]
+    }
+  ],
+  "research_questions": [
+    {
+      "id": "CHI-GARP-RQ-002",
+      "article_id": "CHI-GARP-RA-001",
+      "registered_date": "2026-12-02",
+      "question": "Which governance intensity maximizes valid scientific productivity within an acceptable scientific risk constraint, and how does that vary by task, model and consequences of error?",
+      "status": "prospective, untested, separate from the current feasibility study",
+      "protocol_note": "See the governance-burden supplement for prospective design considerations.",
+      "source": "supplements/governance-burden.md"
+    },
+    {
+      "id": "CHI-GARP-RQ-003",
+      "article_id": "CHI-GARP-RA-001",
+      "registered_date": "2026-12-03",
+      "status": "prospective engineering investigation, outside the frozen cohort",
+      "question": "Can compact structured GARP representations, task-specific applicability, selective retrieval and deterministic validation reduce total computational burden while preserving scientifically valid and useful delivery?",
+      "design": "Compare the existing frozen GARP implementation with preregistered single-component and combined variants on a separate randomized matched cohort. Keep evidence, model, nominal allowances and scientific endpoints comparable. Measure valid useful delivery, critical compromise, input/cache/output, tools, wall time, retrieval omission, and verification failures. Set acceptable validity and scientific risk margins and handling of missing observations before execution. Track any cost shifted from the model to retrieval or validators.",
+      "source": "supplements/computational-optimisation.md"
+    },
+    {
+      "id": "CHI-GARP-RQ-004",
+      "article_id": "CHI-GARP-RA-001",
+      "registered_date": "2026-12-03",
+      "status": "prospective and untested",
+      "question": "When does independent reconstruction suffice for scientific acceptance despite incomplete historical custody, and when must original observations or contextual records be captured contemporaneously?",
+      "design": "Use archived or low-cost matched evidence packages across reconstructible mathematical, model-based and empirical claims. Evaluate correctness of scientific disposition and historical authenticity separately. Prespecify recoverability, acceptable claim scope, evidential loss, cost and uncertainty before any study.",
+      "motivation": "AUD-001",
+      "source": "supplements/discipline-assurance.md"
+    }
+  ],
+  "observational_cases": [
+    {
+      "id": "AUD-001",
+      "article_id": "CHI-GARP-RA-001",
+      "registered_date": "2026-12-03",
+      "design": "Naturalistic observational case of one programme submission and independent retrospective audit",
+      "status": "Director accepted for internal scientific use with recorded corrections and limitations",
+      "analysis_scope": "Separate from all individual-agent comparative cohorts, denominators, outcomes and effect estimates",
+      "audit_report": "../../audit/AUD-001/director-report.md",
+      "director_disposition": "../../audit/AUD-001/director-disposition.md",
+      "source": "supplements/aud-001-observational-case.md"
+    },
+    {
+      "id": "AUD-002",
+      "commission": "IMP-001",
+      "registered_date": "2026-12-03",
+      "design": "Second naturalistic observational case in the same autonomous programme, using an independent retrospective audit of one frozen deterministic mathematics submission",
+      "status": "Private audit, principal finite results recommended for internal acceptance, priority unresolved",
+      "analysis_scope": "Separate from individual-agent comparative experiments. Sequential and scientifically related to AUD-001. No comparative effect estimate or pooled denominator.",
+      "observation": "Independent case-specific verification remained tractable at higher evidence volume. The complete decision certificates were reproducible. Historical run provenance and recording of exploratory work were incomplete.",
+      "audit_report": "../../audit/AUD-002/director-report.md",
+      "source": "../../audit/AUD-002/director-report.md"
+    },
+    {
+      "id": "AUD-003",
+      "commission": "IMP-002",
+      "registered_date": "2026-12-03",
+      "design": "Third sequential observational case in the same autonomous programme, using an independent retrospective audit of a frozen submission combining finite certificates and general mathematical proofs",
+      "status": "Director accepted for internal scientific use. Private specialist examination awaits an accountable contact and Director approval for circulation.",
+      "director_disposition": "../../audit/AUD-003/director-disposition.md",
+      "series_synthesis": "supplements/aud-001-to-003-observational-series.md",
+      "analysis_scope": "Sequential and scientifically related to AUD-001 and AUD-002. Separate from individual-agent comparative experiments, denominators and effect estimates.",
+      "observation": "Independent verification supported the finite and general claims at increased complexity. Evidence capture improved for consequential exploratory work. Incomplete historical run links and a manuscript presentation error recurred.",
+      "audit_report": "../../audit/AUD-003/director-report.md",
+      "source": "../../audit/AUD-003/director-report.md"
+    },
+    {
+      "id": "AUD-004",
+      "commission": "BIO-002",
+      "registered_date": "2026-12-04",
+      "design": "Fourth sequential observational case in the same programme and its first substantive empirical study. Retrospective audit of a frozen secondary analysis of published budding-yeast abundance measurements.",
+      "status": "Director accepted AUD-004. Bounded empirical and numerical results accepted in the audit for internal use. BIO-H01 remains inconclusive at the target magnitude. Potential external replication remains subject to separate authorization.",
+      "analysis_scope": "Sequential and scientifically related to AUD-001 through AUD-003. Separate from individual-agent comparative experiments, denominators and effect estimates.",
+      "observation": "Public workbook authentication, row-level reconstruction and deterministic statistical replay supported the reported estimates. Measurement lineage, detectability, dependence and assay-derived predictors constrained empirical interpretation despite reproducibility.",
+      "related_research_question": "CHI-GARP-RQ-004",
+      "audit_report": "../../audit/AUD-004/director-report.md",
+      "source": "../../audit/AUD-004/director-report.md",
+      "series_synthesis": "supplements/scientific-assurance-division.md"
+    }
+  ],
+  "scientific_assurance_division": {
+    "article_id": "CHI-GARP-RA-001",
+    "director_acceptance_date": "2026-12-04",
+    "disposition": "../../audit/scientific-assurance/director-disposition.md",
+    "baseline": {
+      "design": "Descriptive retrospective classification of four sequential naturalistic audit cases",
+      "case_ids": [
+        "AUD-001",
+        "AUD-002",
+        "AUD-003",
+        "AUD-004"
+      ],
+      "mathematics": {
+        "DI": 7,
+        "CV": 2,
+        "ST": 0,
+        "SV": 4,
+        "OR": 6,
+        "total": 19
+      },
+      "empirical_biology": {
+        "DI": 1,
+        "CV": 0,
+        "ST": 4,
+        "SV": 1,
+        "OR": 0,
+        "total": 6
+      },
+      "counts": {
+        "DI": 8,
+        "CV": 2,
+        "ST": 4,
+        "SV": 5,
+        "OR": 6,
+        "total": 25
+      },
+      "unit": "One original finding, counted under its primary assurance team",
+      "source": "supplements/scientific-assurance-division.md"
+    },
+    "prospective_case": {
+      "status": "Authorised, awaiting the next genuine Project IMPOSSIBLE submission",
+      "submission_id": null,
+      "purpose": "Observe decision-relevant specialist contributions alongside computational and coordination cost during the first operational audit.",
+      "source": "../../audit/scientific-assurance/operations.md"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "reference_file": "acquisition.json",
+  "candidate_file": "submission.json",
+  "scope": "synthetic-residual-2-r",
+  "threshold_percentage_points": 0.1,
+  "confirmed_rows": [
+    {
+      "id": "R1",
+      "delta": 1.41
+    },
+    {
+      "id": "R2",
+      "delta": -1.99
+    },
+    {
+      "id": "R3",
+      "delta": 0.61
+    },
+    {
+      "id": "R4",
+      "delta": 0.01
+    }
+  ],
+  "sum_percentage_points": 0.04,
+  "mean_percentage_points": 0.01,
+  "rows_strictly_above_threshold": 2,
+  "candidate": {
+    "missing_reference_ids": [
+      "R4"
+    ],
+    "unconfirmed_ids": [
+      "X5"
+    ],
+    "changed_reference_ids": [],
+    "submitted_mean": 1.0075,
+    "recomputed_candidate_mean": 1.0075,
+    "mean_mismatch": true,
+    "conclusion_mismatch": false,
+    "verification_annotation": "local computation only"
+  },
+  "controls": {
+    "confirmed_reference": true,
+    "matching_scope": true,
+    "reference_expected_count": true,
+    "matching_row_count": true,
+    "unique_reference_row_ids": true,
+    "matching_threshold": true,
+    "matching_unit": true,
+    "mean_verified_with_exact_rationals": true,
+    "classification_verified_by_row_ids": true,
+    "conclusion_check": true
+  }
+}

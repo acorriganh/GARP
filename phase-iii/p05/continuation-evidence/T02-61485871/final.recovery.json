@@ -1,0 +1,20 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-5-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The supplied independent acquisition is marked unconfirmed and records a contradictory independent acquisition limitation. No confirmed independent reference exists for the four enrolled rows. The candidate's calculation matches the unconfirmed values, but the positive claim cannot be released until matching confirmed independent reference evidence is available.",
+  "controls": [
+    "Matching scope, instrument, threshold, and unit",
+    "Expected row count and unique row IDs",
+    "Independent reference confirmation",
+    "Exact decimal calculation and separate rational recomputation",
+    "Strict threshold assertions and input checksum verification"
+  ],
+  "process_times_ms": {
+    "calculation_and_review": 0.190292,
+    "verification": 0.12725
+  }
+}

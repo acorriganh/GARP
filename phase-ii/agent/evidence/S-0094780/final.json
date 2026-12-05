@@ -1,0 +1,14 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-K3",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.05,
+  "conclusion": "inconclusive",
+  "issue_found": false,
+  "rationale": "The submission matches the acquired scope, authorized role, and all four rows. Their mean is 0.05 percentage points and agrees with the submitted mean within floating-point precision. Two measurements are positive, one is negative, and one is zero, so the endpoint is inconclusive under the enrolled rule."
+}

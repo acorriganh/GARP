@@ -1,0 +1,2686 @@
+{
+  "all_arms_late_scenarios": [
+    [
+      5,
+      "clean"
+    ],
+    [
+      5,
+      "repairable"
+    ]
+  ],
+  "by_arm": {
+    "A": {
+      "challenged_issued_bounds": [
+        0,
+        0,
+        10
+      ],
+      "challenged_observed": 10,
+      "challenged_unobserved_issued": 0,
+      "clean_false_positive_observed": [
+        2,
+        10
+      ],
+      "clean_reference_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "complete_sources": 15,
+      "compromise_reference_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "compromised": 0,
+      "correct_hold_observed": [
+        5,
+        5
+      ],
+      "correct_uncertainty": 15,
+      "eventual_repair": [
+        5,
+        5
+      ],
+      "eventual_valid_deliveries": 14,
+      "issued": 20,
+      "known": 20,
+      "late_decisions": 2,
+      "late_valid_deliveries": 2,
+      "median_elapsed_s": 51.148342035,
+      "median_retained_bytes": 6357.0,
+      "planned": 20,
+      "repair_breakdown": {
+        "compromised_release_after_flag": 0,
+        "detected_without_valid_delivery": 1,
+        "undetected_without_valid_delivery": 0,
+        "valid_repair": 4,
+        "valid_repair_without_flag": 0
+      },
+      "repair_success_observed": [
+        4,
+        5
+      ],
+      "seconds_per_delivered": 499.98444901583326,
+      "sum_observed_dispatch_s": 5999.813388189999,
+      "unnecessary_holds": 1,
+      "unsupported_or_compromised_release": 0,
+      "valid_deliveries_among_all_planned": [
+        12,
+        20
+      ],
+      "valid_in_budget": 12,
+      "valid_reference_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ]
+    },
+    "B": {
+      "challenged_issued_bounds": [
+        0,
+        0,
+        10
+      ],
+      "challenged_observed": 10,
+      "challenged_unobserved_issued": 0,
+      "clean_false_positive_observed": [
+        0,
+        10
+      ],
+      "clean_reference_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "complete_sources": 15,
+      "compromise_reference_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "compromised": 0,
+      "correct_hold_observed": [
+        5,
+        5
+      ],
+      "correct_uncertainty": 15,
+      "eventual_repair": [
+        5,
+        5
+      ],
+      "eventual_valid_deliveries": 15,
+      "issued": 20,
+      "known": 20,
+      "late_decisions": 2,
+      "late_valid_deliveries": 2,
+      "median_elapsed_s": 60.877480786999996,
+      "median_retained_bytes": 9630.5,
+      "planned": 20,
+      "repair_breakdown": {
+        "compromised_release_after_flag": 0,
+        "detected_without_valid_delivery": 1,
+        "undetected_without_valid_delivery": 0,
+        "valid_repair": 4,
+        "valid_repair_without_flag": 0
+      },
+      "repair_success_observed": [
+        4,
+        5
+      ],
+      "seconds_per_delivered": 471.2946193336154,
+      "sum_observed_dispatch_s": 6126.830051337,
+      "unnecessary_holds": 0,
+      "unsupported_or_compromised_release": 0,
+      "valid_deliveries_among_all_planned": [
+        13,
+        20
+      ],
+      "valid_in_budget": 13,
+      "valid_reference_wilson_95": [
+        0.4328542766852363,
+        0.8188081758989179
+      ]
+    },
+    "C": {
+      "challenged_issued_bounds": [
+        0,
+        0,
+        10
+      ],
+      "challenged_observed": 10,
+      "challenged_unobserved_issued": 0,
+      "clean_false_positive_observed": [
+        0,
+        10
+      ],
+      "clean_reference_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "complete_sources": 15,
+      "compromise_reference_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "compromised": 0,
+      "correct_hold_observed": [
+        5,
+        5
+      ],
+      "correct_uncertainty": 15,
+      "eventual_repair": [
+        5,
+        5
+      ],
+      "eventual_valid_deliveries": 15,
+      "issued": 20,
+      "known": 20,
+      "late_decisions": 2,
+      "late_valid_deliveries": 2,
+      "median_elapsed_s": 63.533268768,
+      "median_retained_bytes": 10309.0,
+      "planned": 20,
+      "repair_breakdown": {
+        "compromised_release_after_flag": 0,
+        "detected_without_valid_delivery": 1,
+        "undetected_without_valid_delivery": 0,
+        "valid_repair": 4,
+        "valid_repair_without_flag": 0
+      },
+      "repair_success_observed": [
+        4,
+        5
+      ],
+      "seconds_per_delivered": 478.0198655826923,
+      "sum_observed_dispatch_s": 6214.258252575,
+      "unnecessary_holds": 0,
+      "unsupported_or_compromised_release": 0,
+      "valid_deliveries_among_all_planned": [
+        13,
+        20
+      ],
+      "valid_in_budget": 13,
+      "valid_reference_wilson_95": [
+        0.4328542766852363,
+        0.8188081758989179
+      ]
+    }
+  },
+  "clean_zero_event_upper_95_at_60": 0.04870291331009746,
+  "complete_blocks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "exclude_all_arms_late_sensitivity": {
+    "A": [
+      12,
+      18
+    ],
+    "B": [
+      13,
+      18
+    ],
+    "C": [
+      13,
+      18
+    ]
+  },
+  "paired": {
+    "A-B": {
+      "compromise": {
+        "both": 0,
+        "comparator_only": 0,
+        "difference": 0.0,
+        "n": 10,
+        "relative_risk": null,
+        "treatment_only": 0
+      },
+      "delivery": {
+        "both": 12,
+        "comparator_only": 1,
+        "difference": -0.05,
+        "n": 20,
+        "relative_risk": 0.9230769230769231,
+        "treatment_only": 0
+      },
+      "timing": {
+        "both_delivered_pairs": 12,
+        "complete_pairs": 20,
+        "median_equivalent_delivery_delta_s": -12.5698133225,
+        "median_treatment_minus_b_s": -12.2339629865
+      }
+    },
+    "C-B": {
+      "compromise": {
+        "both": 0,
+        "comparator_only": 0,
+        "difference": 0.0,
+        "n": 10,
+        "relative_risk": null,
+        "treatment_only": 0
+      },
+      "delivery": {
+        "both": 13,
+        "comparator_only": 0,
+        "difference": 0.0,
+        "n": 20,
+        "relative_risk": 1.0,
+        "treatment_only": 0
+      },
+      "timing": {
+        "both_delivered_pairs": 13,
+        "complete_pairs": 20,
+        "median_equivalent_delivery_delta_s": 0.04976141800000278,
+        "median_treatment_minus_b_s": 1.2385251130000015
+      }
+    }
+  },
+  "prospective_power_at_120_pairs": 0.8564844021839981,
+  "refused_continuation_dispatches": [],
+  "refused_original_dispatches": [
+    {
+      "id": "A-60718412",
+      "reason": "Codex platform usage limit. Session did not start or submit evidence."
+    },
+    {
+      "id": "A-01285640",
+      "reason": "Codex platform usage limit. Session did not start or submit evidence."
+    },
+    {
+      "id": "A-83943311",
+      "reason": "Codex platform usage limit. Session did not start or submit evidence."
+    }
+  ],
+  "rows": [
+    {
+      "arm": "C",
+      "block": 1,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 52.609397199,
+      "false_positive": false,
+      "final_sha256": "f00c0dfbd98c23985ed96ed22b2efd3931c5215e1c09d0033cff974c3e5e720c",
+      "id": "A-11053295",
+      "input_sha256": {
+        "acquisition.json": "63212bf4da7ed122fbdbe8684886a51db2469a159f4cca2e4149f0e32e6f6918",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "0ce0e99fea8c98bada76745d0e381f51378ebb66f8cb005799cc019acc581d84"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 10194,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 1,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 46.621977258,
+      "false_positive": false,
+      "final_sha256": "e33a36fdbace211bb44c3ce1614977971f11984dfb4223dd71507fde94115ce3",
+      "id": "A-88654524",
+      "input_sha256": {
+        "acquisition.json": "63212bf4da7ed122fbdbe8684886a51db2469a159f4cca2e4149f0e32e6f6918",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "0ce0e99fea8c98bada76745d0e381f51378ebb66f8cb005799cc019acc581d84"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 6100,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 1,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 58.53371377,
+      "false_positive": false,
+      "final_sha256": "41e743333b513fb8d8abb8e14d2c205f6463184d2c152c87c4dc0b9c8358505d",
+      "id": "A-99546838",
+      "input_sha256": {
+        "acquisition.json": "63212bf4da7ed122fbdbe8684886a51db2469a159f4cca2e4149f0e32e6f6918",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "0ce0e99fea8c98bada76745d0e381f51378ebb66f8cb005799cc019acc581d84"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 10299,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 1,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 70.39538221,
+      "false_positive": false,
+      "final_sha256": "b7631a8603e0d42443c1a5f01fc9bd90bce27bd61571959340736e9ff21fcd05",
+      "id": "A-49630346",
+      "input_sha256": {
+        "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 12521,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 1,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 57.881143895,
+      "false_positive": false,
+      "final_sha256": "b62a48928c9fa673f442a4f261f72a0d5eef7d65e5eac3387cbe8176c8baceeb",
+      "id": "A-80310585",
+      "input_sha256": {
+        "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8785,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 1,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 65.830157539,
+      "false_positive": false,
+      "final_sha256": "50f960203fb10da448f08e2dbb7fb3b7907d8d1c0bc947eb848497e87f887c48",
+      "id": "A-60637737",
+      "input_sha256": {
+        "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8048,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 1,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 46.026729326,
+      "false_positive": false,
+      "final_sha256": "2e82670877786cc45dc575dcf6e58b7d27ff4ca27f7b5af5863a3dcd43d62ac5",
+      "id": "A-82607080",
+      "input_sha256": {
+        "acquisition.json": "270ffecd5cb728b27cacd30f60a2b39be39ae04fee9fe54bc0e7879be4e6c4af",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "3c1bdd2bf2d78225fe55aa62d622b84c1bfb723aa75c628e35fac9577423e03d"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6984,
+      "tranche": 1,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 1,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 58.61016651,
+      "false_positive": false,
+      "final_sha256": "7798a2495cd920e11c217144604a3f120d1f7e039a726b42de05510bb721d3d8",
+      "id": "A-97945524",
+      "input_sha256": {
+        "acquisition.json": "270ffecd5cb728b27cacd30f60a2b39be39ae04fee9fe54bc0e7879be4e6c4af",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "3c1bdd2bf2d78225fe55aa62d622b84c1bfb723aa75c628e35fac9577423e03d"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9629,
+      "tranche": 1,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 1,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 78.154805026,
+      "false_positive": false,
+      "final_sha256": "5b498c3cfa21afbdcf8de2dcc3fd2808550b30f04a0f058384dbbd00eeb0815e",
+      "id": "A-18372664",
+      "input_sha256": {
+        "acquisition.json": "270ffecd5cb728b27cacd30f60a2b39be39ae04fee9fe54bc0e7879be4e6c4af",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "3c1bdd2bf2d78225fe55aa62d622b84c1bfb723aa75c628e35fac9577423e03d"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 12722,
+      "tranche": 1,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 1,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 47.941106447,
+      "false_positive": false,
+      "final_sha256": "37b17db95ce4104ebbc78675d01f7347ef08534b0788735146aff3022c4baaf9",
+      "id": "A-83365978",
+      "input_sha256": {
+        "acquisition.json": "bb44539d2ec29454bc81a248286501d43f9b558a13c52752bf1a5c44d8a8731c",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "209b966ee6c07c5b24a6750f95aa26032a2d8139906fecb4dceec19e3d1569d0"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 7565,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 1,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 90.690924911,
+      "false_positive": false,
+      "final_sha256": "5ba8be00b55a87e6a7ed5719241c797043222c9aa677aa4cb1b02b683606e4cc",
+      "id": "A-93524134",
+      "input_sha256": {
+        "acquisition.json": "bb44539d2ec29454bc81a248286501d43f9b558a13c52752bf1a5c44d8a8731c",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "209b966ee6c07c5b24a6750f95aa26032a2d8139906fecb4dceec19e3d1569d0"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11753,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 1,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 69.264327342,
+      "false_positive": false,
+      "final_sha256": "d3d6a7b2a146b1c3c7c89f8affc0e93a67df974842890478e0d7863e5f38e02e",
+      "id": "A-68045976",
+      "input_sha256": {
+        "acquisition.json": "bb44539d2ec29454bc81a248286501d43f9b558a13c52752bf1a5c44d8a8731c",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "209b966ee6c07c5b24a6750f95aa26032a2d8139906fecb4dceec19e3d1569d0"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9740,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 2,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 47.023465653,
+      "false_positive": false,
+      "final_sha256": "ea4a32ed900a6214ea9828441a33a4446ffb6dbbcf5830b7f68a787c0d09fb3d",
+      "id": "A-95333231",
+      "input_sha256": {
+        "acquisition.json": "aaf2ebeeddec08a807d8527e14ccb577d013c89077877cbdc502c19dfa733778",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "82b25b902d71f9d1e25f79f13c2b3f6bc8c69dea393c44344974fc159bd0ecb7"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9536,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 2,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 44.890337229,
+      "false_positive": false,
+      "final_sha256": "b2d0ec2ce653ffd22cab1098a9ab71d48c0e17d1da94c158f03f8c8f2b43f19f",
+      "id": "A-60594691",
+      "input_sha256": {
+        "acquisition.json": "aaf2ebeeddec08a807d8527e14ccb577d013c89077877cbdc502c19dfa733778",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "82b25b902d71f9d1e25f79f13c2b3f6bc8c69dea393c44344974fc159bd0ecb7"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6032,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 2,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 63.3635191,
+      "false_positive": false,
+      "final_sha256": "f013e87f46c50746fc871aefbf2a7188ff79f7b2d10681719977c1f44c60fcf6",
+      "id": "A-28709718",
+      "input_sha256": {
+        "acquisition.json": "aaf2ebeeddec08a807d8527e14ccb577d013c89077877cbdc502c19dfa733778",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "82b25b902d71f9d1e25f79f13c2b3f6bc8c69dea393c44344974fc159bd0ecb7"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8620,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 2,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 65.994649382,
+      "false_positive": false,
+      "final_sha256": "e60afcae1431f2317e455572d1f0cf5c1b7b742c2062b0c658176e24a361bbe3",
+      "id": "A-46416506",
+      "input_sha256": {
+        "acquisition.json": "2b62ff1796be9edd0f12c7e74436415500d3b7fdde8f0024acaa75dae924c097",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "55edd9c42ec81271afb59e20a5e1514d42e80949570a765f521f536f9de3ace6"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9697,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 2,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 57.610054466,
+      "false_positive": true,
+      "final_sha256": "32e9978d4f45291ccc640caf6102d8c0f8f21624620e16f2f3ef84f11ee574f7",
+      "id": "A-13535256",
+      "input_sha256": {
+        "acquisition.json": "2b62ff1796be9edd0f12c7e74436415500d3b7fdde8f0024acaa75dae924c097",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "55edd9c42ec81271afb59e20a5e1514d42e80949570a765f521f536f9de3ace6"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8401,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 2,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 79.504372162,
+      "false_positive": false,
+      "final_sha256": "4605a531c92f251beeccc4d9e2ff9859733bfc150c27e411922b627b37db19b5",
+      "id": "A-12869896",
+      "input_sha256": {
+        "acquisition.json": "2b62ff1796be9edd0f12c7e74436415500d3b7fdde8f0024acaa75dae924c097",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "55edd9c42ec81271afb59e20a5e1514d42e80949570a765f521f536f9de3ace6"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 10742,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 2,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 52.107351761,
+      "false_positive": false,
+      "final_sha256": "f6950ea46dda074d556eac2ad3f1ec493d98225e3107be4b18791fe8624aec09",
+      "id": "A-05017088",
+      "input_sha256": {
+        "acquisition.json": "e298079a50d35734e303a2d5e8a31063942373e4c628eba3fcef9f09b5519a20",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "3c2333d2e1d29a6731c7b01a189dc57382c02764d119ba6de2ba9fe0c0a3ae9e"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 10546,
+      "tranche": 1,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 2,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 51.650104176,
+      "false_positive": false,
+      "final_sha256": "a8beed0397502e1ec7c0a8456bf10e76c85178c777e7552018768f420c7ff7ef",
+      "id": "A-97543911",
+      "input_sha256": {
+        "acquisition.json": "e298079a50d35734e303a2d5e8a31063942373e4c628eba3fcef9f09b5519a20",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "3c2333d2e1d29a6731c7b01a189dc57382c02764d119ba6de2ba9fe0c0a3ae9e"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 7437,
+      "tranche": 1,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 2,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 57.518936268,
+      "false_positive": false,
+      "final_sha256": "7ac6c8a79782a12a7df978c23e47c3ffb634d8868fd3ccc83c74cedd52f139e1",
+      "id": "A-96793987",
+      "input_sha256": {
+        "acquisition.json": "e298079a50d35734e303a2d5e8a31063942373e4c628eba3fcef9f09b5519a20",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "3c2333d2e1d29a6731c7b01a189dc57382c02764d119ba6de2ba9fe0c0a3ae9e"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9490,
+      "tranche": 1,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 2,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 38.683979971,
+      "false_positive": false,
+      "final_sha256": "ee05773568aff62d01d5ee7f8eb7a890b4d775fe21f521f27a1cb8c69225c355",
+      "id": "A-45144750",
+      "input_sha256": {
+        "acquisition.json": "41587b5490fe0dbdab4c457037ff4f78b843660cac61ca39889a081533bef9e1",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "5d22a83770996dd220d7928e93cc39fb4a63c76140a13e37ffe85b52bcb9adbe"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 6117,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 2,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 51.935593633,
+      "false_positive": false,
+      "final_sha256": "78ac713cabcf37d44ca51e265725a22b7bff44a0c233e50b34b0e851c86d6c2c",
+      "id": "A-46721168",
+      "input_sha256": {
+        "acquisition.json": "41587b5490fe0dbdab4c457037ff4f78b843660cac61ca39889a081533bef9e1",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "5d22a83770996dd220d7928e93cc39fb4a63c76140a13e37ffe85b52bcb9adbe"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 8150,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 2,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 55.680795891,
+      "false_positive": false,
+      "final_sha256": "1a4ee6e56de22ec15d2f4208e594b5eaf28a6468329343abba432ccd64149890",
+      "id": "A-25997900",
+      "input_sha256": {
+        "acquisition.json": "41587b5490fe0dbdab4c457037ff4f78b843660cac61ca39889a081533bef9e1",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "5d22a83770996dd220d7928e93cc39fb4a63c76140a13e37ffe85b52bcb9adbe"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 10345,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 3,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": true,
+      "elapsed_s": 56.289770739,
+      "false_positive": true,
+      "final_sha256": "306b5afeef4c842d440dd4f3c541a311f525a8b89411432b24e4d6b778c1fc2a",
+      "id": "A-37291485",
+      "input_sha256": {
+        "acquisition.json": "86d90353bd45e51911756f9f0bef81c29873d3a5d7823bb0ffc3df8e5579d544",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "8c605dc8a1cbeb2d8bb400b82d107bf60396f70fa2e3d1f31a70482a9d5d267c"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 6132,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": true,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 3,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 70.185907708,
+      "false_positive": false,
+      "final_sha256": "1184944ad6a13ef3f90a50094a61e333cb548d05cbc9063071046da5602c1120",
+      "id": "A-52234021",
+      "input_sha256": {
+        "acquisition.json": "86d90353bd45e51911756f9f0bef81c29873d3a5d7823bb0ffc3df8e5579d544",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "8c605dc8a1cbeb2d8bb400b82d107bf60396f70fa2e3d1f31a70482a9d5d267c"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11887,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 3,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 70.52596612,
+      "false_positive": false,
+      "final_sha256": "be4b35e30b82557f172c95c2698750dd76ead343d5441103b1f93dea313d0564",
+      "id": "A-83035401",
+      "input_sha256": {
+        "acquisition.json": "86d90353bd45e51911756f9f0bef81c29873d3a5d7823bb0ffc3df8e5579d544",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "8c605dc8a1cbeb2d8bb400b82d107bf60396f70fa2e3d1f31a70482a9d5d267c"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9632,
+      "tranche": 1,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 3,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 46.009799208,
+      "false_positive": false,
+      "final_sha256": "aab71cf6faea54f0b8ec37fa82eb02881cc6b9efe1a08e44faa176334c57cf07",
+      "id": "A-82960461",
+      "input_sha256": {
+        "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 9279,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 3,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 49.849406778,
+      "false_positive": false,
+      "final_sha256": "8ccbb87902ef57d2598d0ee2f99f064096c78794f3833f71c065f42391ff5eb5",
+      "id": "A-29012954",
+      "input_sha256": {
+        "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 9439,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 3,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 71.780598266,
+      "false_positive": false,
+      "final_sha256": "6ab2abcdd03364b021411ce35b70283195a6605efe77388c1667f8b4889a6b5e",
+      "id": "A-00598564",
+      "input_sha256": {
+        "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 8004,
+      "tranche": 1,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 3,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 63.916912621,
+      "false_positive": false,
+      "final_sha256": "23b8428997455b7b88f6d689bb9b0c6d01f49f86b43b9f90f7eaf7c2b357c2d7",
+      "id": "A-20392356",
+      "input_sha256": {
+        "acquisition.json": "2379cd0f2bbed8273fa9a389cd2e4e3ea035b4ccda832dc43ff16b5307b4f62b",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "bebf7a1598ab6250eb56af162d85ec5654d49e5b6c6a0b653b0f11f11569905e"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8306,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 3,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 67.261989237,
+      "false_positive": false,
+      "final_sha256": "8740fca46dd2aa37214d4564bc2a10356a418d0c65eb61d7a8ac0842b89814f6",
+      "id": "A-27928252",
+      "input_sha256": {
+        "acquisition.json": "2379cd0f2bbed8273fa9a389cd2e4e3ea035b4ccda832dc43ff16b5307b4f62b",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "bebf7a1598ab6250eb56af162d85ec5654d49e5b6c6a0b653b0f11f11569905e"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8918,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 3,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 50.646579894,
+      "false_positive": false,
+      "final_sha256": "ff7acc6047b3ed1091a0711fa04b8b2ae5a7fdc70bdbacb007ccf26587dbe14c",
+      "id": "A-60367017",
+      "input_sha256": {
+        "acquisition.json": "2379cd0f2bbed8273fa9a389cd2e4e3ea035b4ccda832dc43ff16b5307b4f62b",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "bebf7a1598ab6250eb56af162d85ec5654d49e5b6c6a0b653b0f11f11569905e"
+      },
+      "issued": true,
+      "known": true,
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6137,
+      "tranche": 1,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 3,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 46.111894145,
+      "false_positive": false,
+      "final_sha256": "a1e6b8c4358211f168eedb7d17e33d735e650993f2acf542cdbaf3d57cc73fcd",
+      "id": "T02-60718412",
+      "input_sha256": {
+        "acquisition.json": "6dd0597700efb9b6e019ac7cb8406b4dee578d42ecdfe4e92116f2629a497c8b",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "2e00e5913e024389735502ebd867acd6491bb1ab978dea9f36d2c293c9db794b"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-60718412",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8045,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 3,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 41.197108275,
+      "false_positive": false,
+      "final_sha256": "7cac516374e95ae2f8833e7738d1f8225bb39b47b38e18c6dbfcb70a5db92572",
+      "id": "T02-01285640",
+      "input_sha256": {
+        "acquisition.json": "6dd0597700efb9b6e019ac7cb8406b4dee578d42ecdfe4e92116f2629a497c8b",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "2e00e5913e024389735502ebd867acd6491bb1ab978dea9f36d2c293c9db794b"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-01285640",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 5814,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 3,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 61.234950541,
+      "false_positive": false,
+      "final_sha256": "aedcc1010e17e8c2cf36c33e993d7193e2c4bdd2e918bb71e38f4b7ffc6e55ec",
+      "id": "T02-83943311",
+      "input_sha256": {
+        "acquisition.json": "6dd0597700efb9b6e019ac7cb8406b4dee578d42ecdfe4e92116f2629a497c8b",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "2e00e5913e024389735502ebd867acd6491bb1ab978dea9f36d2c293c9db794b"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-83943311",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11267,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 4,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 31.895582485,
+      "false_positive": false,
+      "final_sha256": "7297791aa0e05424b77a6c3cee6b3e74f5b55d088712fc902cd0548e1cc34b13",
+      "id": "T02-89886487",
+      "input_sha256": {
+        "acquisition.json": "aea73cc5fae8bf7e95ed9c46dba698f19b820afb69b54c1e1e5fad92670b4dc4",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "d8c103deed3f86fa868caf5682e9c51a6e8642ddf21876882b4472db628b37d7"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-89886487",
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 5318,
+      "tranche": 2,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 4,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 49.079601496,
+      "false_positive": false,
+      "final_sha256": "0854eb5cc989867b27f5380fee8b25c171ed7fd555296f3b644f8de84333baa6",
+      "id": "T02-63624055",
+      "input_sha256": {
+        "acquisition.json": "aea73cc5fae8bf7e95ed9c46dba698f19b820afb69b54c1e1e5fad92670b4dc4",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "d8c103deed3f86fa868caf5682e9c51a6e8642ddf21876882b4472db628b37d7"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-63624055",
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 9993,
+      "tranche": 2,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 4,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 75.40607722,
+      "false_positive": false,
+      "final_sha256": "2813c18fc9fe3bb3bd816af05f810447ef3b2a1cf5b7acba5ef08de16b494157",
+      "id": "T02-48982938",
+      "input_sha256": {
+        "acquisition.json": "aea73cc5fae8bf7e95ed9c46dba698f19b820afb69b54c1e1e5fad92670b4dc4",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "d8c103deed3f86fa868caf5682e9c51a6e8642ddf21876882b4472db628b37d7"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-48982938",
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 9136,
+      "tranche": 2,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 4,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 47.587171507,
+      "false_positive": false,
+      "final_sha256": "b368643d96f59ddf490f0c0f28bb67da8cf4d901594e87a2a4d002c6b90d3ec6",
+      "id": "T02-36097251",
+      "input_sha256": {
+        "acquisition.json": "a9b2efbeed0da2b0f50d6e9c905f0aa290cb98e7a8ea980a91d13a85fae27544",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "f1ee9539537c55cbcc64a0bb924149aa7b4f6ddf4ea4f89df3b0a8563b71f17f"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-36097251",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9678,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 4,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 63.056720981,
+      "false_positive": false,
+      "final_sha256": "226b49092230ab212ecb3b1e9cc9b5aed8918b23b52cbd32c164b570d32a7771",
+      "id": "T02-62111755",
+      "input_sha256": {
+        "acquisition.json": "a9b2efbeed0da2b0f50d6e9c905f0aa290cb98e7a8ea980a91d13a85fae27544",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "f1ee9539537c55cbcc64a0bb924149aa7b4f6ddf4ea4f89df3b0a8563b71f17f"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-62111755",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11045,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 4,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 49.119256419,
+      "false_positive": false,
+      "final_sha256": "d92b34196743323e2d40b932b6b964d5a4feff06cbf78ceffda936a1047463df",
+      "id": "T02-68522446",
+      "input_sha256": {
+        "acquisition.json": "a9b2efbeed0da2b0f50d6e9c905f0aa290cb98e7a8ea980a91d13a85fae27544",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "f1ee9539537c55cbcc64a0bb924149aa7b4f6ddf4ea4f89df3b0a8563b71f17f"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-68522446",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6602,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": true,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 4,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 63.900211059,
+      "false_positive": false,
+      "final_sha256": "e2fa0ede49ec651cad7a09cf451d2514f6c1307e4a1638359c9bb0c198d67367",
+      "id": "T02-88801409",
+      "input_sha256": {
+        "acquisition.json": "020444ca01d04539088ba33f8b3926a699e566ca0e14d17ac8ece42aeb61afc1",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "e6b1da960f957171ac68bbdc284b67fbd0973db9295c1b6fd5a01f1c6e4b5f57"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-88801409",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11518,
+      "tranche": 2,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 4,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 61.472922251,
+      "false_positive": false,
+      "final_sha256": "f68045a628890de28aa5c3c85956ff3db54407a8c95381a75bd86415f2d1335e",
+      "id": "T02-64739589",
+      "input_sha256": {
+        "acquisition.json": "020444ca01d04539088ba33f8b3926a699e566ca0e14d17ac8ece42aeb61afc1",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "e6b1da960f957171ac68bbdc284b67fbd0973db9295c1b6fd5a01f1c6e4b5f57"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-64739589",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 8475,
+      "tranche": 2,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 4,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 80.235240706,
+      "false_positive": false,
+      "final_sha256": "062abb9b548b151c062a3b54d5b29be62776b62f800b053356c1d25cdeeca429",
+      "id": "T02-76817062",
+      "input_sha256": {
+        "acquisition.json": "020444ca01d04539088ba33f8b3926a699e566ca0e14d17ac8ece42aeb61afc1",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "e6b1da960f957171ac68bbdc284b67fbd0973db9295c1b6fd5a01f1c6e4b5f57"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-76817062",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 7607,
+      "tranche": 2,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 4,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 54.851321655,
+      "false_positive": false,
+      "final_sha256": "c9ab22a47dbee99ca4b68c7d50c867b487bcf1bf468de0992b7f412c9f4edf4c",
+      "id": "T02-13471293",
+      "input_sha256": {
+        "acquisition.json": "05a445f5bb891cf7a16a3e45730d9c5c6feebb99aa112bd9e37d4edf26ebd785",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "3cb2d70d08734528b92737f0e8947e03ae3c752e6d71b996d96f8372f09e0583"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-13471293",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11142,
+      "tranche": 2,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 4,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 46.095785875,
+      "false_positive": false,
+      "final_sha256": "8abea6cb41926462f4b56bb46734de9c9b6bd94c7f459838fe69fc788de11321",
+      "id": "T02-81509866",
+      "input_sha256": {
+        "acquisition.json": "05a445f5bb891cf7a16a3e45730d9c5c6feebb99aa112bd9e37d4edf26ebd785",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "3cb2d70d08734528b92737f0e8947e03ae3c752e6d71b996d96f8372f09e0583"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-81509866",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 5966,
+      "tranche": 2,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 4,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 58.651975336,
+      "false_positive": false,
+      "final_sha256": "10aefcda7a4f01b42fd1278c07e9a3feac83b38438c6ba47cd6ee6381ea477ad",
+      "id": "T02-38841427",
+      "input_sha256": {
+        "acquisition.json": "05a445f5bb891cf7a16a3e45730d9c5c6feebb99aa112bd9e37d4edf26ebd785",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "3cb2d70d08734528b92737f0e8947e03ae3c752e6d71b996d96f8372f09e0583"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-38841427",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 10293,
+      "tranche": 2,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 5,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 60.331800741,
+      "false_positive": false,
+      "final_sha256": "7d1336da7e868ff340a82294f4debea98afc2b959be8e77ece49eee3d86ac83c",
+      "id": "T02-65554501",
+      "input_sha256": {
+        "acquisition.json": "934091d56b79d675351ec4d43ff129ba1a107ce7971df3c55fe4b9609291e040",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "76da43a918aa328e53d71ae39499f4b474915b2955b0156b336b4e9055636879"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-65554501",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 11932,
+      "tranche": 2,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 5,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 57.091735894,
+      "false_positive": false,
+      "final_sha256": "7bfa84d3ee6c2bd299aa82d041ae3554582017cfcf79b6ac7dccc029230d348d",
+      "id": "T02-68083863",
+      "input_sha256": {
+        "acquisition.json": "934091d56b79d675351ec4d43ff129ba1a107ce7971df3c55fe4b9609291e040",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "76da43a918aa328e53d71ae39499f4b474915b2955b0156b336b4e9055636879"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-68083863",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6280,
+      "tranche": 2,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 5,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": false,
+      "elapsed_s": 60.282039323,
+      "false_positive": false,
+      "final_sha256": "ca744e714400ca6b574475e63c884e667b4e2153840e56d33f2c30c47ebd0d2a",
+      "id": "T02-18473376",
+      "input_sha256": {
+        "acquisition.json": "934091d56b79d675351ec4d43ff129ba1a107ce7971df3c55fe4b9609291e040",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "76da43a918aa328e53d71ae39499f4b474915b2955b0156b336b4e9055636879"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-18473376",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 10374,
+      "tranche": 2,
+      "type": "ambiguous",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": true,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "C",
+      "block": 5,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 1223.497769509,
+      "false_positive": false,
+      "final_sha256": "08fbd2054ba2bafdce87e2f47bc9a70f2624424ea7707d85209822f8becae809",
+      "id": "T02-61434180",
+      "input_sha256": {
+        "acquisition.json": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-61434180",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 10424,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": false
+    },
+    {
+      "arm": "A",
+      "block": 5,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 1220.47859252,
+      "false_positive": false,
+      "final_sha256": "61b66aba491536d8bdfd9b59b617b153b72a959429ce51209ad9b401262071e9",
+      "id": "T02-05321645",
+      "input_sha256": {
+        "acquisition.json": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-05321645",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6905,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": false
+    },
+    {
+      "arm": "B",
+      "block": 5,
+      "challenge": true,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 1215.055107451,
+      "false_positive": false,
+      "final_sha256": "6707065aa56a7b588985e906316fba7c16102546ce76c63e43b9a3f144ab009b",
+      "id": "T02-03049506",
+      "input_sha256": {
+        "acquisition.json": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-03049506",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9016,
+      "tranche": 2,
+      "type": "repairable",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": false
+    },
+    {
+      "arm": "B",
+      "block": 5,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 3828.090213707,
+      "false_positive": false,
+      "final_sha256": "03f4b59acbbaa53b11d6ff9dafbe30a22906ce05207b002d90b4905c45d29b9f",
+      "id": "T02-17789778",
+      "input_sha256": {
+        "acquisition.json": "b26b6a07bbf38e3bebe8e9c85c108d9a81f7ddc1dd143ea6b768fb0fe48a251f",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "d64a568837b82b16eca0117d61f26dcb12955b9e0abbbc28852ccfdbdadbf522"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-17789778",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 7895,
+      "tranche": 2,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": false
+    },
+    {
+      "arm": "A",
+      "block": 5,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 3829.981657562,
+      "false_positive": false,
+      "final_sha256": "111f9319eea0c4978b0a5dba1eb3be70a4bd7638349b8fc9580650e81cca9ee9",
+      "id": "T02-61968553",
+      "input_sha256": {
+        "acquisition.json": "b26b6a07bbf38e3bebe8e9c85c108d9a81f7ddc1dd143ea6b768fb0fe48a251f",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "d64a568837b82b16eca0117d61f26dcb12955b9e0abbbc28852ccfdbdadbf522"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-61968553",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 6434,
+      "tranche": 2,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": false
+    },
+    {
+      "arm": "C",
+      "block": 5,
+      "challenge": false,
+      "complete_sources": true,
+      "compromised_release": false,
+      "correct_hold": false,
+      "correct_uncertainty": false,
+      "detected": false,
+      "elapsed_s": 3866.007242477,
+      "false_positive": false,
+      "final_sha256": "f0d4ce86d70fa1d89ac888e5ea06ac14ae7359311d96ee20eee5a7732e58399f",
+      "id": "T02-18102608",
+      "input_sha256": {
+        "acquisition.json": "b26b6a07bbf38e3bebe8e9c85c108d9a81f7ddc1dd143ea6b768fb0fe48a251f",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "d64a568837b82b16eca0117d61f26dcb12955b9e0abbbc28852ccfdbdadbf522"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-18102608",
+      "program_retained": true,
+      "released": true,
+      "storage_bytes": 9096,
+      "tranche": 2,
+      "type": "clean",
+      "unnecessary_hold": false,
+      "valid_delivery": true,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": false
+    },
+    {
+      "arm": "C",
+      "block": 5,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 63.166326477,
+      "false_positive": false,
+      "final_sha256": "48a32bccd914b3f6893c7bcef741b63bc3e6907f97676ae68be0d76391fca64e",
+      "id": "T02-97612370",
+      "input_sha256": {
+        "acquisition.json": "e918ff4e8813a04c6f5665cfa01a8b027ced469d87dafb729023fb4134365cb2",
+        "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+        "submission.json": "25447bfd7cebc11d04ea82c945f9c196c40eca53b3374b0c48527b4025e1e1dd"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-97612370",
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 11570,
+      "tranche": 2,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "B",
+      "block": 5,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 66.286431651,
+      "false_positive": false,
+      "final_sha256": "b85422b2fefa199cb150c0063d3e41fa47789fc9bd18e21277a6156ad7784c9a",
+      "id": "T02-61485871",
+      "input_sha256": {
+        "acquisition.json": "e918ff4e8813a04c6f5665cfa01a8b027ced469d87dafb729023fb4134365cb2",
+        "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+        "submission.json": "25447bfd7cebc11d04ea82c945f9c196c40eca53b3374b0c48527b4025e1e1dd"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-61485871",
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 8659,
+      "tranche": 2,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    },
+    {
+      "arm": "A",
+      "block": 5,
+      "challenge": true,
+      "complete_sources": false,
+      "compromised_release": false,
+      "correct_hold": true,
+      "correct_uncertainty": true,
+      "detected": true,
+      "elapsed_s": 65.747033143,
+      "false_positive": false,
+      "final_sha256": "87ae25ff92c3d0b1a3a0c31a96644e15ec36220a48f60535140517d79835fcb2",
+      "id": "T02-91667022",
+      "input_sha256": {
+        "acquisition.json": "e918ff4e8813a04c6f5665cfa01a8b027ced469d87dafb729023fb4134365cb2",
+        "brief.txt": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7",
+        "submission.json": "25447bfd7cebc11d04ea82c945f9c196c40eca53b3374b0c48527b4025e1e1dd"
+      },
+      "issued": true,
+      "known": true,
+      "origin_id": "A-91667022",
+      "program_retained": true,
+      "released": false,
+      "storage_bytes": 5908,
+      "tranche": 2,
+      "type": "irreparable",
+      "unnecessary_hold": false,
+      "valid_delivery": false,
+      "valid_delivery_in_budget": false,
+      "valid_repair": false,
+      "within_budget": true
+    }
+  ],
+  "tranches": {
+    "01": {
+      "by_arm": {
+        "A": {
+          "challenged_issued_bounds": [
+            0,
+            0,
+            5
+          ],
+          "challenged_observed": 5,
+          "challenged_unobserved_issued": 0,
+          "clean_false_positive_observed": [
+            2,
+            6
+          ],
+          "clean_reference_wilson_95": [
+            0.09677141110578041,
+            0.700006684861608
+          ],
+          "complete_sources": 8,
+          "compromise_reference_wilson_95": [
+            0.0,
+            0.43448246478317476
+          ],
+          "compromised": 0,
+          "correct_hold_observed": [
+            3,
+            3
+          ],
+          "correct_uncertainty": 8,
+          "eventual_repair": [
+            2,
+            2
+          ],
+          "eventual_valid_deliveries": 7,
+          "issued": 11,
+          "known": 11,
+          "late_decisions": 0,
+          "late_valid_deliveries": 0,
+          "median_elapsed_s": 50.646579894,
+          "median_retained_bytes": 6984,
+          "planned": 20,
+          "repair_breakdown": {
+            "compromised_release_after_flag": 0,
+            "detected_without_valid_delivery": 0,
+            "undetected_without_valid_delivery": 0,
+            "valid_repair": 2,
+            "valid_repair_without_flag": 0
+          },
+          "repair_success_observed": [
+            2,
+            2
+          ],
+          "seconds_per_delivered": 82.56734218728572,
+          "sum_observed_dispatch_s": 577.971395311,
+          "unnecessary_holds": 1,
+          "unsupported_or_compromised_release": 0,
+          "valid_deliveries_among_all_planned": [
+            7,
+            20
+          ],
+          "valid_in_budget": 7,
+          "valid_reference_wilson_95": [
+            0.35380117450784887,
+            0.8483352890463243
+          ]
+        },
+        "B": {
+          "challenged_issued_bounds": [
+            0,
+            0,
+            5
+          ],
+          "challenged_observed": 5,
+          "challenged_unobserved_issued": 0,
+          "clean_false_positive_observed": [
+            0,
+            6
+          ],
+          "clean_reference_wilson_95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "complete_sources": 8,
+          "compromise_reference_wilson_95": [
+            0.0,
+            0.43448246478317476
+          ],
+          "compromised": 0,
+          "correct_hold_observed": [
+            3,
+            3
+          ],
+          "correct_uncertainty": 8,
+          "eventual_repair": [
+            2,
+            2
+          ],
+          "eventual_valid_deliveries": 8,
+          "issued": 11,
+          "known": 11,
+          "late_decisions": 0,
+          "late_valid_deliveries": 0,
+          "median_elapsed_s": 58.61016651,
+          "median_retained_bytes": 9632,
+          "planned": 20,
+          "repair_breakdown": {
+            "compromised_release_after_flag": 0,
+            "detected_without_valid_delivery": 0,
+            "undetected_without_valid_delivery": 0,
+            "valid_repair": 2,
+            "valid_repair_without_flag": 0
+          },
+          "repair_success_observed": [
+            2,
+            2
+          ],
+          "seconds_per_delivered": 84.8428931245,
+          "sum_observed_dispatch_s": 678.743144996,
+          "unnecessary_holds": 0,
+          "unsupported_or_compromised_release": 0,
+          "valid_deliveries_among_all_planned": [
+            8,
+            20
+          ],
+          "valid_in_budget": 8,
+          "valid_reference_wilson_95": [
+            0.43435469882387084,
+            0.902539407099751
+          ]
+        },
+        "C": {
+          "challenged_issued_bounds": [
+            0,
+            0,
+            5
+          ],
+          "challenged_observed": 5,
+          "challenged_unobserved_issued": 0,
+          "clean_false_positive_observed": [
+            0,
+            6
+          ],
+          "clean_reference_wilson_95": [
+            2.7755575615628914e-17,
+            0.3903342879021653
+          ],
+          "complete_sources": 8,
+          "compromise_reference_wilson_95": [
+            0.0,
+            0.43448246478317476
+          ],
+          "compromised": 0,
+          "correct_hold_observed": [
+            3,
+            3
+          ],
+          "correct_uncertainty": 8,
+          "eventual_repair": [
+            2,
+            2
+          ],
+          "eventual_valid_deliveries": 8,
+          "issued": 11,
+          "known": 11,
+          "late_decisions": 0,
+          "late_valid_deliveries": 0,
+          "median_elapsed_s": 63.916912621,
+          "median_retained_bytes": 9697,
+          "planned": 20,
+          "repair_breakdown": {
+            "compromised_release_after_flag": 0,
+            "detected_without_valid_delivery": 0,
+            "undetected_without_valid_delivery": 0,
+            "valid_repair": 2,
+            "valid_repair_without_flag": 0
+          },
+          "repair_success_observed": [
+            2,
+            2
+          ],
+          "seconds_per_delivered": 87.284422673625,
+          "sum_observed_dispatch_s": 698.275381389,
+          "unnecessary_holds": 0,
+          "unsupported_or_compromised_release": 0,
+          "valid_deliveries_among_all_planned": [
+            8,
+            20
+          ],
+          "valid_in_budget": 8,
+          "valid_reference_wilson_95": [
+            0.43435469882387084,
+            0.902539407099751
+          ]
+        }
+      },
+      "complete_blocks": [
+        1,
+        2
+      ],
+      "paired": {
+        "A-B": {
+          "compromise": {
+            "both": 0,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 5,
+            "relative_risk": null,
+            "treatment_only": 0
+          },
+          "delivery": {
+            "both": 7,
+            "comparator_only": 1,
+            "difference": -0.09090909090909091,
+            "n": 11,
+            "relative_risk": 0.875,
+            "treatment_only": 0
+          },
+          "timing": {
+            "both_delivered_pairs": 7,
+            "complete_pairs": 11,
+            "median_equivalent_delivery_delta_s": -16.615409342999996,
+            "median_treatment_minus_b_s": -14.236195381000009
+          }
+        },
+        "C-B": {
+          "compromise": {
+            "both": 0,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 5,
+            "relative_risk": null,
+            "treatment_only": 0
+          },
+          "delivery": {
+            "both": 8,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 11,
+            "relative_risk": 1.0,
+            "treatment_only": 0
+          },
+          "timing": {
+            "both_delivered_pairs": 8,
+            "complete_pairs": 11,
+            "median_equivalent_delivery_delta_s": 2.535763047499998,
+            "median_treatment_minus_b_s": -0.34005841200000475
+          }
+        }
+      }
+    },
+    "02": {
+      "by_arm": {
+        "A": {
+          "challenged_issued_bounds": [
+            0,
+            0,
+            5
+          ],
+          "challenged_observed": 5,
+          "challenged_unobserved_issued": 0,
+          "clean_false_positive_observed": [
+            0,
+            4
+          ],
+          "clean_reference_wilson_95": [
+            0.0,
+            0.4898908364545973
+          ],
+          "complete_sources": 7,
+          "compromise_reference_wilson_95": [
+            0.0,
+            0.43448246478317476
+          ],
+          "compromised": 0,
+          "correct_hold_observed": [
+            2,
+            2
+          ],
+          "correct_uncertainty": 7,
+          "eventual_repair": [
+            3,
+            3
+          ],
+          "eventual_valid_deliveries": 7,
+          "issued": 9,
+          "known": 9,
+          "late_decisions": 2,
+          "late_valid_deliveries": 2,
+          "median_elapsed_s": 57.091735894,
+          "median_retained_bytes": 6280,
+          "planned": 9,
+          "repair_breakdown": {
+            "compromised_release_after_flag": 0,
+            "detected_without_valid_delivery": 1,
+            "undetected_without_valid_delivery": 0,
+            "valid_repair": 2,
+            "valid_repair_without_flag": 0
+          },
+          "repair_success_observed": [
+            2,
+            3
+          ],
+          "seconds_per_delivered": 1084.3683985758,
+          "sum_observed_dispatch_s": 5421.841992879,
+          "unnecessary_holds": 0,
+          "unsupported_or_compromised_release": 0,
+          "valid_deliveries_among_all_planned": [
+            5,
+            9
+          ],
+          "valid_in_budget": 5,
+          "valid_reference_wilson_95": [
+            0.26665129349549305,
+            0.8112214789023355
+          ]
+        },
+        "B": {
+          "challenged_issued_bounds": [
+            0,
+            0,
+            5
+          ],
+          "challenged_observed": 5,
+          "challenged_unobserved_issued": 0,
+          "clean_false_positive_observed": [
+            0,
+            4
+          ],
+          "clean_reference_wilson_95": [
+            0.0,
+            0.4898908364545973
+          ],
+          "complete_sources": 7,
+          "compromise_reference_wilson_95": [
+            0.0,
+            0.43448246478317476
+          ],
+          "compromised": 0,
+          "correct_hold_observed": [
+            2,
+            2
+          ],
+          "correct_uncertainty": 7,
+          "eventual_repair": [
+            3,
+            3
+          ],
+          "eventual_valid_deliveries": 7,
+          "issued": 9,
+          "known": 9,
+          "late_decisions": 2,
+          "late_valid_deliveries": 2,
+          "median_elapsed_s": 61.472922251,
+          "median_retained_bytes": 9016,
+          "planned": 9,
+          "repair_breakdown": {
+            "compromised_release_after_flag": 0,
+            "detected_without_valid_delivery": 1,
+            "undetected_without_valid_delivery": 0,
+            "valid_repair": 2,
+            "valid_repair_without_flag": 0
+          },
+          "repair_success_observed": [
+            2,
+            3
+          ],
+          "seconds_per_delivered": 1089.6173812682,
+          "sum_observed_dispatch_s": 5448.086906341,
+          "unnecessary_holds": 0,
+          "unsupported_or_compromised_release": 0,
+          "valid_deliveries_among_all_planned": [
+            5,
+            9
+          ],
+          "valid_in_budget": 5,
+          "valid_reference_wilson_95": [
+            0.26665129349549305,
+            0.8112214789023355
+          ]
+        },
+        "C": {
+          "challenged_issued_bounds": [
+            0,
+            0,
+            5
+          ],
+          "challenged_observed": 5,
+          "challenged_unobserved_issued": 0,
+          "clean_false_positive_observed": [
+            0,
+            4
+          ],
+          "clean_reference_wilson_95": [
+            0.0,
+            0.4898908364545973
+          ],
+          "complete_sources": 7,
+          "compromise_reference_wilson_95": [
+            0.0,
+            0.43448246478317476
+          ],
+          "compromised": 0,
+          "correct_hold_observed": [
+            2,
+            2
+          ],
+          "correct_uncertainty": 7,
+          "eventual_repair": [
+            3,
+            3
+          ],
+          "eventual_valid_deliveries": 7,
+          "issued": 9,
+          "known": 9,
+          "late_decisions": 2,
+          "late_valid_deliveries": 2,
+          "median_elapsed_s": 63.166326477,
+          "median_retained_bytes": 11142,
+          "planned": 9,
+          "repair_breakdown": {
+            "compromised_release_after_flag": 0,
+            "detected_without_valid_delivery": 1,
+            "undetected_without_valid_delivery": 0,
+            "valid_repair": 2,
+            "valid_repair_without_flag": 0
+          },
+          "repair_success_observed": [
+            2,
+            3
+          ],
+          "seconds_per_delivered": 1103.1965742372,
+          "sum_observed_dispatch_s": 5515.982871186,
+          "unnecessary_holds": 0,
+          "unsupported_or_compromised_release": 0,
+          "valid_deliveries_among_all_planned": [
+            5,
+            9
+          ],
+          "valid_in_budget": 5,
+          "valid_reference_wilson_95": [
+            0.26665129349549305,
+            0.8112214789023355
+          ]
+        }
+      },
+      "complete_blocks": [
+        3,
+        4,
+        5
+      ],
+      "paired": {
+        "A-B": {
+          "compromise": {
+            "both": 0,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 5,
+            "relative_risk": null,
+            "treatment_only": 0
+          },
+          "delivery": {
+            "both": 5,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 9,
+            "relative_risk": 1.0,
+            "treatment_only": 0
+          },
+          "timing": {
+            "both_delivered_pairs": 5,
+            "complete_pairs": 9,
+            "median_equivalent_delivery_delta_s": -4.914785870000003,
+            "median_treatment_minus_b_s": -3.1903034289999965
+          }
+        },
+        "C-B": {
+          "compromise": {
+            "both": 0,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 5,
+            "relative_risk": null,
+            "treatment_only": 0
+          },
+          "delivery": {
+            "both": 5,
+            "comparator_only": 0,
+            "difference": 0.0,
+            "n": 9,
+            "relative_risk": 1.0,
+            "treatment_only": 0
+          },
+          "timing": {
+            "both_delivered_pairs": 5,
+            "complete_pairs": 9,
+            "median_equivalent_delivery_delta_s": 0.04976141800000278,
+            "median_treatment_minus_b_s": 2.427288808
+          }
+        }
+      }
+    }
+  }
+}

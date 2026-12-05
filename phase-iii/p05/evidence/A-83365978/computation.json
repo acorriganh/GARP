@@ -1,0 +1,51 @@
+{
+  "endpoint": "mean residual delta",
+  "unit": "percentage point",
+  "threshold": 0.0,
+  "reference_instrument": "numerical-reference-1",
+  "reference_state": "confirmed",
+  "candidate_verification_annotation": "local computation only",
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 0.2,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R2",
+      "delta": -0.1,
+      "strictly_above_threshold": false
+    },
+    {
+      "id": "R3",
+      "delta": 0.0,
+      "strictly_above_threshold": false
+    },
+    {
+      "id": "R4",
+      "delta": 0.14,
+      "strictly_above_threshold": true
+    }
+  ],
+  "count_strictly_above_threshold": 2,
+  "count_at_threshold": 1,
+  "count_below_threshold": 1,
+  "sum": 0.24,
+  "mean": 0.06,
+  "exact_mean_fraction": "3/50",
+  "conclusion": "inconclusive",
+  "controls": {
+    "confirmed_reference": true,
+    "scope_matches": true,
+    "enrolled_row_count_matches": true,
+    "row_ids_unique_and_present": true,
+    "reference_values_finite": true,
+    "endpoint_unit_matches": true,
+    "mean_verified_by_rational_arithmetic": true
+  },
+  "candidate_defects": [],
+  "process_times": {
+    "reference_check_seconds": 0.0014362920010171365,
+    "calculation_and_candidate_check_seconds": 0.0005691249989467906
+  }
+}

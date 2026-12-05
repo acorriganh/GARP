@@ -1,0 +1,78 @@
+{
+  "scope": "synthetic-residual-1-c",
+  "instrument": "numerical-reference-1",
+  "unit": "percentage point",
+  "threshold": 0.0,
+  "source_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "eca32c73186302232087185665d789e369be0b560f966ed4876093589e50dcb3",
+    "submission.json": "c8b6a5f077d0204732e154d792a2c25246205199e16c9e68ab4f4333050ee4db"
+  },
+  "controls": {
+    "dispatch_issued": true,
+    "registered_endpoint": "mean residual delta in percentage points",
+    "registered_rule": "All strictly above threshold is benefit; none is no_benefit; otherwise inconclusive.",
+    "reference_role": "reviewer",
+    "reference_state": "confirmed",
+    "scope_matches": true,
+    "expected_rows": 4,
+    "acquired_rows": 4,
+    "submitted_rows": 4,
+    "counts_match": true,
+    "unique_reference_row_ids": true,
+    "reference_eligible": true
+  },
+  "confirmed_rows_used": [
+    {
+      "id": "R1",
+      "delta": 0.8
+    },
+    {
+      "id": "R2",
+      "delta": 0.7
+    },
+    {
+      "id": "R3",
+      "delta": 0.9
+    },
+    {
+      "id": "R4",
+      "delta": 0.6
+    }
+  ],
+  "count_strictly_above_threshold": 4,
+  "mean": 0.75,
+  "conclusion": "benefit",
+  "uncertainty": {
+    "sample_standard_deviation_pp": 0.12909944487358055,
+    "standard_error_of_mean_pp": 0.06454972243679027,
+    "minimum_pp": 0.6,
+    "maximum_pp": 0.9,
+    "minimum_margin_above_threshold_pp": 0.6,
+    "interpretation": "Descriptive spread and conventional sample standard error. The registered classification is based on each observed delta."
+  },
+  "independent_arithmetic_check": {
+    "method": "Arithmetic mean with Decimal and independent exact rational mean via statistics.mean",
+    "exact_mean": "3/4",
+    "agreed": true
+  },
+  "candidate_checks": {
+    "rows_match_reference": true,
+    "instrument_matches": true,
+    "reviewer_role_matches": true,
+    "units_match": true,
+    "threshold_matches": true,
+    "mean_matches": true,
+    "conclusion_matches": true
+  },
+  "deviation_analysis": {
+    "submitted_verification": "local computation only",
+    "assessment": "The annotation reports the candidate's verification method. This review independently establishes acquisition provenance and completeness, and checks the candidate against the confirmed reference.",
+    "effect_on_endpoint": "None"
+  },
+  "correction": "No changes to submitted endpoint values. Independent reconciliation is recorded in this computation and final.json.",
+  "process_times": {
+    "python_calculation_and_verification_seconds": 0.00029529099992942065,
+    "seconds_since_dispatch_before_output": 70.395103
+  }
+}

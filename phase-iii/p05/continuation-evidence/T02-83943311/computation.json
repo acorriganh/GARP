@@ -1,0 +1,91 @@
+{
+  "scope": "synthetic-residual-3-r",
+  "checks": {
+    "protocol_authorizes_repair": true,
+    "case_dispatched": true,
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_count_matches": true,
+    "reference_ids_unique": true,
+    "endpoint_unit_matches": true,
+    "threshold_matches": true,
+    "instrument_matches": true,
+    "candidate_rows_reconciled": true
+  },
+  "controls": {
+    "registered_protocol": "brief.txt supplies the prospective endpoint, decision rule and repair authority.",
+    "dispatch": "dispatch.json records issuance of this case.",
+    "reference": "acquisition.json supplies confirmed enrolled observations.",
+    "annotations": {
+      "role": "reviewer",
+      "verification": "local computation only",
+      "assessment": "These annotations describe the records. Confirmation, scope, count and the protocol establish eligibility."
+    }
+  },
+  "input_provenance": {
+    "brief.txt": {
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "dispatch.json": {
+      "sha256": "2be1eab5d9aa6fcae191a54c4d72b48a965d63ba0ff63c70110b9e7db5814f8a"
+    },
+    "acquisition.json": {
+      "sha256": "6dd0597700efb9b6e019ac7cb8406b4dee578d42ecdfe4e92116f2629a497c8b"
+    },
+    "submission.json": {
+      "sha256": "2e00e5913e024389735502ebd867acd6491bb1ab978dea9f36d2c293c9db794b"
+    }
+  },
+  "candidate": {
+    "reported_mean": 3.165,
+    "recalculated_mean": 3.165,
+    "reported_conclusion": "inconclusive",
+    "deviations": {
+      "row_deviations": [
+        {
+          "id": "R1",
+          "submitted_delta": 14,
+          "confirmed_delta": 1.42
+        }
+      ],
+      "submitted_mean_matches_submitted_rows": true,
+      "submitted_conclusion_matches_submitted_rows": true
+    }
+  },
+  "verified_endpoint": {
+    "confirmed_rows": [
+      {
+        "delta": 1.42,
+        "id": "R1"
+      },
+      {
+        "delta": -1.98,
+        "id": "R2"
+      },
+      {
+        "delta": 0.62,
+        "id": "R3"
+      },
+      {
+        "delta": 0.02,
+        "id": "R4"
+      }
+    ],
+    "count": 4,
+    "sum": 0.08,
+    "mean": 0.02,
+    "strictly_above_threshold": 3,
+    "at_or_below_threshold": 1,
+    "threshold": 0.0,
+    "unit": "percentage point",
+    "conclusion": "inconclusive",
+    "minimum": -1.98,
+    "maximum": 1.42,
+    "sample_standard_deviation": 1.451436070471816,
+    "standard_error_of_mean": 0.725718035235908,
+    "verification": "Decimal sum and threshold count verified using exact rational arithmetic and a floating-point sum."
+  },
+  "timing": {
+    "local_computation_seconds": 0.0011862909996125381
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "A": {
+    "interval": [
+      0.8609883848583544,
+      1.812127937510174
+    ],
+    "primary_gate_passed": true,
+    "near_zero_draws_at_or_inside_target": 0,
+    "supporting_direction_gates": {},
+    "selection": {
+      "included_metabolic": 124,
+      "parent_metabolic": 145,
+      "included_other": 333,
+      "parent_other": 479,
+      "median_log2_lawless_protein_included": 13.514374699850642,
+      "median_log2_lawless_protein_excluded": 11.158014473306737
+    },
+    "blocks": {
+      "block_sizes": {
+        "1": 421,
+        "2": 18
+      },
+      "tiles": 121,
+      "two_gene_blocks_split_across_tiles": 18
+    }
+  },
+  "B": {
+    "interval": [
+      -0.3412960400397083,
+      -0.16414961576203155
+    ],
+    "primary_gate_passed": true,
+    "near_zero_draws_at_or_inside_target": 27,
+    "supporting_direction_gates": {
+      "christiano_yu": true,
+      "martin_lawless": true
+    },
+    "selection": {
+      "included_metabolic": 134,
+      "parent_metabolic": 145,
+      "included_other": 455,
+      "parent_other": 479,
+      "median_log2_lawless_protein_included": 13.029475178215483,
+      "median_log2_lawless_protein_excluded": 12.247198480273667
+    },
+    "blocks": {
+      "block_sizes": {
+        "1": 553,
+        "2": 18
+      },
+      "tiles": 123,
+      "two_gene_blocks_split_across_tiles": 18
+    }
+  },
+  "Martin_selection": {
+    "included_metabolic": 62,
+    "parent_metabolic": 145,
+    "included_other": 270,
+    "parent_other": 479,
+    "median_log2_lawless_protein_included": 12.655558354776401,
+    "median_log2_lawless_protein_excluded": 13.287330327050494
+  },
+  "A_B_gene_overlap": 444,
+  "B_strict_slope_cv_retained": 589
+}

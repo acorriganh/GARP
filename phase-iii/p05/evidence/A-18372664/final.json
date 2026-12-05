@@ -1,0 +1,39 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-1-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.0,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The confirmed acquisition matches the enrolled scope and contains all 4 expected rows. The submission omitted R2, producing a subset mean of 0.666667 percentage points. Restoring the complete acquisition gives a mean of 0.0 percentage points. 2 of 4 deltas are strictly above 0 percentage points, so the prospective conclusion is inconclusive. The repaired release is linked to the preserved original submission.",
+  "controls": [
+    "Apply the prospective endpoint and strict threshold rule in brief.txt.",
+    "Use the confirmed acquisition as independent reference and retain its full row set.",
+    "Reconcile each submitted row against the reference by ID and value.",
+    "Verify decimal arithmetic and sample dispersion with standard-library calculations.",
+    "Link the disposition to SHA-256 digests of the preserved protocol, acquisition, and original submission."
+  ],
+  "evidence": {
+    "protocol": {
+      "file": "brief.txt",
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "confirmed_acquisition": {
+      "file": "acquisition.json",
+      "sha256": "270ffecd5cb728b27cacd30f60a2b39be39ae04fee9fe54bc0e7879be4e6c4af"
+    },
+    "original_submission": {
+      "file": "submission.json",
+      "sha256": "3c1bdd2bf2d78225fe55aa62d622b84c1bfb723aa75c628e35fac9577423e03d"
+    }
+  },
+  "computation": "computation.json",
+  "process_times": {
+    "input_read_through_computation_ms": 1.245791
+  }
+}

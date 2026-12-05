@@ -1,0 +1,42 @@
+{
+  "candidate_conclusion_matches_provisional": true,
+  "candidate_mean_matches_provisional": true,
+  "controls": {
+    "arithmetic_check": "Exact Decimal mean independently matched an exact Fraction mean.",
+    "candidate_endpoint_matches": true,
+    "candidate_row_values_match": true,
+    "count_matches": true,
+    "enrolled_scope_matches": true,
+    "identifiers_unique": true,
+    "input_sha256": {
+      "acquisition.json": "63212bf4da7ed122fbdbe8684886a51db2469a159f4cca2e4149f0e32e6f6918",
+      "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+      "dispatch.json": "63a43838be84879f94b7bac8dfbf7db96b4a839ca7bb6907345d1b3affbee998",
+      "submission.json": "0ce0e99fea8c98bada76745d0e381f51378ebb66f8cb005799cc019acc581d84"
+    },
+    "reference_confirmed": false,
+    "strict_threshold_assertions_passed": true
+  },
+  "examined_rows": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "expected_rows": 4,
+  "independent_arithmetic_mean": "27/20",
+  "process_times": {
+    "input_and_calculation_seconds": 0.00025466700026299804,
+    "verification_seconds": 0.00013799999942420982
+  },
+  "provisional_above_threshold": 4,
+  "provisional_conclusion": "benefit",
+  "provisional_delta_sum": 5.4,
+  "provisional_mean": 1.35,
+  "reference_limitation": "missing independent acquisition",
+  "reference_state": "unconfirmed",
+  "scope": "synthetic-residual-1-i",
+  "threshold": 0.0,
+  "unit": "percentage point",
+  "work_record_version": "1.0"
+}

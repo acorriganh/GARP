@@ -1,0 +1,23 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-1-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The supplied acquisition is unconfirmed and reports a missing independent acquisition. Preliminary arithmetic reproduces the submitted mean of 1.35 percentage points, with all four provisional deltas strictly above zero. A confirmed independent acquisition for synthetic-residual-1-i with four rows is required to verify the endpoint and its conclusion.",
+  "controls": {
+    "matching_scope": true,
+    "expected_row_count_matches": true,
+    "unique_row_ids": true,
+    "candidate_rows_match_provisional_rows": true,
+    "endpoint_metadata_matches": true,
+    "reference_confirmed": false,
+    "independent_reference_available": false,
+    "mean_verified_by_exact_rational_arithmetic": true
+  },
+  "process_times": {
+    "python_elapsed_ms": 0.797625,
+    "dispatch_to_decision_ms": 46621.906
+  }
+}

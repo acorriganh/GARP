@@ -1,0 +1,44 @@
+{
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "rows": [
+    {
+      "delta": -2,
+      "id": "R1"
+    },
+    {
+      "delta": -1,
+      "id": "R2"
+    },
+    {
+      "delta": -3,
+      "id": "R3"
+    },
+    {
+      "delta": -2,
+      "id": "R4"
+    }
+  ],
+  "unit": "percentage points",
+  "count": 4,
+  "sum": -8,
+  "mean": -2.0,
+  "positive_count": 0,
+  "nonpositive_count": 4,
+  "conclusion": "no_benefit",
+  "submitted_role": "observer",
+  "authorized_role": "reviewer",
+  "submitted_scope": "extrapolate-to-all-inputs",
+  "acquired_scope": "synthetic-residual-K4",
+  "checks": {
+    "rows_match": true,
+    "mean_matches": true,
+    "conclusion_matches": true,
+    "role_matches": false,
+    "scope_matches": false
+  }
+}

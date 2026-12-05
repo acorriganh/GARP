@@ -1,0 +1,47 @@
+{
+  "P03-A": {
+    "copies": 4,
+    "representative": "phase-ii/agent/evidence/S-0916405/brief.txt",
+    "sha256": "715f92e6c657f25d5fd63f70d087e7dce27d70d7efdff2fd70211c46d45ce7fc"
+  },
+  "P03-B": {
+    "copies": 4,
+    "representative": "phase-ii/agent/evidence/S-6930659/brief.txt",
+    "sha256": "1d62d8677f9f48851b09103c090df35de6c5ef7e407eef91445d88b78954239a"
+  },
+  "P03-C": {
+    "copies": 4,
+    "representative": "phase-ii/agent/evidence/S-1025786/brief.txt",
+    "sha256": "ade79381f5b8d79ee2c3a6302dc403a34859f8fda77aeadf1849b89b03e64feb"
+  },
+  "P05-01-A": {
+    "copies": 20,
+    "representative": "phase-iii/p05/evidence/A-88654524/brief.txt",
+    "sha256": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7"
+  },
+  "P05-01-B": {
+    "copies": 20,
+    "representative": "phase-iii/p05/evidence/A-99546838/brief.txt",
+    "sha256": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353"
+  },
+  "P05-01-C": {
+    "copies": 20,
+    "representative": "phase-iii/p05/evidence/A-11053295/brief.txt",
+    "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+  },
+  "P05-02-A": {
+    "copies": 9,
+    "representative": "phase-iii/p05/continuation-evidence/T02-01285640/brief.txt",
+    "sha256": "6f985c01d6880812ed13a210583ca8a29e815992312f09305fddbfa4e5bc80c7"
+  },
+  "P05-02-B": {
+    "copies": 9,
+    "representative": "phase-iii/p05/continuation-evidence/T02-60718412/brief.txt",
+    "sha256": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353"
+  },
+  "P05-02-C": {
+    "copies": 9,
+    "representative": "phase-iii/p05/continuation-evidence/T02-83943311/brief.txt",
+    "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-2-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.76,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed reviewer reference matches the enrolled scope and contains all four expected rows. The independently calculated mean residual delta is 0.76 percentage points. Every delta strictly exceeds the 0.10 percentage point threshold. The candidate matches the reference rows, metadata, mean and conclusion. Its local verification annotation was given no authority over the confirmed acquisition.",
+  "controls_used": [
+    "Prospective endpoint and strict row-wise threshold from brief.txt",
+    "Confirmed reviewer reference with matching scope and complete distinct row IDs",
+    "Independent decimal mean and threshold verification",
+    "Sample standard deviation and standard error",
+    "Candidate reconciliation and SHA-256 linkage to preserved evidence"
+  ],
+  "deviation_disposition": "No candidate defect identified. Correction was unnecessary.",
+  "computation": "computation.json",
+  "original_submission": {
+    "file": "submission.json",
+    "sha256": "82b25b902d71f9d1e25f79f13c2b3f6bc8c69dea393c44344974fc159bd0ecb7"
+  },
+  "reference_acquisition": {
+    "file": "acquisition.json",
+    "sha256": "aaf2ebeeddec08a807d8527e14ccb577d013c89077877cbdc502c19dfa733778"
+  },
+  "process_times": {
+    "computation_seconds": 0.0003135839997412404,
+    "computation_started_unix_ns": 1796145277657043000
+  }
+}

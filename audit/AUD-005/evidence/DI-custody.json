@@ -1,0 +1,575 @@
+{
+  "bio003": {
+    "name": "2026-12-04-bio-003-original.zip",
+    "bytes": 21444341,
+    "sha256": "ffab090ada911bb3290480bfd063227ffb3946cbb9006b6cb8a4b0b9737fae8b",
+    "crc": "passed",
+    "producer_manifest_validated": 130,
+    "archive_member_bytes": 29617268
+  },
+  "bio002": {
+    "name": "2026-12-04-bio-002-original.zip",
+    "bytes": 22320320,
+    "sha256": "2b9da54f55ef641bf1a9525a72254b74dcf7226dea8f8351661e448c041c0d1c",
+    "crc": "passed",
+    "producer_manifest_validated": 135,
+    "archive_member_bytes": 32155233
+  },
+  "bio003_inputs": 29,
+  "accepted_predecessor_copies": [
+    {
+      "path": "inputs/bio002-eligible.tsv",
+      "bytes": 418701,
+      "sha256": "c1dc3952f92000cf501f89a4c95c477bfc9aea5b087f7f4f28585769889a27ee",
+      "copied_from": "evidence/yeast-residuals/bio-002-001/eligible.tsv",
+      "accepted_archive_member_match": true
+    },
+    {
+      "path": "inputs/bio002-residuals.tsv",
+      "bytes": 70789,
+      "sha256": "5a240c6ad17c691b061ff8e9476205463f283c0e8cc0e93d8de4a2f9968316d6",
+      "copied_from": "evidence/yeast-residuals/bio-002-001/residuals.tsv",
+      "accepted_archive_member_match": true
+    },
+    {
+      "path": "inputs/sgd-go-slim.tab",
+      "bytes": 4197295,
+      "sha256": "4b66ff3c06a4f31fc731bd41e17d2ca44157fffeb63629742b72f69235f63b33",
+      "copied_from": "evidence/yeast-residuals/bio-002-001/inputs/sgd-go-slim.tab",
+      "accepted_archive_member_match": true
+    },
+    {
+      "path": "inputs/sgd.tab",
+      "bytes": 3386618,
+      "sha256": "b8fbdb1df852cb8a9106a96947d30cfedf7fca706ca358a44739e497e77b059a",
+      "copied_from": "evidence/yeast-residuals/bio-002-001/inputs/sgd.tab",
+      "accepted_archive_member_match": true
+    },
+    {
+      "path": "inputs/ygob.rda",
+      "bytes": 8681,
+      "sha256": "4326dac35b05436091cfe7017223e9e6e9644e8ed5a9e31ae335f5877332faea",
+      "copied_from": "evidence/yeast-residuals/bio-002-001/inputs/ygob.rda",
+      "accepted_archive_member_match": true
+    }
+  ],
+  "pmc_media_md5": [
+    {
+      "path": "inputs/jbiol54-S1.zip",
+      "pmc_media_md5": "14e6ed4df1ed16f52ca05dc18e7c3a64"
+    },
+    {
+      "path": "inputs/jbiol54-S2.zip",
+      "pmc_media_md5": "cfa3edf6c47ecadb6543e719bb126bca"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s002.xlsx",
+      "pmc_media_md5": "8132eaa6a25e76dbd10256f70dd9bd3d"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s003.xlsx",
+      "pmc_media_md5": "4ea469c7a21467514289dd58037ebabf"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s004.xlsx",
+      "pmc_media_md5": "70ee224e0abfc18d98c2c26e41b2e8fc"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s005.xlsx",
+      "pmc_media_md5": "05c45ca2178625cf1894b8114e263e70"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s006.xlsx",
+      "pmc_media_md5": "9ce7a3f81c81ddb1f83b85e65d0a48fd"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s007.txt",
+      "pmc_media_md5": "25131855351c49fd8c1f17cc01a13811"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s008.xlsx",
+      "pmc_media_md5": "37ada22ddc7d9387d31159085b6a6ab9"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s009.xlsx",
+      "pmc_media_md5": "7549821c3bde14f398acab6f69fe73ee"
+    },
+    {
+      "path": "inputs/mbc-31-1069-s010.xlsx",
+      "pmc_media_md5": "85430e1ef7bab009f0562abe2e3f695c"
+    }
+  ],
+  "bio003_pre_analysis_manifest": {
+    "verified_entries": 37,
+    "manifest_sha256": "2d277e0535a908a02a43779faa5869acaec9b3b479740727ac7d3555dde91ddc",
+    "protocol_sha256": "540dcfed6508f0f3c94a91695f118e384993ed5c70a2506fafc8c532efcdf280",
+    "analyzer_final_sha256": "555814baa452b2670b9cea93c4defa3ad1c4174d0e64ce6ee32e2d46ff282856",
+    "contains_analyzer": false,
+    "contains_preparer": false,
+    "contains_input_manifest": false
+  },
+  "live_source_gets": [
+    {
+      "path": "inputs/PMC11087752.json",
+      "bytes": 4030,
+      "sha256": "1ce146d202172f5fccfff8648f0bc972d76b52591c242b4d537126eca44338ef",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11087752.1/PMC11087752.1.json",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC11087752.1/PMC11087752.1.json 0.440804 4030",
+      "stderr": "",
+      "observed_sha256": "1ce146d202172f5fccfff8648f0bc972d76b52591c242b4d537126eca44338ef",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC2373899.json",
+      "bytes": 2107,
+      "sha256": "0f76cc0c03d0410a1b8918a4d1e41c246ed3963429d50af6597f5f5d1311e148",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/PMC2373899.1.json",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/PMC2373899.1.json 0.416958 2107",
+      "stderr": "",
+      "observed_sha256": "0f76cc0c03d0410a1b8918a4d1e41c246ed3963429d50af6597f5f5d1311e148",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC2373899.xml",
+      "bytes": 227918,
+      "sha256": "6b2ff8e2617aeac0dc85459221dfed8bc5ad5df335df7ccf43324cc15a5a1798",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/PMC2373899.1.xml",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/PMC2373899.1.xml 0.795656 227918",
+      "stderr": "",
+      "observed_sha256": "6b2ff8e2617aeac0dc85459221dfed8bc5ad5df335df7ccf43324cc15a5a1798",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC4526151.json",
+      "bytes": 607,
+      "sha256": "46f54ea12206aee42cd55a05c9f6bd65d3185ebc27a2241e1aa03598da3385c5",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4526151.1/PMC4526151.1.json",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC4526151.1/PMC4526151.1.json 0.417277 607",
+      "stderr": "",
+      "observed_sha256": "46f54ea12206aee42cd55a05c9f6bd65d3185ebc27a2241e1aa03598da3385c5",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC4526151.xml",
+      "bytes": 66819,
+      "sha256": "588edb950f65a850160112a31a0df7d531009934a34509977a639f033b4c48f3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4526151.1/PMC4526151.1.xml",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC4526151.1/PMC4526151.1.xml 0.529490 66819",
+      "stderr": "",
+      "observed_sha256": "588edb950f65a850160112a31a0df7d531009934a34509977a639f033b4c48f3",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC5935796.json",
+      "bytes": 588,
+      "sha256": "8633b1d2556e25bc8a4dfe11f8d1fb84595c6b650cbb8d335aa5fc37498ae5bb",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5935796.1/PMC5935796.1.json",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC5935796.1/PMC5935796.1.json 0.402384 588",
+      "stderr": "",
+      "observed_sha256": "8633b1d2556e25bc8a4dfe11f8d1fb84595c6b650cbb8d335aa5fc37498ae5bb",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC5935796.xml",
+      "bytes": 153422,
+      "sha256": "c9a561524c63682a8a913b2619ed3773cc5b64bc5120222c0f16a32b96662341",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5935796.1/PMC5935796.1.xml",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC5935796.1/PMC5935796.1.xml 0.753303 153422",
+      "stderr": "",
+      "observed_sha256": "c9a561524c63682a8a913b2619ed3773cc5b64bc5120222c0f16a32b96662341",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC7346729.json",
+      "bytes": 2323,
+      "sha256": "3e69ba0e7e54b6008a32dcc95fb0ee8b095f30760f79f96c5758814236c938a2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/PMC7346729.1.json",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/PMC7346729.1.json 0.390015 2323",
+      "stderr": "",
+      "observed_sha256": "3e69ba0e7e54b6008a32dcc95fb0ee8b095f30760f79f96c5758814236c938a2",
+      "match": true
+    },
+    {
+      "path": "inputs/PMC7346729.xml",
+      "bytes": 208057,
+      "sha256": "5052d0cd285771c83213001a50f6d9b798079ef7a3f2f1e0349c0016f57ee435",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/PMC7346729.1.xml",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/PMC7346729.1.xml 0.778315 208057",
+      "stderr": "",
+      "observed_sha256": "5052d0cd285771c83213001a50f6d9b798079ef7a3f2f1e0349c0016f57ee435",
+      "match": true
+    },
+    {
+      "path": "inputs/christiano.xlsx",
+      "bytes": 439701,
+      "sha256": "b819e33c2fc84ee5c80c0207925e572131aac009ce13e408e45732162e546252",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2211124714009346-mmc2.xlsx",
+      "exit": 0,
+      "http": "200 https://ars.els-cdn.com/content/image/1-s2.0-S2211124714009346-mmc2.xlsx 0.205220 439701",
+      "stderr": "",
+      "observed_sha256": "b819e33c2fc84ee5c80c0207925e572131aac009ce13e408e45732162e546252",
+      "match": true
+    },
+    {
+      "path": "inputs/jbiol54-S1.zip",
+      "bytes": 2199664,
+      "sha256": "f597ca7ce29b2e7680f7f141f895a4900c550735e0e5deb17355544723d3cdf7",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/jbiol54-S1.zip",
+      "publisher_md5": "14e6ed4df1ed16f52ca05dc18e7c3a64",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/jbiol54-S1.zip 1.343550 2199664",
+      "stderr": "",
+      "observed_sha256": "f597ca7ce29b2e7680f7f141f895a4900c550735e0e5deb17355544723d3cdf7",
+      "match": true
+    },
+    {
+      "path": "inputs/jbiol54-S2.zip",
+      "bytes": 1595118,
+      "sha256": "8e0796387c3c719232f85241bc78937a928e0a724671eda1b43303a885e55d87",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/jbiol54-S2.zip",
+      "publisher_md5": "cfa3edf6c47ecadb6543e719bb126bca",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC2373899.1/jbiol54-S2.zip 1.152703 1595118",
+      "stderr": "",
+      "observed_sha256": "8e0796387c3c719232f85241bc78937a928e0a724671eda1b43303a885e55d87",
+      "match": true
+    },
+    {
+      "path": "inputs/martin.xlsx",
+      "bytes": 1636720,
+      "sha256": "6d16362656767878b445c1e05b998069ea329ed51f317bcdc1248c9897055f47",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2405471217303411-mmc2.xlsx",
+      "exit": 0,
+      "http": "200 https://ars.els-cdn.com/content/image/1-s2.0-S2405471217303411-mmc2.xlsx 0.246088 1636720",
+      "stderr": "",
+      "observed_sha256": "6d16362656767878b445c1e05b998069ea329ed51f317bcdc1248c9897055f47",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s002.xlsx",
+      "bytes": 5980269,
+      "sha256": "c1d2ecb0cc495306a7d124b6a9442344112daad9f2e481132f5fe5c7d25a994d",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s002.xlsx",
+      "publisher_md5": "8132eaa6a25e76dbd10256f70dd9bd3d",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s002.xlsx 1.664481 5980269",
+      "stderr": "",
+      "observed_sha256": "c1d2ecb0cc495306a7d124b6a9442344112daad9f2e481132f5fe5c7d25a994d",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s003.xlsx",
+      "bytes": 6018004,
+      "sha256": "7696e535bc52b1263d6edd4a7d6b08e2e3e187bc6f7edbb0015ddbf2a04b0876",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s003.xlsx",
+      "publisher_md5": "4ea469c7a21467514289dd58037ebabf",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s003.xlsx 1.692088 6018004",
+      "stderr": "",
+      "observed_sha256": "7696e535bc52b1263d6edd4a7d6b08e2e3e187bc6f7edbb0015ddbf2a04b0876",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s004.xlsx",
+      "bytes": 737008,
+      "sha256": "31b41c13678e2adb27026028349b64806693f1f6ed133ea24488c78e2dd45a95",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s004.xlsx",
+      "publisher_md5": "70ee224e0abfc18d98c2c26e41b2e8fc",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s004.xlsx 1.114052 737008",
+      "stderr": "",
+      "observed_sha256": "31b41c13678e2adb27026028349b64806693f1f6ed133ea24488c78e2dd45a95",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s005.xlsx",
+      "bytes": 259290,
+      "sha256": "4705438df55d34bc94227ec205af15a5f2285b56b36e8cae121d0f53c820fbc5",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s005.xlsx",
+      "publisher_md5": "05c45ca2178625cf1894b8114e263e70",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s005.xlsx 1.031724 259290",
+      "stderr": "",
+      "observed_sha256": "4705438df55d34bc94227ec205af15a5f2285b56b36e8cae121d0f53c820fbc5",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s006.xlsx",
+      "bytes": 16195,
+      "sha256": "0d1738c68a8086630e28fc649f12be4d67b4558a37ec87b82adca54c983e38c1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s006.xlsx",
+      "publisher_md5": "9ce7a3f81c81ddb1f83b85e65d0a48fd",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s006.xlsx 0.649285 16195",
+      "stderr": "",
+      "observed_sha256": "0d1738c68a8086630e28fc649f12be4d67b4558a37ec87b82adca54c983e38c1",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s007.txt",
+      "bytes": 322,
+      "sha256": "44f7a6efe714f1df628f080607153a6ac6d5e9ca314b4271ad972f2858c5945f",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s007.txt",
+      "publisher_md5": "25131855351c49fd8c1f17cc01a13811",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s007.txt 0.613428 322",
+      "stderr": "",
+      "observed_sha256": "44f7a6efe714f1df628f080607153a6ac6d5e9ca314b4271ad972f2858c5945f",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s008.xlsx",
+      "bytes": 38453,
+      "sha256": "3d985255f5b58284b85fb9ef512f2837f3a7888bf669e2b2eb9cbb611bf6f1fa",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s008.xlsx",
+      "publisher_md5": "37ada22ddc7d9387d31159085b6a6ab9",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s008.xlsx 0.590018 38453",
+      "stderr": "",
+      "observed_sha256": "3d985255f5b58284b85fb9ef512f2837f3a7888bf669e2b2eb9cbb611bf6f1fa",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s009.xlsx",
+      "bytes": 546350,
+      "sha256": "8309b3e7ad4babe9c5044d7f61f5edf09c724bd1921b47e3ff099bd6bf30ebe5",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s009.xlsx",
+      "publisher_md5": "7549821c3bde14f398acab6f69fe73ee",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s009.xlsx 0.898190 546350",
+      "stderr": "",
+      "observed_sha256": "8309b3e7ad4babe9c5044d7f61f5edf09c724bd1921b47e3ff099bd6bf30ebe5",
+      "match": true
+    },
+    {
+      "path": "inputs/mbc-31-1069-s010.xlsx",
+      "bytes": 9708,
+      "sha256": "7746b3283dc0994b7ee0acf8fa314604b294b4d25d6f7c496a4a8bda7fb7a43a",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s010.xlsx",
+      "publisher_md5": "85430e1ef7bab009f0562abe2e3f695c",
+      "exit": 0,
+      "http": "200 https://pmc-oa-opendata.s3.amazonaws.com/PMC7346729.1/mbc-31-1069-s010.xlsx 0.399734 9708",
+      "stderr": "",
+      "observed_sha256": "7746b3283dc0994b7ee0acf8fa314604b294b4d25d6f7c496a4a8bda7fb7a43a",
+      "match": true
+    },
+    {
+      "path": "inputs/uniprot-locus.tsv",
+      "bytes": 177318,
+      "sha256": "e25a1a089382a2f6ab4d7b893c19a8610522da54a83169a89d28f522abb743fa",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&fields=accession,gene_primary,gene_oln,gene_orf,length&query=proteome%3AUP000002311",
+      "exit": 0,
+      "http": "200 https://rest.uniprot.org/uniprotkb/stream?format=tsv&fields=accession,gene_primary,gene_oln,gene_orf,length&query=proteome%3AUP000002311 2.860162 177318",
+      "stderr": "",
+      "observed_sha256": "e25a1a089382a2f6ab4d7b893c19a8610522da54a83169a89d28f522abb743fa",
+      "match": true
+    },
+    {
+      "path": "inputs/uniprot.tsv",
+      "bytes": 99056,
+      "sha256": "9c5e229046c68d693cfbd04cf7528b49f67a1449cf21eb08cf63abe2beec2033",
+      "url": "https://rest.uniprot.org/uniprotkb/stream?format=tsv&fields=accession,gene_orf,length&query=proteome%3AUP000002311",
+      "exit": 0,
+      "http": "200 https://rest.uniprot.org/uniprotkb/stream?format=tsv&fields=accession,gene_orf,length&query=proteome%3AUP000002311 2.576500 99056",
+      "stderr": "",
+      "observed_sha256": "9c5e229046c68d693cfbd04cf7528b49f67a1449cf21eb08cf63abe2beec2033",
+      "match": true
+    }
+  ],
+  "listed_pmc_versions": {
+    "PMC11087752": [
+      "PMC11087752.1/"
+    ],
+    "PMC2373899": [
+      "PMC2373899.1/"
+    ],
+    "PMC4526151": [
+      "PMC4526151.1/"
+    ],
+    "PMC5935796": [
+      "PMC5935796.1/"
+    ],
+    "PMC7346729": [
+      "PMC7346729.1/"
+    ]
+  },
+  "potential_uniprot_versions": {
+    "uniprot.tsv": [
+      "date: Fri, 04 Dec 2026 08:30:29 GMT",
+      "x-uniprot-release: 2026_04",
+      "x-uniprot-release-date: 04-November-2026"
+    ],
+    "uniprot-locus.tsv": [
+      "date: Fri, 04 Dec 2026 08:30:30 GMT",
+      "x-uniprot-release: 2026_04",
+      "x-uniprot-release-date: 04-November-2026"
+    ]
+  },
+  "research_recorded_failed_acquisitions": {
+    "christiano-1.xlsx": "curl: (56) The requested URL returned error: 404",
+    "martin-1.xlsx": "curl: (56) The requested URL returned error: 404"
+  },
+  "measured_source_request_seconds_sum": 23.878834,
+  "accession_requests": {
+    "christiano_pmid": {
+      "http": "000 https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:25466257%20AND%20SRC:MED&format=json 0 12.005967",
+      "stderr": "curl: (28) Operation timed out after 12005 milliseconds with 0 bytes received"
+    },
+    "martin_px": {
+      "http": "200 https://proteomecentral.proteomexchange.org/ui?pxid=PXD004028 6552 1.135963",
+      "stderr": ""
+    },
+    "blank_geo": {
+      "http": "200 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135476&targ=self&form=text&view=brief 3035 0.627423",
+      "stderr": ""
+    },
+    "castrillo_biostudies": {
+      "http": "200 https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MEXP-115 78443 0.322547",
+      "stderr": ""
+    },
+    "blank_pride": {
+      "http": "200 https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD015273 4437 0.223794",
+      "stderr": ""
+    },
+    "uniprot_proteome": {
+      "http": "200 https://rest.uniprot.org/proteomes/UP000002311 30500 0.199080",
+      "stderr": ""
+    }
+  },
+  "fresh_inherited_annotation": {
+    "sgd.tab": {
+      "sha256": "b8fbdb1df852cb8a9106a96947d30cfedf7fca706ca358a44739e497e77b059a",
+      "matches_accepted_custody": true,
+      "http": "200 https://downloads.yeastgenome.org/curation/chromosomal_feature/SGD_features.tab 3386618 3.088574",
+      "server_headers": [
+        "date: Fri, 04 Dec 2026 08:33:33 GMT",
+        "last-modified: Fri, 27 Nov 2026 09:11:56 GMT",
+        "etag: \"5d6357f1e79b9e2b4ca16f1a773f8f91\""
+      ]
+    },
+    "sgd-go-slim.tab": {
+      "sha256": "4b66ff3c06a4f31fc731bd41e17d2ca44157fffeb63629742b72f69235f63b33",
+      "matches_accepted_custody": true,
+      "http": "200 https://downloads.yeastgenome.org/curation/literature/go_slim_mapping.tab 4197295 2.408557",
+      "server_headers": [
+        "date: Fri, 04 Dec 2026 08:33:33 GMT",
+        "last-modified: Tue, 01 Dec 2026 04:30:08 GMT",
+        "etag: \"797321c385b158f785f4282df7ae84c6\""
+      ]
+    },
+    "ygob.rda": {
+      "sha256": "4326dac35b05436091cfe7017223e9e6e9644e8ed5a9e31ae335f5877332faea",
+      "matches_accepted_custody": true,
+      "http": "200 https://raw.githubusercontent.com/bioc/PCpheno/devel/data/YEASTOHNOLOG.rda 8681 0.338674",
+      "server_headers": [
+        "etag: \"bb0c51c2a487396080a0d35c2b23ac77f51d90de06549407a90cc3fbfcd8db8f\"",
+        "date: Fri, 04 Dec 2026 08:33:33 GMT"
+      ]
+    }
+  },
+  "validation_timestamps_utc": {
+    "public_input_response_dates": "2026-12-04 08:30\u201308:31 UTC",
+    "inherited_annotation_response_date": "2026-12-04 08:33:33 UTC"
+  },
+  "independently_read_accession_metadata": {
+    "Blank GEO": [
+      "^SERIES = GSE135476",
+      "!Series_title = Abundances of transcripts, proteins, metabolites, and lipids in the cell cycle of budding yeast",
+      "!Series_geo_accession = GSE135476"
+    ],
+    "Blank PRIDE": {
+      "accession": "PXD015273",
+      "title": "Abundances of transcripts, proteins metabolites and lipids in the cell cycle of budding yeast."
+    },
+    "Castrillo BioStudies": {
+      "accession": "E-MEXP-115",
+      "title": "Transcription profiling by array of yeast strain FY1679 homozygous for HO deletion by KanMX4 grown in a series of nutrient limited continuous cultures carbon, nitrogen, phosphorus and sulfur limitation to determine genes which are growth rate regulated and those which are nutrient specific regulated"
+    },
+    "Martin-Perez/Vill\u00e9n": {
+      "accession": "PXD004028",
+      "repository": "MassIVE",
+      "partner_accession": "MSV000079673",
+      "title": "System Biology approach to protein stability regulation in yeast",
+      "submitter": "Miguel Martin Perez",
+      "announced_revision": 1,
+      "direct_web_source": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD004028"
+    },
+    "Christiano": {
+      "pmid": "25466257",
+      "doi": "10.1016/j.celrep.2014.10.065",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25466257/",
+      "note": "Official PubMed and direct PMC metadata corroborate identity after Europe PMC request timed out."
+    },
+    "UniProt": {
+      "id": "UP000002311",
+      "taxonomy": {
+        "scientificName": "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)",
+        "commonName": "Baker's yeast",
+        "taxonId": 559292,
+        "mnemonic": "YEAST"
+      },
+      "proteomeType": "Reference proteome"
+    }
+  },
+  "public_pmc_article_metadata": {
+    "PMC11087752": {
+      "pmcid": "PMC11087752",
+      "version": 1,
+      "pmid": 38696467,
+      "doi": "10.1073/pnas.2319211121",
+      "title": "Species-wide quantitative transcriptomes and proteomes reveal distinct genetic control of gene expression variation in yeast",
+      "is_manuscript": false,
+      "license_code": "CC BY-NC-ND",
+      "is_retracted": false
+    },
+    "PMC2373899": {
+      "pmcid": "PMC2373899",
+      "version": 1,
+      "pmid": 17439666,
+      "doi": "10.1186/jbiol54",
+      "title": "Growth control of the eukaryote cell: a systems biology study in yeast",
+      "is_manuscript": false,
+      "license_code": "CC BY",
+      "is_retracted": false
+    },
+    "PMC4526151": {
+      "pmcid": "PMC4526151",
+      "version": 1,
+      "pmid": 25466257,
+      "doi": "10.1016/j.celrep.2014.10.065",
+      "title": "Global Proteome Turnover Analyses of the Yeasts S. cerevisiae and S. pombe",
+      "is_manuscript": true,
+      "license_code": "TDM",
+      "is_retracted": false
+    },
+    "PMC5935796": {
+      "pmcid": "PMC5935796",
+      "version": 1,
+      "pmid": 28918244,
+      "doi": "10.1016/j.cels.2017.08.008",
+      "title": "Determinants and regulation of protein turnover in yeast",
+      "is_manuscript": true,
+      "license_code": "TDM",
+      "is_retracted": false
+    },
+    "PMC7346729": {
+      "pmcid": "PMC7346729",
+      "version": 1,
+      "pmid": 32129706,
+      "doi": "10.1091/mbc.E19-12-0708",
+      "title": "Abundances of transcripts, proteins, and metabolites in the cell cycle of budding yeast reveal coordinate control of lipid metabolism",
+      "is_manuscript": false,
+      "license_code": "CC BY-NC-SA",
+      "is_retracted": false
+    }
+  }
+}

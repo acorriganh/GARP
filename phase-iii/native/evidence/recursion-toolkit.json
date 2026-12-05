@@ -1,0 +1,531 @@
+{
+  "audit": {
+    "events": 10,
+    "issues": [],
+    "open_deviations": 1,
+    "records": {
+      "attempt": 1,
+      "authority": 2,
+      "capa": 0,
+      "change": 0,
+      "claim": 1,
+      "dependency": 0,
+      "deviation": 1,
+      "evidence": 1,
+      "export": 0,
+      "hold": 0,
+      "protocol": 1,
+      "qualification": 1,
+      "resource": 1,
+      "risk": 1
+    },
+    "tip_sha256": "9c4dc7c67e2fda3225c71e84a2dccaf1b35b7858efafc8af3af8b544eb7790ca"
+  },
+  "commands": [
+    {
+      "argv": [
+        "garp",
+        "init"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"initialized\": true\n}\n",
+      "wall_ns": 28193750
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "protocol",
+        "record.json",
+        "--id",
+        "P1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {},\n  \"data\": {\n    \"authority_basis\": \"Director Phase III isolated demonstration\",\n    \"instrument_pin\": \"41926d17b3bdb64c2ed7be578851c53fd1b4ab0f\",\n    \"revision\": \"P04.1\",\n    \"scope\": \"RECURSION-bounded-P04-demo\",\n    \"status\": \"approved\"\n  },\n  \"id\": \"P1\",\n  \"kind\": \"protocol\",\n  \"previous\": \"0000000000000000000000000000000000000000000000000000000000000000\",\n  \"recorded_at\": \"2026-12-01T17:20:33.853964+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e\"\n}\n",
+      "wall_ns": 28723500
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "risk",
+        "record.json",
+        "--id",
+        "RISK1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {\n    \"protocol\": \"c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e\"\n  },\n  \"data\": {\n    \"protocol\": \"P1\",\n    \"rationale\": \"reversible isolated released baseline rehearsal\",\n    \"tier\": \"T2\"\n  },\n  \"id\": \"RISK1\",\n  \"kind\": \"risk\",\n  \"previous\": \"c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e\",\n  \"recorded_at\": \"2026-12-01T17:20:33.882694+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"4d6ef20f94948b1fbe7ffd97d96829461818089983139e3021247fdef62dd1b7\"\n}\n",
+      "wall_ns": 28032166
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "authority",
+        "record.json",
+        "--id",
+        "OP"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {},\n  \"data\": {\n    \"expires\": \"2099-12-01T00:00:00Z\",\n    \"principal\": \"local fixture operator\",\n    \"role\": \"execution-operator\",\n    \"scope\": \"RECURSION-bounded-P04-demo\",\n    \"status\": \"active\"\n  },\n  \"id\": \"OP\",\n  \"kind\": \"authority\",\n  \"previous\": \"4d6ef20f94948b1fbe7ffd97d96829461818089983139e3021247fdef62dd1b7\",\n  \"recorded_at\": \"2026-12-01T17:20:33.911395+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"c5c2499c8263170a1875e0567553f48384c7a12073d6b496948fe2350116ee75\"\n}\n",
+      "wall_ns": 28120958
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "authority",
+        "record.json",
+        "--id",
+        "REV"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {},\n  \"data\": {\n    \"expires\": \"2099-12-01T00:00:00Z\",\n    \"principal\": \"local fixture reviewer\",\n    \"role\": \"release-reviewer\",\n    \"scope\": \"RECURSION-bounded-P04-demo\",\n    \"status\": \"active\"\n  },\n  \"id\": \"REV\",\n  \"kind\": \"authority\",\n  \"previous\": \"c5c2499c8263170a1875e0567553f48384c7a12073d6b496948fe2350116ee75\",\n  \"recorded_at\": \"2026-12-01T17:20:33.939715+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"43f0d3ab9807caacb271b6050fce604929991c18d41e7e592c281294d7765e9f\"\n}\n",
+      "wall_ns": 28544667
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "attempt",
+        "record.json",
+        "--id",
+        "RUN1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {\n    \"authority\": \"c5c2499c8263170a1875e0567553f48384c7a12073d6b496948fe2350116ee75\",\n    \"protocol\": \"c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e\"\n  },\n  \"data\": {\n    \"authority\": \"OP\",\n    \"execution\": \"isolated native run and replay\",\n    \"protocol\": \"P1\",\n    \"status\": \"passed\"\n  },\n  \"id\": \"RUN1\",\n  \"kind\": \"attempt\",\n  \"previous\": \"43f0d3ab9807caacb271b6050fce604929991c18d41e7e592c281294d7765e9f\",\n  \"recorded_at\": \"2026-12-01T17:20:33.969257+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40\"\n}\n",
+      "wall_ns": 29459250
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "resource",
+        "record.json",
+        "--id",
+        "TIME1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {\n    \"attempt\": \"78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40\"\n  },\n  \"data\": {\n    \"attempt\": \"RUN1\",\n    \"basis\": \"measured\",\n    \"metric\": \"native wall\",\n    \"unit\": \"ns\",\n    \"value\": \"43101792\"\n  },\n  \"id\": \"TIME1\",\n  \"kind\": \"resource\",\n  \"previous\": \"78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40\",\n  \"recorded_at\": \"2026-12-01T17:20:33.999733+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"f331a3f58f20a70b0db886527ca20798cab303103c4d74985aaa5e684a33a964\"\n}\n",
+      "wall_ns": 30253917
+    },
+    {
+      "argv": [
+        "garp",
+        "manifest",
+        "native-result.json",
+        "native-replay.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"sha256\": {\n    \"native-replay.json\": \"27d97afb707a0972a33ea461b2ddab9cea1530b5ad9f1879340746b2cb46a98c\",\n    \"native-result.json\": \"75f98b9b1694d073eb6f4e4fae7dc306a1967dc344c7d649e14a62c24f51fa1e\"\n  }\n}\n",
+      "wall_ns": 28380875
+    },
+    {
+      "argv": [
+        "garp",
+        "verify",
+        "manifest.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"manifest_sha256\": \"0c104afe8e4c759712026dcc301c598c1c1dd5660e3a2ac866040432a40a29f7\",\n  \"verified\": 2\n}\n",
+      "wall_ns": 28182334
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "evidence",
+        "record.json",
+        "--id",
+        "E1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {\n    \"attempt\": \"78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40\"\n  },\n  \"data\": {\n    \"attempt\": \"RUN1\",\n    \"manifest\": \"manifest.json\",\n    \"manifest_sha256\": \"0c104afe8e4c759712026dcc301c598c1c1dd5660e3a2ac866040432a40a29f7\",\n    \"origin\": \"same-host isolated Git export 41926d17b3bdb64c2ed7be578851c53fd1b4ab0f\"\n  },\n  \"id\": \"E1\",\n  \"kind\": \"evidence\",\n  \"previous\": \"f331a3f58f20a70b0db886527ca20798cab303103c4d74985aaa5e684a33a964\",\n  \"recorded_at\": \"2026-12-01T17:20:34.086585+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1\"\n}\n",
+      "wall_ns": 29400209
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "qualification",
+        "record.json",
+        "--id",
+        "Q1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {\n    \"evidence\": \"4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1\"\n  },\n  \"data\": {\n    \"basis\": \"mock local eligibility exercise with actual bounded native reference evidence\",\n    \"evidence\": \"E1\",\n    \"instrument\": \"41926d17b3bdb64c2ed7be578851c53fd1b4ab0f\",\n    \"scope\": \"RECURSION-bounded-P04-demo\",\n    \"status\": \"qualified\"\n  },\n  \"id\": \"Q1\",\n  \"kind\": \"qualification\",\n  \"previous\": \"4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1\",\n  \"recorded_at\": \"2026-12-01T17:20:34.116132+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"4e5aab0a15c473670637b06bb933c1dcaf31f4927d4cc7da02b27649a251ec03\"\n}\n",
+      "wall_ns": 30308292
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "claim",
+        "record.json",
+        "--id",
+        "C1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {\n    \"authority\": \"43f0d3ab9807caacb271b6050fce604929991c18d41e7e592c281294d7765e9f\",\n    \"evidence\": \"4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1\",\n    \"protocol\": \"c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e\",\n    \"qualification\": \"4e5aab0a15c473670637b06bb933c1dcaf31f4927d4cc7da02b27649a251ec03\"\n  },\n  \"data\": {\n    \"authority\": \"REV\",\n    \"evidence\": \"E1\",\n    \"instrument\": \"41926d17b3bdb64c2ed7be578851c53fd1b4ab0f\",\n    \"protocol\": \"P1\",\n    \"qualification\": \"Q1\",\n    \"scope\": \"RECURSION-bounded-P04-demo\",\n    \"text\": \"Selected native workload matched its frozen local reference and replay.\"\n  },\n  \"id\": \"C1\",\n  \"kind\": \"claim\",\n  \"previous\": \"4e5aab0a15c473670637b06bb933c1dcaf31f4927d4cc7da02b27649a251ec03\",\n  \"recorded_at\": \"2026-12-01T17:20:34.145694+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1\"\n}\n",
+      "wall_ns": 28067875
+    },
+    {
+      "argv": [
+        "garp",
+        "release",
+        "C1"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"claim\": \"C1\",\n  \"claim_record_sha256\": \"56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1\",\n  \"eligible\": true,\n  \"evaluated_at\": \"2026-12-01T17:20:34.173912+00:00\",\n  \"mode\": \"local advisory\",\n  \"reasons\": []\n}\n",
+      "wall_ns": 28538334
+    },
+    {
+      "argv": [
+        "garp",
+        "add",
+        "deviation",
+        "record.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"bindings\": {},\n  \"data\": {\n    \"description\": \"Injected demo hold after clean local eligibility check\",\n    \"scope\": \"RECURSION-bounded-P04-demo\",\n    \"severity\": \"material\",\n    \"status\": \"open\"\n  },\n  \"id\": \"DEV-000001\",\n  \"kind\": \"deviation\",\n  \"previous\": \"56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1\",\n  \"recorded_at\": \"2026-12-01T17:20:34.202636+00:00\",\n  \"revision\": 1,\n  \"sha256\": \"9c4dc7c67e2fda3225c71e84a2dccaf1b35b7858efafc8af3af8b544eb7790ca\"\n}\n",
+      "wall_ns": 28258000
+    },
+    {
+      "argv": [
+        "garp",
+        "release",
+        "C1"
+      ],
+      "exit_code": 2,
+      "stderr": "",
+      "stdout": "{\n  \"claim\": \"C1\",\n  \"claim_record_sha256\": \"56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1\",\n  \"eligible\": false,\n  \"evaluated_at\": \"2026-12-01T17:20:34.229884+00:00\",\n  \"mode\": \"local advisory\",\n  \"reasons\": [\n    \"open material deviation DEV-000001\"\n  ]\n}\n",
+      "wall_ns": 27201958
+    },
+    {
+      "argv": [
+        "garp",
+        "verify",
+        "../manifest.json"
+      ],
+      "exit_code": 1,
+      "stderr": "{\"error\": \"unsupported artifact path: ../manifest.json\"}\n",
+      "stdout": "",
+      "wall_ns": 29162542
+    },
+    {
+      "argv": [
+        "garp",
+        "report"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"events\": 10,\n  \"mode\": \"local advisory\",\n  \"resources\": [\n    {\n      \"attempt\": \"RUN1\",\n      \"basis\": \"measured\",\n      \"metric\": \"native wall\",\n      \"unit\": \"ns\",\n      \"value\": \"43101792\"\n    }\n  ],\n  \"risk\": [\n    {\n      \"protocol\": \"P1\",\n      \"rationale\": \"reversible isolated released baseline rehearsal\",\n      \"tier\": \"T2\"\n    }\n  ],\n  \"version\": \"0.2.0\"\n}\n",
+      "wall_ns": 33954542
+    },
+    {
+      "argv": [
+        "garp",
+        "audit"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"events\": 10,\n  \"issues\": [],\n  \"open_deviations\": 1,\n  \"records\": {\n    \"attempt\": 1,\n    \"authority\": 2,\n    \"capa\": 0,\n    \"change\": 0,\n    \"claim\": 1,\n    \"dependency\": 0,\n    \"deviation\": 1,\n    \"evidence\": 1,\n    \"export\": 0,\n    \"hold\": 0,\n    \"protocol\": 1,\n    \"qualification\": 1,\n    \"resource\": 1,\n    \"risk\": 1\n  },\n  \"tip_sha256\": \"9c4dc7c67e2fda3225c71e84a2dccaf1b35b7858efafc8af3af8b544eb7790ca\"\n}\n",
+      "wall_ns": 33551709
+    }
+  ],
+  "deviation": {
+    "bindings": {},
+    "data": {
+      "description": "Injected demo hold after clean local eligibility check",
+      "scope": "RECURSION-bounded-P04-demo",
+      "severity": "material",
+      "status": "open"
+    },
+    "id": "DEV-000001",
+    "kind": "deviation",
+    "previous": "56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1",
+    "recorded_at": "2026-12-01T17:20:34.202636+00:00",
+    "revision": 1,
+    "sha256": "9c4dc7c67e2fda3225c71e84a2dccaf1b35b7858efafc8af3af8b544eb7790ca"
+  },
+  "eligible_clean": {
+    "claim": "C1",
+    "claim_record_sha256": "56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1",
+    "eligible": true,
+    "evaluated_at": "2026-12-01T17:20:34.173912+00:00",
+    "mode": "local advisory",
+    "reasons": []
+  },
+  "error_json": {
+    "error": "unsupported artifact path: ../manifest.json"
+  },
+  "git_tracked_probe": [
+    {
+      "argv": [
+        "git",
+        "init",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "",
+      "wall_ns": 9012584
+    },
+    {
+      "argv": [
+        "git",
+        "add",
+        "native-result.json",
+        "native-replay.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "",
+      "wall_ns": 6541125
+    },
+    {
+      "argv": [
+        "git",
+        "ls-files",
+        "-s"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "100644 27a42567088c44149a9ec1a07441f037fbb120d9 0\tnative-replay.json\n100644 fdcb094c2526c41add01264071944fa2bb29338c 0\tnative-result.json\n",
+      "wall_ns": 3899916
+    }
+  ],
+  "held_after_deviation": {
+    "claim": "C1",
+    "claim_record_sha256": "56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1",
+    "eligible": false,
+    "evaluated_at": "2026-12-01T17:20:34.229884+00:00",
+    "mode": "local advisory",
+    "reasons": [
+      "open material deviation DEV-000001"
+    ]
+  },
+  "ledger": [
+    {
+      "bindings": {},
+      "data": {
+        "authority_basis": "Director Phase III isolated demonstration",
+        "instrument_pin": "41926d17b3bdb64c2ed7be578851c53fd1b4ab0f",
+        "revision": "P04.1",
+        "scope": "RECURSION-bounded-P04-demo",
+        "status": "approved"
+      },
+      "id": "P1",
+      "kind": "protocol",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "recorded_at": "2026-12-01T17:20:33.853964+00:00",
+      "revision": 1,
+      "sha256": "c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e"
+    },
+    {
+      "bindings": {
+        "protocol": "c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e"
+      },
+      "data": {
+        "protocol": "P1",
+        "rationale": "reversible isolated released baseline rehearsal",
+        "tier": "T2"
+      },
+      "id": "RISK1",
+      "kind": "risk",
+      "previous": "c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e",
+      "recorded_at": "2026-12-01T17:20:33.882694+00:00",
+      "revision": 1,
+      "sha256": "4d6ef20f94948b1fbe7ffd97d96829461818089983139e3021247fdef62dd1b7"
+    },
+    {
+      "bindings": {},
+      "data": {
+        "expires": "2099-12-01T00:00:00Z",
+        "principal": "local fixture operator",
+        "role": "execution-operator",
+        "scope": "RECURSION-bounded-P04-demo",
+        "status": "active"
+      },
+      "id": "OP",
+      "kind": "authority",
+      "previous": "4d6ef20f94948b1fbe7ffd97d96829461818089983139e3021247fdef62dd1b7",
+      "recorded_at": "2026-12-01T17:20:33.911395+00:00",
+      "revision": 1,
+      "sha256": "c5c2499c8263170a1875e0567553f48384c7a12073d6b496948fe2350116ee75"
+    },
+    {
+      "bindings": {},
+      "data": {
+        "expires": "2099-12-01T00:00:00Z",
+        "principal": "local fixture reviewer",
+        "role": "release-reviewer",
+        "scope": "RECURSION-bounded-P04-demo",
+        "status": "active"
+      },
+      "id": "REV",
+      "kind": "authority",
+      "previous": "c5c2499c8263170a1875e0567553f48384c7a12073d6b496948fe2350116ee75",
+      "recorded_at": "2026-12-01T17:20:33.939715+00:00",
+      "revision": 1,
+      "sha256": "43f0d3ab9807caacb271b6050fce604929991c18d41e7e592c281294d7765e9f"
+    },
+    {
+      "bindings": {
+        "authority": "c5c2499c8263170a1875e0567553f48384c7a12073d6b496948fe2350116ee75",
+        "protocol": "c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e"
+      },
+      "data": {
+        "authority": "OP",
+        "execution": "isolated native run and replay",
+        "protocol": "P1",
+        "status": "passed"
+      },
+      "id": "RUN1",
+      "kind": "attempt",
+      "previous": "43f0d3ab9807caacb271b6050fce604929991c18d41e7e592c281294d7765e9f",
+      "recorded_at": "2026-12-01T17:20:33.969257+00:00",
+      "revision": 1,
+      "sha256": "78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40"
+    },
+    {
+      "bindings": {
+        "attempt": "78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40"
+      },
+      "data": {
+        "attempt": "RUN1",
+        "basis": "measured",
+        "metric": "native wall",
+        "unit": "ns",
+        "value": "43101792"
+      },
+      "id": "TIME1",
+      "kind": "resource",
+      "previous": "78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40",
+      "recorded_at": "2026-12-01T17:20:33.999733+00:00",
+      "revision": 1,
+      "sha256": "f331a3f58f20a70b0db886527ca20798cab303103c4d74985aaa5e684a33a964"
+    },
+    {
+      "bindings": {
+        "attempt": "78fec47d70876580de5456c6073c2560ea0f65550f4a45c08adafc9196dd7a40"
+      },
+      "data": {
+        "attempt": "RUN1",
+        "manifest": "manifest.json",
+        "manifest_sha256": "0c104afe8e4c759712026dcc301c598c1c1dd5660e3a2ac866040432a40a29f7",
+        "origin": "same-host isolated Git export 41926d17b3bdb64c2ed7be578851c53fd1b4ab0f"
+      },
+      "id": "E1",
+      "kind": "evidence",
+      "previous": "f331a3f58f20a70b0db886527ca20798cab303103c4d74985aaa5e684a33a964",
+      "recorded_at": "2026-12-01T17:20:34.086585+00:00",
+      "revision": 1,
+      "sha256": "4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1"
+    },
+    {
+      "bindings": {
+        "evidence": "4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1"
+      },
+      "data": {
+        "basis": "mock local eligibility exercise with actual bounded native reference evidence",
+        "evidence": "E1",
+        "instrument": "41926d17b3bdb64c2ed7be578851c53fd1b4ab0f",
+        "scope": "RECURSION-bounded-P04-demo",
+        "status": "qualified"
+      },
+      "id": "Q1",
+      "kind": "qualification",
+      "previous": "4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1",
+      "recorded_at": "2026-12-01T17:20:34.116132+00:00",
+      "revision": 1,
+      "sha256": "4e5aab0a15c473670637b06bb933c1dcaf31f4927d4cc7da02b27649a251ec03"
+    },
+    {
+      "bindings": {
+        "authority": "43f0d3ab9807caacb271b6050fce604929991c18d41e7e592c281294d7765e9f",
+        "evidence": "4cae3e10fbc38b7ce07b41b643adf427e358effc498a8ab42212aa0f6909f5d1",
+        "protocol": "c180c6b5055b5061cb56e32da2a246d5c82c28e8219ed45168a69304cfbc7f9e",
+        "qualification": "4e5aab0a15c473670637b06bb933c1dcaf31f4927d4cc7da02b27649a251ec03"
+      },
+      "data": {
+        "authority": "REV",
+        "evidence": "E1",
+        "instrument": "41926d17b3bdb64c2ed7be578851c53fd1b4ab0f",
+        "protocol": "P1",
+        "qualification": "Q1",
+        "scope": "RECURSION-bounded-P04-demo",
+        "text": "Selected native workload matched its frozen local reference and replay."
+      },
+      "id": "C1",
+      "kind": "claim",
+      "previous": "4e5aab0a15c473670637b06bb933c1dcaf31f4927d4cc7da02b27649a251ec03",
+      "recorded_at": "2026-12-01T17:20:34.145694+00:00",
+      "revision": 1,
+      "sha256": "56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1"
+    },
+    {
+      "bindings": {},
+      "data": {
+        "description": "Injected demo hold after clean local eligibility check",
+        "scope": "RECURSION-bounded-P04-demo",
+        "severity": "material",
+        "status": "open"
+      },
+      "id": "DEV-000001",
+      "kind": "deviation",
+      "previous": "56cfd3f79e48f43a78dd859af82641390d85eac0959cbf557eed285f470255f1",
+      "recorded_at": "2026-12-01T17:20:34.202636+00:00",
+      "revision": 1,
+      "sha256": "9c4dc7c67e2fda3225c71e84a2dccaf1b35b7858efafc8af3af8b544eb7790ca"
+    }
+  ],
+  "native_replay_wall_ns": 42673625,
+  "native_wall_ns": 43101792,
+  "ordinary_check_ns": 37458,
+  "ordinary_result": {
+    "native_output_sha256": "75f98b9b1694d073eb6f4e4fae7dc306a1967dc344c7d649e14a62c24f51fa1e",
+    "native_replay_sha256": "27d97afb707a0972a33ea461b2ddab9cea1530b5ad9f1879340746b2cb46a98c",
+    "verified": true
+  },
+  "pin": "41926d17b3bdb64c2ed7be578851c53fd1b4ab0f",
+  "programme": "RECURSION",
+  "record_and_manifest_bytes": 5295,
+  "record_cli_calls": 18,
+  "record_cli_total_ns": 526334878,
+  "summary": {
+    "events": 10,
+    "mode": "local advisory",
+    "resources": [
+      {
+        "attempt": "RUN1",
+        "basis": "measured",
+        "metric": "native wall",
+        "unit": "ns",
+        "value": "43101792"
+      }
+    ],
+    "risk": [
+      {
+        "protocol": "P1",
+        "rationale": "reversible isolated released baseline rehearsal",
+        "tier": "T2"
+      }
+    ],
+    "version": "0.2.0"
+  }
+}

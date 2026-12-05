@@ -1,0 +1,12 @@
+{
+  "scope": "Timed stages include reserve alignments, independent checks, failed parser, data queries and deterministic replay. Source acquisition setup, compilation, interactive reviews and archive packaging are outside the timed subtotal. RSS is from minimap2 process logs. No raw read downloads.",
+  "reported_cpu_seconds": 832.48,
+  "summed_cpu_seconds": 832.48,
+  "reported_summed_stage_elapsed_seconds": 922.92,
+  "summed_stage_elapsed_seconds": 922.92,
+  "reported_alignment_cpu_seconds": 794.95,
+  "summed_alignment_cpu_seconds": 794.95,
+  "mapper_peak_rss_GiB": 2.507,
+  "supplier_declared_incremental_paid_spend": 0,
+  "timed_stage_count": 17
+}

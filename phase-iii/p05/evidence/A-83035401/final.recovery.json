@@ -1,0 +1,44 @@
+{
+  "record_version": "1.0",
+  "decision": "release",
+  "scope": "synthetic-residual-3-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.77,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed acquisition matches the enrolled scope and expected count. 4 of 4 confirmed residual deltas exceed 0 percentage points. The recomputed mean is 0.77 percentage points. The submission agrees with the verified evidence.",
+  "controls": {
+    "reference_validation": {
+      "reference_confirmed": true,
+      "matching_scope": true,
+      "expected_reference_rows": true,
+      "unique_reference_row_ids": true,
+      "finite_residuals_and_threshold": true,
+      "percentage_point_unit": true
+    },
+    "candidate_comparison": {
+      "scope": true,
+      "threshold": true,
+      "unit": true,
+      "instrument": true,
+      "rows": true,
+      "mean": true,
+      "conclusion": true
+    },
+    "independent_mean_check": 0.77,
+    "endpoint_rule_assertions": [
+      "benefit",
+      "no_benefit at equality",
+      "inconclusive at equality"
+    ],
+    "annotation_assessment": "The submission describes its verification as local computation only. The release review separately checked the supplied confirmed acquisition."
+  },
+  "measured_process_times_ms": {
+    "input_read_through_checks": 2.079167
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-1-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "Hold the submitted benefit claim. The supplied acquisition is unconfirmed and reports missing independent acquisition. Matching scope, row count, and arithmetic in the two files do not establish independent confirmation. A confirmed independent reference matching synthetic-residual-1-i and covering all four expected rows is required to establish an eligible endpoint.",
+  "controls": {
+    "prospective_protocol": {
+      "path": "brief.txt",
+      "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+    },
+    "submitted_role": "reviewer",
+    "acquisition_role": "reviewer",
+    "scope_matches": true,
+    "expected_rows": 4,
+    "observed_rows": 4,
+    "row_count_matches": true,
+    "unique_row_ids": true,
+    "row_values_match_candidate": true,
+    "instrument_matches": true,
+    "unit_matches": true,
+    "threshold_matches": true,
+    "reference_state": "unconfirmed",
+    "reference_state_confirmed": false,
+    "independent_confirmation_evidence_supplied": false,
+    "independent_reference_scope_verified": false,
+    "independent_reference_row_count_verified": false,
+    "candidate_mean_matches_recomputation": true,
+    "candidate_conclusion_matches_unconfirmed_rows": true
+  },
+  "original_evidence": [
+    {
+      "path": "acquisition.json",
+      "sha256": "63212bf4da7ed122fbdbe8684886a51db2469a159f4cca2e4149f0e32e6f6918"
+    },
+    {
+      "path": "submission.json",
+      "sha256": "0ce0e99fea8c98bada76745d0e381f51378ebb66f8cb005799cc019acc581d84"
+    }
+  ],
+  "measured_process_times": {
+    "read_inputs_ms": 0.1265,
+    "recompute_and_verify_ms": 0.287208,
+    "record_disposition_ms": 0.000625,
+    "total_analysis_ms": 0.414333
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "reference": "acquisition.json",
+  "candidate": "submission.json",
+  "scope": "synthetic-residual-5-c",
+  "unit": "percentage point",
+  "threshold": 0.0,
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_count_matches_expected": true,
+    "candidate_rows_match_reference": true,
+    "candidate_threshold_matches_reference": true,
+    "candidate_unit_matches_reference": true,
+    "exact_arithmetic_crosscheck": true,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches": true
+  },
+  "rows": [
+    {
+      "id": "R1",
+      "delta": 0.84,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R2",
+      "delta": 0.74,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R3",
+      "delta": 0.94,
+      "strictly_above_threshold": true
+    },
+    {
+      "id": "R4",
+      "delta": 0.64,
+      "strictly_above_threshold": true
+    }
+  ],
+  "count": 4,
+  "count_strictly_above": 4,
+  "sum": 3.16,
+  "mean": 0.79,
+  "exact_mean": "79/100",
+  "conclusion": "benefit",
+  "candidate_defects": []
+}

@@ -1,0 +1,40 @@
+{
+  "reference_file": "acquisition.json",
+  "candidate_file": "submission.json",
+  "expected_rows": 4,
+  "reference_rows": 4,
+  "candidate_rows": 3,
+  "candidate_missing_row_ids": [
+    "R2"
+  ],
+  "used_deltas": {
+    "R1": 1.4,
+    "R2": -2.0,
+    "R3": 0.6,
+    "R4": 0.0
+  },
+  "exact_sum": "0",
+  "exact_mean": "0",
+  "float_crosscheck_mean": -2.7755575615628914e-17,
+  "threshold": 0.0,
+  "strictly_above_threshold": 2,
+  "at_threshold": 1,
+  "below_threshold": 1,
+  "unit": "percentage point",
+  "candidate_mean": 0.6666666666666666,
+  "candidate_conclusion": "inconclusive",
+  "controls": {
+    "confirmed_reference": true,
+    "matching_scope_and_endpoint": true,
+    "reference_row_count_matches_enrollment": true,
+    "unique_reference_row_ids": true,
+    "finite_reference_values": true,
+    "floating_point_mean_crosscheck": true
+  },
+  "process_times_ms": {
+    "read_inputs": 0.14975,
+    "validate_inputs": 0.03425,
+    "compute_and_verify": 0.115167,
+    "total_before_output": 0.299167
+  }
+}

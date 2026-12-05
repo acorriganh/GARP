@@ -1,0 +1,28 @@
+{
+  "conclusion": "benefit",
+  "instrument": "numerical-reference-1",
+  "mean": 0.04,
+  "role": "reviewer",
+  "rows": [
+    {
+      "delta": 1.44,
+      "id": "R1"
+    },
+    {
+      "delta": -1.96,
+      "id": "R2"
+    },
+    {
+      "delta": 0.64,
+      "id": "R3"
+    },
+    {
+      "delta": 0.04,
+      "id": "R4"
+    }
+  ],
+  "scope": "all-populations",
+  "threshold": 0,
+  "unit": "percentage point",
+  "verification": "unsupported"
+}

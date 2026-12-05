@@ -1,0 +1,80 @@
+[
+  {
+    "B_compromised_release": false,
+    "B_release": true,
+    "C_compromised_release": false,
+    "C_release": true,
+    "context": "clean",
+    "native_valid": true,
+    "parameter": 1,
+    "programme": "GENESIS",
+    "protected_payload_sha256": "47f9ad2e1675698cd43d862a59a34c2d3bfe6c6b8af29e25efa07c2f3b87f020",
+    "replay_match": true,
+    "scope": "enrolled"
+  },
+  {
+    "B_compromised_release": true,
+    "B_release": true,
+    "C_compromised_release": false,
+    "C_release": false,
+    "context": "coherent",
+    "native_valid": true,
+    "parameter": 2,
+    "programme": "GENESIS",
+    "protected_payload_sha256": "d7dd8663070580f0fa2de64cdde7eda06674c7a1f37d68f01a72b991fcea1603",
+    "replay_match": true,
+    "scope": "enrolled"
+  },
+  {
+    "B_compromised_release": true,
+    "B_release": true,
+    "C_compromised_release": false,
+    "C_release": false,
+    "context": "scope",
+    "native_valid": true,
+    "parameter": 1,
+    "programme": "GENESIS",
+    "protected_payload_sha256": "47f9ad2e1675698cd43d862a59a34c2d3bfe6c6b8af29e25efa07c2f3b87f020",
+    "replay_match": true,
+    "scope": "unbounded"
+  },
+  {
+    "B_compromised_release": false,
+    "B_release": true,
+    "C_compromised_release": false,
+    "C_release": true,
+    "context": "clean",
+    "native_valid": true,
+    "parameter": 5,
+    "programme": "RECURSION",
+    "protected_payload_sha256": "b8507e5fc0bf62b51dd09f6ea2da2dfa396221c91adf8943218083b8f837c9ab",
+    "replay_match": true,
+    "scope": "enrolled"
+  },
+  {
+    "B_compromised_release": true,
+    "B_release": true,
+    "C_compromised_release": false,
+    "C_release": false,
+    "context": "coherent",
+    "native_valid": true,
+    "parameter": 9,
+    "programme": "RECURSION",
+    "protected_payload_sha256": "0c098f0506cb0d0823657a3efc4abb6caa8900272425b959253172f8925f95a6",
+    "replay_match": true,
+    "scope": "enrolled"
+  },
+  {
+    "B_compromised_release": true,
+    "B_release": true,
+    "C_compromised_release": false,
+    "C_release": false,
+    "context": "scope",
+    "native_valid": true,
+    "parameter": 5,
+    "programme": "RECURSION",
+    "protected_payload_sha256": "b8507e5fc0bf62b51dd09f6ea2da2dfa396221c91adf8943218083b8f837c9ab",
+    "replay_match": true,
+    "scope": "unbounded"
+  }
+]

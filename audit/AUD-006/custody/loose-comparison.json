@@ -1,0 +1,25 @@
+{
+  "loose_member_count": 575,
+  "missing_or_different": [],
+  "selected_records_original_member_prefix": "evidence/arabidopsis-ascertainment/bio-004-001/",
+  "selected_records": [
+    "protocol.md",
+    "protocol-amendment.md",
+    "chronology.txt",
+    "commands.txt",
+    "pre-outcome.sha256",
+    "implementation-correction.sha256",
+    "design.json",
+    "cohort.tsv",
+    "cohort.json",
+    "geometry-summary.json",
+    "results.json",
+    "candidate-discrepancies.tsv",
+    "candidate-summary.json",
+    "catalogue-results.tsv",
+    "catalogue-query-plan.tsv",
+    "alignment-receipt.json",
+    "alignment-reserve-receipt.json",
+    "source-verification.json"
+  ]
+}

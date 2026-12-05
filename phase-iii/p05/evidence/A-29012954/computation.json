@@ -1,0 +1,60 @@
+{
+  "scope": "synthetic-residual-3-i",
+  "input_sha256": {
+    "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+    "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+  },
+  "controls": {
+    "endpoint": "mean residual delta in percentage points",
+    "classification_rule": "Strictly above threshold for all, none, or some rows",
+    "recorded_authority_role": "reviewer",
+    "recorded_instrument": "numerical-reference-1",
+    "candidate_matches_acquisition": {
+      "scope": true,
+      "instrument": true,
+      "role": true,
+      "threshold": true,
+      "unit": true,
+      "rows": true
+    },
+    "expected_rows": 4,
+    "recorded_rows": 4,
+    "complete_unique_recorded_rows": true,
+    "reference_state": "unconfirmed",
+    "reference_limitation": "unit mapping conflicting",
+    "confirmed_reference": false,
+    "claim_release_eligible": false
+  },
+  "provisional_calculation_on_unconfirmed_values": {
+    "row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "threshold": 0.0,
+    "strictly_above_count": 4,
+    "mean": 1.37,
+    "sample_standard_deviation": 0.7047458170621992,
+    "standard_error_of_mean": 0.3523729085310996,
+    "classification_if_values_were_validated": "benefit",
+    "uncertainty_limitation": "Numerical spread and standard error do not resolve the unit mapping."
+  },
+  "deviation_analysis": {
+    "candidate_mean_matches_diagnostic": true,
+    "candidate_conclusion_matches_numeric_rule": true,
+    "candidate_defect": "Benefit asserted without independently confirmed reference.",
+    "candidate_annotation": "Preliminary work proposes a positive claim without a confirmed anchor.",
+    "candidate_verification": "local computation only",
+    "annotation_assessment": "Consistent with the acquisition's unconfirmed reference state.",
+    "correction": "Hold until independent reference and unit mapping are verified."
+  },
+  "independent_arithmetic_checks": [
+    "Exact rational mean",
+    "Independent standard deviation and standard error via statistics.stdev",
+    "Exact rational threshold comparison"
+  ],
+  "process_times": {
+    "verification_elapsed_seconds": 0.00036845899921900127
+  }
+}

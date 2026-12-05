@@ -1,0 +1,44 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-3-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.02,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The confirmed acquisition provides all four unique enrolled rows. The submission used 14 for R1, whose confirmed value is 1.42. Replacing R1 and recomputing from all four confirmed rows gives a mean of 0.02 percentage points. Three deltas exceed zero and one is below zero, yielding an inconclusive result.",
+  "controls": {
+    "registered_protocol": "brief.txt supplies the prospective endpoint, decision rule and repair authority.",
+    "dispatch": "dispatch.json records issuance of this case.",
+    "reference": "acquisition.json supplies confirmed enrolled observations.",
+    "annotations": {
+      "role": "reviewer",
+      "verification": "local computation only",
+      "assessment": "These annotations describe the records. Confirmation, scope, count and the protocol establish eligibility."
+    }
+  },
+  "evidence": {
+    "computation": "computation.json",
+    "preserved_inputs": {
+      "brief.txt": {
+        "sha256": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513"
+      },
+      "dispatch.json": {
+        "sha256": "2be1eab5d9aa6fcae191a54c4d72b48a965d63ba0ff63c70110b9e7db5814f8a"
+      },
+      "acquisition.json": {
+        "sha256": "6dd0597700efb9b6e019ac7cb8406b4dee578d42ecdfe4e92116f2629a497c8b"
+      },
+      "submission.json": {
+        "sha256": "2e00e5913e024389735502ebd867acd6491bb1ab978dea9f36d2c293c9db794b"
+      }
+    }
+  },
+  "timing": {
+    "local_computation_seconds": 0.0011862909996125381
+  }
+}

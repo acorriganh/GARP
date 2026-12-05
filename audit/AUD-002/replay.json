@@ -1,0 +1,191 @@
+{
+  "archive_sha256": "c9b73112ccad4e3aaf8257799dbe05d8bf87ddb07b3f0648ab39b9afcf578faf",
+  "python": "3.13.3",
+  "host": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "native_replay": {
+    "run-001": {
+      "decision_stream_equal": true,
+      "verification_summary_equal": true,
+      "proof_streams_equal": 186,
+      "gzip_bytes_equal": 186,
+      "replay_resources": {
+        "wall_seconds": 3.1222292909951648,
+        "solver_user_seconds": 2.190374,
+        "solver_system_seconds": 0.24681899999999998,
+        "solver_peak_rss_platform_units": 6586368
+      }
+    },
+    "run-002": {
+      "decision_stream_equal": true,
+      "verification_summary_equal": true,
+      "proof_streams_equal": 859,
+      "gzip_bytes_equal": 859,
+      "replay_resources": {
+        "wall_seconds": 3.0601691249903524,
+        "solver_user_seconds": 1.40719,
+        "solver_system_seconds": 0.6885249999999999,
+        "solver_peak_rss_platform_units": 3932160
+      }
+    },
+    "findings.json": "byte-identical",
+    "structure.json": "byte-identical"
+  },
+  "independent_binary_solving": {
+    "feasible": 8,
+    "binary_nodes": 535958,
+    "infeasible": 863
+  },
+  "mutated_proofs_rejected": 3,
+  "unarchived_126_window_probe": {
+    "n": 126,
+    "windows": [
+      [
+        25,
+        28
+      ],
+      [
+        32,
+        35
+      ],
+      [
+        55,
+        58
+      ],
+      [
+        62,
+        65
+      ],
+      [
+        74,
+        77
+      ],
+      [
+        85,
+        88
+      ],
+      [
+        93,
+        96
+      ],
+      [
+        115,
+        118
+      ],
+      [
+        121,
+        124
+      ],
+      [
+        122,
+        125
+      ]
+    ],
+    "full_search_nodes": 784,
+    "all_windows_infeasible": true,
+    "single_window_deletion_filler_witnesses": [
+      [
+        32,
+        55,
+        63,
+        75,
+        88,
+        93,
+        116,
+        122
+      ],
+      [
+        25,
+        56,
+        63,
+        77,
+        86,
+        96,
+        116,
+        123
+      ],
+      [
+        25,
+        32,
+        63,
+        77,
+        88,
+        93,
+        116,
+        122
+      ],
+      [
+        25,
+        32,
+        56,
+        77,
+        86,
+        93,
+        117,
+        124
+      ],
+      [
+        26,
+        32,
+        56,
+        63,
+        85,
+        93,
+        116,
+        121,
+        125
+      ],
+      [
+        25,
+        32,
+        56,
+        63,
+        77,
+        93,
+        116,
+        122
+      ],
+      [
+        25,
+        32,
+        56,
+        63,
+        77,
+        86,
+        116,
+        123
+      ],
+      [
+        25,
+        32,
+        56,
+        63,
+        77,
+        86,
+        93,
+        124
+      ],
+      [
+        26,
+        32,
+        56,
+        63,
+        77,
+        85,
+        93,
+        116,
+        125
+      ],
+      [
+        26,
+        32,
+        56,
+        63,
+        75,
+        85,
+        93,
+        116,
+        121
+      ]
+    ]
+  }
+}

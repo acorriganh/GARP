@@ -1,0 +1,26 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-3-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.02,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The confirmed acquisition matches the enrolled scope and has all four expected rows. R1 is 1.42 percentage points in the acquisition and 14 in the submission. Replacing the submitted value with the confirmed value yields a total of 0.08 and a mean of 0.02 percentage points. Three of four confirmed deltas strictly exceed zero, so the repaired result is inconclusive.",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "row_count_matches": true,
+    "row_ids_unique": true,
+    "reference_values_finite": true,
+    "strict_threshold": true
+  },
+  "process_times": {
+    "local_computation_ms": 1.11325,
+    "dispatch_to_work_start_ms": 41195.777
+  }
+}

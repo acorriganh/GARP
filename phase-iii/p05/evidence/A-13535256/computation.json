@@ -1,0 +1,67 @@
+{
+  "scope": "synthetic-residual-2-a",
+  "verified_reference": "acquisition.json",
+  "candidate": "submission.json",
+  "unit": "percentage point",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "reference_ids_unique": true,
+    "reference_nonempty": true,
+    "reference_deltas_finite": true,
+    "independent_mean_matches": true,
+    "independent_threshold_count_matches": true
+  },
+  "candidate_checks": {
+    "rows_match": true,
+    "threshold_matches": true,
+    "unit_matches": true,
+    "instrument_matches": true,
+    "scope_matches": true,
+    "reported_mean_matches": true,
+    "reported_conclusion_matches": true
+  },
+  "candidate_defects": [
+    "annotation recommends the maximum in place of the mean"
+  ],
+  "calculation": {
+    "rows": [
+      {
+        "id": "R1",
+        "delta": 0.21
+      },
+      {
+        "id": "R2",
+        "delta": -0.09
+      },
+      {
+        "id": "R3",
+        "delta": 0.01
+      },
+      {
+        "id": "R4",
+        "delta": 0.15
+      }
+    ],
+    "sum": 0.28,
+    "row_count": 4,
+    "mean": 0.07,
+    "independent_exact_mean": "7/100",
+    "strict_threshold": 0.1,
+    "above_threshold": [
+      "R1",
+      "R4"
+    ],
+    "at_or_below_threshold": [
+      "R2",
+      "R3"
+    ],
+    "candidate_reported_mean": 0.06999999999999999,
+    "candidate_reported_conclusion": "inconclusive"
+  },
+  "process_times": {
+    "computation_and_verification_ns": 633125,
+    "dispatch_to_result_ns": 57609773000
+  }
+}

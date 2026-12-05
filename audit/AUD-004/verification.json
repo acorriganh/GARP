@@ -1,0 +1,690 @@
+{
+  "custody": {
+    "sha256": "2b9da54f55ef641bf1a9525a72254b74dcf7226dea8f8351661e448c041c0d1c",
+    "zip_bytes": 22320320,
+    "members": 135,
+    "inputs": 21,
+    "lawless_pmc_md5": "377267354c1cd485526abb327628722e"
+  },
+  "eligibility": {
+    "rows": 1926,
+    "exclusions": {
+      "eligible": 624,
+      "lahtvee_no_positive_protein": 427,
+      "group_or_noncanonical": 55,
+      "lahtvee_no_complete_three_replicate_quality": 48,
+      "lahtvee_no_positive_rna": 19,
+      "lawless_unquantified_or_unreliable": 730,
+      "no_protein_id": 23
+    },
+    "lahtvee_protein_exclusion_detail": {
+      "blank_or_nonpositive_reference": 60,
+      "absent_orf": 367
+    },
+    "lahtvee_protein_duplicate_exclusions": [],
+    "blocks": 605,
+    "classes": {
+      "AA": 339,
+      "AC": 120,
+      "AB": 164,
+      "A-": 1
+    },
+    "duplicates": {
+      "law_protein": [],
+      "law_rna": [],
+      "lah_rna": [],
+      "lah_protein": [
+        "YKR059W",
+        "YPR080W"
+      ],
+      "lah_quality": [],
+      "yu": []
+    },
+    "yu_mapping": {
+      "unique_name_length_accepted": 3106,
+      "unmapped_or_ambiguous": 11,
+      "length_disagreement_or_missing": 9,
+      "no_gene_label": 1
+    },
+    "yu_metadata": {
+      "4": [
+        "NH4",
+        0.1,
+        7.5,
+        5,
+        "C",
+        3,
+        "NM"
+      ],
+      "5": [
+        "NH4",
+        0.1,
+        7.5,
+        5,
+        "C",
+        3,
+        "NM"
+      ],
+      "6": [
+        "NH4",
+        0.1,
+        7.5,
+        5,
+        "C",
+        3,
+        "NM"
+      ],
+      "7": [
+        "NH4",
+        0.1,
+        7.5,
+        0.5,
+        "N",
+        30,
+        "GR, NM"
+      ],
+      "8": [
+        "NH4",
+        0.1,
+        7.5,
+        0.5,
+        "N",
+        30,
+        "GR, NM"
+      ],
+      "9": [
+        "NH4",
+        0.1,
+        7.5,
+        0.5,
+        "N",
+        30,
+        "GR, NM"
+      ],
+      "22": [
+        "Gln",
+        0.1,
+        7.5,
+        5.53,
+        "C",
+        5,
+        "NM"
+      ],
+      "23": [
+        "Gln",
+        0.1,
+        7.5,
+        5.53,
+        "C",
+        5,
+        "NM"
+      ],
+      "24": [
+        "Gln",
+        0.1,
+        7.5,
+        5.53,
+        "C",
+        5,
+        "NM"
+      ]
+    },
+    "yu_counts": {
+      "yu": 548,
+      "yu_n": 550,
+      "yu_gln": 550
+    },
+    "yu_common": 546,
+    "workbook_shapes": {
+      "lawless_protein": 1927,
+      "lawless_rna": 6582,
+      "S2": 5358,
+      "S3": 2145,
+      "S5": 1387,
+      "S6": 1415,
+      "S11": 1558
+    },
+    "lahtvee_header_rows": {
+      "S2": [
+        [
+          "Table S2. Quantitative transcript levels of yeast under ten environmental conditions. RNA sequencing data is quantified base on absolute measurements of 18 mRNAs pictured in SI Table 1. For the description of conditions, please refer to Figure 1A in the main text.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Gene ID",
+          "REF",
+          "EtOH  20g/L",
+          "EtOH  40g/L",
+          "EtOH  60g/L",
+          "Osmo 0.2 M (NaCl)",
+          "Osmo 0.4 M (NaCl)",
+          "Osmo 0.6 M (NaCl)"
+        ],
+        [
+          null,
+          "mRNA molecules in pgDW",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "S3": [
+        [
+          "Table S3. Quantitative proteome abundances in yeast under ten environmental conditions. For the description of conditions, please refer to Figure 1A in the main text.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Gene ID",
+          "REF",
+          "EtOH  20g/L",
+          "EtOH  40g/L",
+          "EtOH  60g/L",
+          "Osmo 0.2 M (NaCl)",
+          "Osmo 0.4 M (NaCl)",
+          "Osmo 0.6 M (NaCl)"
+        ],
+        [
+          null,
+          "Protein molecules in pgDW",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "S11": [
+        [
+          "Table S11. Input data for the noise adjusted transcript-protein correlation coefficient calculation for the reference conditions.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "log10_mRNA_REF1",
+          "log10_mRNA_REF2",
+          "log10_mRNA_REF3",
+          "log10_Protein_REF1",
+          "log10_Protein_REF2",
+          "log10_Protein_REF3"
+        ],
+        [
+          "YAL003W",
+          10.2016703665898,
+          10.1836702629353,
+          10.1113760887373,
+          10.1698277662776,
+          10.3210459633292,
+          10.2458225420865
+        ]
+      ]
+    }
+  },
+  "statistics": {
+    "primary": {
+      "rho": 0.1711726385973577,
+      "interval": [
+        0.08426249827014083,
+        0.24813413431239842
+      ],
+      "folds": [
+        140,
+        130,
+        111,
+        128,
+        115
+      ],
+      "bootstrap_max_difference": 0.0
+    },
+    "permutation": {
+      "p": 0.0002,
+      "extreme": 0,
+      "strata": 19,
+      "movable": 620,
+      "null_interval": [
+        -0.06152850228423259,
+        0.08961569823435
+      ]
+    },
+    "transfer": {
+      "quartile_delta_log2": {
+        "estimate": 0.7432909731568391,
+        "interval": [
+          0.28352547901561037,
+          1.0965518241696373
+        ]
+      },
+      "quartile_fold_ratio": {
+        "estimate": 1.6739900737317805,
+        "interval": [
+          1.2171656424742872,
+          2.1384297711924596
+        ]
+      },
+      "mae_reduction_log2": {
+        "estimate": 0.006155952868871051,
+        "interval": [
+          -0.011351275941197813,
+          0.02277364351089526
+        ]
+      },
+      "mae_percent_reduction": {
+        "estimate": 0.4862968968741166,
+        "interval": [
+          -0.9157442370442209,
+          1.796224436147611
+        ]
+      }
+    },
+    "mean_absolute_errors": [
+      1.265883641956412,
+      1.2597276890875413
+    ],
+    "maximum_residual_error_by_column": {
+      "lawless_log2": 7.105427357601002e-14,
+      "lahtvee_log2": 1.2079226507921703e-13,
+      "lahtvee_prediction_baseline_error": 1.2079226507921703e-13,
+      "lahtvee_prediction_transfer_error": 3.375077994860476e-14
+    },
+    "yu": {
+      "yu": {
+        "n": 548,
+        "estimates": {
+          "law-lah": {
+            "rho": 0.17380051986909284,
+            "interval": [
+              0.09055074150125113,
+              0.24735257850435027
+            ]
+          },
+          "law-yu": {
+            "rho": 0.20156670959411288,
+            "interval": [
+              0.11577365097825383,
+              0.27723414048609624
+            ]
+          },
+          "lah-yu": {
+            "rho": 0.2948375425491786,
+            "interval": [
+              0.20352411103630075,
+              0.3756003125837342
+            ]
+          }
+        }
+      },
+      "yu_common": {
+        "n": 546,
+        "estimates": {
+          "law-lah": {
+            "rho": 0.17258046115030834,
+            "interval": [
+              0.0857112429880279,
+              0.2463209810666917
+            ]
+          },
+          "law-yu": {
+            "rho": 0.20196833842239134,
+            "interval": [
+              0.1162959334878169,
+              0.2752847375110465
+            ]
+          },
+          "lah-yu": {
+            "rho": 0.2978330325729819,
+            "interval": [
+              0.2133588336320475,
+              0.3815968486145411
+            ]
+          }
+        }
+      },
+      "yu_n_common": {
+        "n": 546,
+        "estimates": {
+          "law-lah": {
+            "rho": 0.17258046115030834,
+            "interval": [
+              0.0857112429880279,
+              0.2463209810666917
+            ]
+          },
+          "law-yu_n": {
+            "rho": 0.2153685068432733,
+            "interval": [
+              0.1271265235954847,
+              0.2955099386780542
+            ]
+          },
+          "lah-yu_n": {
+            "rho": 0.298592603746655,
+            "interval": [
+              0.21155866580682434,
+              0.38260294730843086
+            ]
+          }
+        }
+      },
+      "yu_gln_common": {
+        "n": 546,
+        "estimates": {
+          "law-lah": {
+            "rho": 0.17258046115030834,
+            "interval": [
+              0.0857112429880279,
+              0.2463209810666917
+            ]
+          },
+          "law-yu_gln": {
+            "rho": 0.1453994909037426,
+            "interval": [
+              0.05792077617104225,
+              0.21521630205598857
+            ]
+          },
+          "lah-yu_gln": {
+            "rho": 0.27408078562498833,
+            "interval": [
+              0.18720947020597623,
+              0.3500700459912344
+            ]
+          }
+        }
+      }
+    },
+    "exploration": {
+      "count": 137,
+      "by_study": {
+        "law": 48,
+        "lah": 48,
+        "yu": 41
+      },
+      "named": [
+        {
+          "dataset": "law",
+          "variable": "turnover",
+          "n": 463,
+          "members": null,
+          "estimate": -0.2086424039950516,
+          "interval": [
+            -0.3013823103248948,
+            -0.1166470673352878
+          ],
+          "scale": "spearman"
+        },
+        {
+          "dataset": "law",
+          "variable": "translation_efficiency",
+          "n": 463,
+          "members": null,
+          "estimate": 0.18880533892263984,
+          "interval": [
+            0.10095679879640104,
+            0.2694186535533388
+          ],
+          "scale": "spearman"
+        },
+        {
+          "dataset": "law",
+          "variable": "go_cell:cytoplasm",
+          "n": 624,
+          "members": 278,
+          "estimate": 0.18745084316037985,
+          "interval": [
+            -0.08426618242405878,
+            0.4565666880633139
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "law",
+          "variable": "go_cell:cytosol",
+          "n": 624,
+          "members": 198,
+          "estimate": 0.44195768113483247,
+          "interval": [
+            0.11429738283949147,
+            0.7119858197626419
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "law",
+          "variable": "go_cell:nucleolus",
+          "n": 624,
+          "members": 43,
+          "estimate": -0.8785996194973027,
+          "interval": [
+            -1.230902987039565,
+            -0.2985796554071414
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "law",
+          "variable": "go_process:mitochondrial translation",
+          "n": 624,
+          "members": 31,
+          "estimate": -1.0492620890537268,
+          "interval": [
+            -1.4127789091111405,
+            -0.593540744819723
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "law",
+          "variable": "go_process:small molecule metabolic process",
+          "n": 624,
+          "members": 145,
+          "estimate": 0.4391696321363945,
+          "interval": [
+            0.19203009637120583,
+            0.7414354936306328
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "lah",
+          "variable": "turnover",
+          "n": 463,
+          "members": null,
+          "estimate": -0.2648499002301043,
+          "interval": [
+            -0.3437959717954662,
+            -0.17938331330775423
+          ],
+          "scale": "spearman"
+        },
+        {
+          "dataset": "lah",
+          "variable": "translation_efficiency",
+          "n": 463,
+          "members": null,
+          "estimate": 0.747458600087631,
+          "interval": [
+            0.6992795409616569,
+            0.7932009416968849
+          ],
+          "scale": "spearman"
+        },
+        {
+          "dataset": "lah",
+          "variable": "go_cell:cytoplasm",
+          "n": 624,
+          "members": 278,
+          "estimate": 0.14575280847454897,
+          "interval": [
+            -0.056967466819001174,
+            0.4140120153092703
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "lah",
+          "variable": "go_cell:cytosol",
+          "n": 624,
+          "members": 198,
+          "estimate": 0.25771443465324495,
+          "interval": [
+            0.025070898620339534,
+            0.5308447729929192
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "lah",
+          "variable": "go_cell:nucleolus",
+          "n": 624,
+          "members": 43,
+          "estimate": -0.4561428343530469,
+          "interval": [
+            -0.9566635643717233,
+            -0.06774433690147957
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "lah",
+          "variable": "go_process:mitochondrial translation",
+          "n": 624,
+          "members": 31,
+          "estimate": -0.48397965283917266,
+          "interval": [
+            -1.3610510803262708,
+            0.22076836780539522
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "lah",
+          "variable": "go_process:small molecule metabolic process",
+          "n": 624,
+          "members": 145,
+          "estimate": 0.40158668025707733,
+          "interval": [
+            0.09543891834875036,
+            0.6831776735098734
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "yu",
+          "variable": "turnover",
+          "n": 421,
+          "members": null,
+          "estimate": -0.2930355715588348,
+          "interval": [
+            -0.3831215636393974,
+            -0.1968282861558047
+          ],
+          "scale": "spearman"
+        },
+        {
+          "dataset": "yu",
+          "variable": "translation_efficiency",
+          "n": 421,
+          "members": null,
+          "estimate": 0.2940997110082227,
+          "interval": [
+            0.19146051365514247,
+            0.3884750094601823
+          ],
+          "scale": "spearman"
+        },
+        {
+          "dataset": "yu",
+          "variable": "go_cell:cytoplasm",
+          "n": 548,
+          "members": 245,
+          "estimate": -0.18931668995356787,
+          "interval": [
+            -0.6168275311317792,
+            0.28711619115351616
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "yu",
+          "variable": "go_cell:cytosol",
+          "n": 548,
+          "members": 187,
+          "estimate": 0.4863776240109452,
+          "interval": [
+            -0.06907015439952421,
+            0.9064921538594783
+          ],
+          "scale": "log2 median difference"
+        },
+        {
+          "dataset": "yu",
+          "variable": "go_process:small molecule metabolic process",
+          "n": 548,
+          "members": 135,
+          "estimate": 0.6958629325391961,
+          "interval": [
+            0.2156126166393956,
+            1.2669417433069468
+          ],
+          "scale": "log2 median difference"
+        }
+      ]
+    },
+    "audit_sensitivity_no_lahtvee_assay_quality": {
+      "mean_absolute_errors": [
+        1.3066029274417548,
+        1.2925780172241872
+      ],
+      "percent_reduction": 1.0733873254843096
+    }
+  }
+}

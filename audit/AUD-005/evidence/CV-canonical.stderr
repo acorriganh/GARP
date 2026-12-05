@@ -1,0 +1,5 @@
+/opt/anaconda3/lib/python3.13/site-packages/openpyxl/worksheet/_read_only.py:85: UserWarning: Unknown extension is not supported and will be removed
+  for idx, row in parser.parse():
+real 11.28
+user 10.72
+sys 0.27

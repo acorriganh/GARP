@@ -1,0 +1,27 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-4-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.03,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "Recomputed from all four confirmed rows using numerical-reference-1 and the verified 0.05 pp threshold. Two of four deltas strictly exceed the threshold, so the verified conclusion is inconclusive. Corrected the candidate instrument and threshold.",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "enrolled_row_count_matches": true,
+    "unique_row_ids": true,
+    "units_match": true,
+    "finite_deltas_and_threshold": true,
+    "strict_threshold_boundary": true,
+    "independent_mean_check": true
+  },
+  "process_times": {
+    "read_compute_verify_seconds": 0.000509833000251092
+  }
+}

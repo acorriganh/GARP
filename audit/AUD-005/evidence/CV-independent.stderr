@@ -1,0 +1,5 @@
+/Users/aaroncorrigan-heyes/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+real 8.42
+user 8.30
+sys 0.08

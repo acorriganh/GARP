@@ -1,0 +1,21 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-5-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The independent acquisition is unconfirmed and records a contradictory independent acquisition. A confirmed independent reference for synthetic-residual-5-i covering all 4 rows is required to establish the endpoint.",
+  "controls": {
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "unique_row_ids": true,
+    "candidate_rows_match_acquisition": true,
+    "unit_and_threshold_match": true,
+    "instrument_matches": true,
+    "independent_reference_confirmed": false,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches_candidate_values": true
+  },
+  "process_seconds": 0.0002091249989462085
+}

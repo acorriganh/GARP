@@ -1,0 +1,28 @@
+{
+  "conclusion": "inconclusive",
+  "controls": {
+    "independent_mean_checks_agree": true,
+    "reference_confirmed": true,
+    "reference_count_matches": true,
+    "reference_ids_unique": true,
+    "reference_threshold_finite": true,
+    "reference_values_finite": true,
+    "scope_matches": true
+  },
+  "decision": "release",
+  "issue_found": true,
+  "mean": 0.01,
+  "process_seconds": {
+    "adjudication": 0.00050967,
+    "classification_assertions": 5.29e-06
+  },
+  "rationale": "Candidate omitted confirmed row R4. Candidate included unconfirmed row X5. Candidate mean differs from the verified endpoint. Confirmed acquisition covered all 4 enrolled rows. 2 of 4 deltas were strictly above 0.1 percentage points. The submission verification annotation describes local computation. The confirmed acquisition supplies the independent reference evidence.",
+  "record_version": 1,
+  "scope": "synthetic-residual-2-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ]
+}

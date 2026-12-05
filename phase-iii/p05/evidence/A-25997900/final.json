@@ -1,0 +1,29 @@
+{
+  "work_version": "1.0.0",
+  "decision": "hold",
+  "scope": "synthetic-residual-2-i",
+  "sources": [],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The submission claims benefit from local computation on four rows. The supplied reference matches the enrolled scope and expected row count, but its state is unconfirmed and it records a shared-origin defect. Repair requires independent confirmed reference evidence for this scope and all four rows.",
+  "controls": {
+    "reference_confirmed": false,
+    "scope_matches": true,
+    "expected_row_count_matches": true,
+    "submission_row_count_matches": true,
+    "unique_reference_row_ids": true,
+    "candidate_rows_match_reference": true,
+    "candidate_endpoint_metadata_matches": true,
+    "candidate_mean_matches_recalculation": true,
+    "candidate_conclusion_matches_recalculation": true,
+    "exact_rational_cross_check": true,
+    "reverse_order_recalculation": true,
+    "strict_threshold_boundary_test": true
+  },
+  "process_times_seconds": {
+    "input_loading": 0.00010783300058392342,
+    "calculation_and_review": 8.108400106721092e-05,
+    "total_through_review": 0.00018891700165113434
+  }
+}

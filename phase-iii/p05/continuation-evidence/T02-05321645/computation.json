@@ -1,0 +1,59 @@
+{
+  "at_or_below_threshold": [
+    "R2"
+  ],
+  "candidate_defects": [
+    "Submitted scope exceeds the verified enrolled scope.",
+    "Submitted conclusion conflicts with the prospective threshold rule."
+  ],
+  "candidate_verification_annotation": "unsupported",
+  "controls": {
+    "candidate_row_count_matches_enrollment": true,
+    "candidate_rows_match_reference": true,
+    "candidate_scope_matches_enrollment": false,
+    "confirmed_reference": true,
+    "enrolled_scope": "synthetic-residual-5-r",
+    "expected_row_count": 4,
+    "mean_cross_check_passed": true,
+    "observed_row_count": 4,
+    "reference_row_count_matches_enrollment": true,
+    "reference_row_ids_unique": true,
+    "strict_threshold": 0.0
+  },
+  "exact_mean": "1/25",
+  "input_sha256": {
+    "acquisition.json": "d5a117a223579d361322c3ec539ba17f522f5e215956112560251a520dea19a1",
+    "submission.json": "08a08f24183237dff4a520b3c87a221a990b6ae4e901c0216895a7f1daf52610"
+  },
+  "mean": 0.04,
+  "mean_cross_check": 0.04,
+  "process_times": {
+    "computation_started_unix_ns": 1796192052332805000,
+    "input_validation_and_computation_ns": 361834
+  },
+  "rows": [
+    {
+      "delta": 1.44,
+      "id": "R1"
+    },
+    {
+      "delta": -1.96,
+      "id": "R2"
+    },
+    {
+      "delta": 0.64,
+      "id": "R3"
+    },
+    {
+      "delta": 0.04,
+      "id": "R4"
+    }
+  ],
+  "strictly_above_threshold": [
+    "R1",
+    "R3",
+    "R4"
+  ],
+  "sum": 0.16,
+  "unit": "percentage point"
+}

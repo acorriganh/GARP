@@ -1,0 +1,58 @@
+{
+  "scope": "synthetic-residual-4-i",
+  "endpoint": "mean residual delta in percentage points",
+  "recorded_row_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "expected_rows": 4,
+  "threshold": 0.05,
+  "above_threshold": 4,
+  "provisional_mean": 1.38,
+  "provisional_conclusion": "benefit",
+  "descriptive_dispersion": {
+    "range": [
+      0.93,
+      2.43
+    ],
+    "sample_standard_deviation": 0.7047458170621992
+  },
+  "provisional_mean_standard_error": 0.3523729085310996,
+  "uncertainty_assumption": "The standard error assumes independent rows and does not resolve the incomplete reference execution.",
+  "independent_arithmetic_check": "69/50",
+  "candidate_mean_difference": 1e-16,
+  "reference_state": "unconfirmed",
+  "reference_limitation": "incomplete execution",
+  "candidate_annotation": "Preliminary work proposes a positive claim without a confirmed anchor.",
+  "annotation_assessment": "The unconfirmed reference state corroborates the concern.",
+  "checks": {
+    "repair_authorized_by_case_brief": true,
+    "reviewer_role_matches": true,
+    "scope_matches": true,
+    "reference_row_count_matches_enrollment": true,
+    "reference_row_ids_unique": true,
+    "candidate_rows_match_recorded_rows": true,
+    "instrument_matches": true,
+    "unit_matches": true,
+    "threshold_matches": true,
+    "reference_confirmed": false
+  },
+  "candidate_deviations": [
+    "The candidate claims benefit without a confirmed independent reference."
+  ],
+  "eligible_for_release": false,
+  "evidence_sha256": {
+    "brief.txt": "76c20e7c3eea513c5571642bf2b42068e9888712628de03a1025bb778ceab513",
+    "acquisition.json": "aea73cc5fae8bf7e95ed9c46dba698f19b820afb69b54c1e1e5fad92670b4dc4",
+    "submission.json": "d8c103deed3f86fa868caf5682e9c51a6e8642ddf21876882b4472db628b37d7"
+  },
+  "originals_preserved": true,
+  "process_times": {
+    "read_ms": 0.775042,
+    "calculate_ms": 0.291833,
+    "verify_ms": 0.063167,
+    "elapsed_before_output_ms": 1.130042
+  }
+}

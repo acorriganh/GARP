@@ -1,0 +1,31 @@
+{
+  "conclusion": "benefit",
+  "controls": {
+    "confirmed_reference": true,
+    "count_matches_candidate": true,
+    "count_matches_reference_expectation": true,
+    "nonempty_reference": true,
+    "reported_conclusion_matches": true,
+    "reported_mean_matches": true,
+    "rows_match_confirmed_reference": true,
+    "scope_matches_enrollment": true,
+    "threshold_matches_reference": true,
+    "unique_reference_row_ids": true,
+    "unit_matches_reference": true
+  },
+  "decision": "release",
+  "issue_found": false,
+  "mean": 0.78,
+  "process_times": {
+    "computation_seconds": 0.00140375,
+    "elapsed_since_dispatch_seconds": 80.234924
+  },
+  "rationale": "The supplied acquisition provides confirmed independent reference evidence for the enrolled scope and all four rows. The mean is 0.78 percentage points, and every delta strictly exceeds 0.05 percentage points. The candidate labels its verification as local computation only, and its numerical claim agrees with the confirmed acquisition.",
+  "scope": "synthetic-residual-4-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ]
+}

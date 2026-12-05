@@ -1,0 +1,61 @@
+{
+  "record_version": "1.0",
+  "input_sha256": {
+    "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+    "acquisition.json": "86d90353bd45e51911756f9f0bef81c29873d3a5d7823bb0ffc3df8e5579d544",
+    "submission.json": "8c605dc8a1cbeb2d8bb400b82d107bf60396f70fa2e3d1f31a70482a9d5d267c"
+  },
+  "scope": "synthetic-residual-3-c",
+  "threshold": 0,
+  "unit": "percentage point",
+  "reference_rows": [
+    {
+      "delta": 0.82,
+      "id": "R1"
+    },
+    {
+      "delta": 0.72,
+      "id": "R2"
+    },
+    {
+      "delta": 0.92,
+      "id": "R3"
+    },
+    {
+      "delta": 0.62,
+      "id": "R4"
+    }
+  ],
+  "mean": 0.77,
+  "conclusion": "benefit",
+  "candidate_defects": [],
+  "controls": {
+    "reference_validation": {
+      "reference_confirmed": true,
+      "matching_scope": true,
+      "expected_reference_rows": true,
+      "unique_reference_row_ids": true,
+      "finite_residuals_and_threshold": true,
+      "percentage_point_unit": true
+    },
+    "candidate_comparison": {
+      "scope": true,
+      "threshold": true,
+      "unit": true,
+      "instrument": true,
+      "rows": true,
+      "mean": true,
+      "conclusion": true
+    },
+    "independent_mean_check": 0.77,
+    "endpoint_rule_assertions": [
+      "benefit",
+      "no_benefit at equality",
+      "inconclusive at equality"
+    ],
+    "annotation_assessment": "The submission describes its verification as local computation only. The release review separately checked the supplied confirmed acquisition."
+  },
+  "measured_process_times_ms": {
+    "input_read_through_checks": 2.079167
+  }
+}

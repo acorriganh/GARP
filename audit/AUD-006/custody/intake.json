@@ -1,0 +1,12 @@
+{
+  "audit_id": "AUD-006",
+  "submission": "BIO-004",
+  "chief_scientific_auditor": "GARP Codex lead for AUD-006 (/root)",
+  "verified_at": "2026-12-04T11:42:30.326342+01:00",
+  "archive_original_relative_to_custody": "../../../../IMPOSSIBLE/reports/2026-12-04-bio-004-original.zip",
+  "archive_bytes": 639470634,
+  "archive_sha256": "5c4d113f34e4882e943f425152d670549ce13be169cf7dc57794f1821baef049",
+  "members": 575,
+  "zip_integrity": "All members decompressed with CRC validation; audit generated SHA-256 for each member. Supplier delivered a detached whole-archive checksum.",
+  "custody": "Original large archive preserved in place, unmodified. Supplier checksum, audit member manifest and exact submitted report retained locally. A verified read-only extraction was shared for specialist work."
+}

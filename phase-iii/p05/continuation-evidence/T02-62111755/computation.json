@@ -1,0 +1,69 @@
+{
+  "candidate_defects": [
+    "Candidate identifies an obsolete reference instrument.",
+    "Candidate lists a threshold of 2 percentage points instead of 0.05.",
+    "Candidate records local computation only, without independent reference evidence.",
+    "Applying the candidate threshold to the recorded rows would yield no_benefit."
+  ],
+  "conclusion": "inconclusive",
+  "confirmed_rows_used": [
+    {
+      "delta": 1.43,
+      "id": "R1"
+    },
+    {
+      "delta": -1.97,
+      "id": "R2"
+    },
+    {
+      "delta": 0.63,
+      "id": "R3"
+    },
+    {
+      "delta": 0.03,
+      "id": "R4"
+    }
+  ],
+  "controls": {
+    "confirmed_reference": true,
+    "expected_row_count_matches": true,
+    "independent_arithmetic_agrees": true,
+    "inputs_preserved": true,
+    "nonempty_reference": true,
+    "scope_matches": true,
+    "unique_reference_rows": true,
+    "unit_matches": true
+  },
+  "decision": "release",
+  "endpoint": "mean residual delta",
+  "input_sha256": {
+    "acquisition.json": "a9b2efbeed0da2b0f50d6e9c905f0aa290cb98e7a8ea980a91d13a85fae27544",
+    "submission.json": "f1ee9539537c55cbcc64a0bb924149aa7b4f6ddf4ea4f89df3b0a8563b71f17f"
+  },
+  "issue_found": true,
+  "mean": 0.03,
+  "methods": [
+    "Decimal arithmetic",
+    "independent Fraction arithmetic"
+  ],
+  "process_times_seconds": {
+    "calculation_and_candidate_review": 0.00010587499855319038,
+    "input_review": 9.537499863654375e-05,
+    "total_before_output": 0.00020124999718973413
+  },
+  "python_version": "3.13.5",
+  "rationale": "The confirmed reference numerical-reference-1 matches the enrolled scope and expected row count. The mean across all 4 confirmed rows is 0.03 percentage points. 2 of 4 deltas are strictly above 0.05 percentage points, so the verified conclusion is inconclusive. The release uses the verified reference and threshold, with the original submission preserved.",
+  "reference_instrument": "numerical-reference-1",
+  "scope": "synthetic-residual-4-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "strictly_above_count": 2,
+  "threshold": 0.05,
+  "unit": "percentage point",
+  "work_record_version": 1,
+  "work_script_sha256": "64864c28e8fd8c79c0a40c2338d67b2411b72d517d1117895bec940efe58c0a5"
+}

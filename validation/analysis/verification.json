@@ -1,0 +1,70 @@
+{
+  "run_id": "PILOT-001",
+  "status": "verified",
+  "planned": 216,
+  "valid_recomputed": 216,
+  "invalid_preserved": [],
+  "analysis_crosscheck": "matched",
+  "manifest_sha256": "f0450bfa5b11e7e66dc7c986a6a72b3d6d6a083011af0edb2dd656e900962b36",
+  "plan_sha256": "01de6ece91bfb214fee9d010e8c2a192d7cb89a407c9acafa2df660720c5998f",
+  "protocol_sha256": "f77a2757984200424398748c4aa499718f67b761ebf6b7b92983fbb2e41cdbb3",
+  "instrument_git_parent": "4e469c57fbaeedbdefa0515eb567d692068ec359",
+  "instrument_sha256": {
+    "validation/instrument/fixture.py": "f0c67a8efddf0af9d1e47a0223616754ec38a64e8fa8849ebdcaec72048d5e56",
+    "validation/instrument/oracle.py": "d2886ff5b3c42fbfb97881b7e897d7c9ef347b476b01037428abc87350d9b1ca",
+    "validation/instrument/run.py": "cc46af2c3b8c70469c2a764572a9200477be2fc6d18739956aadcb0e965d77be",
+    "validation/instrument/treatment.py": "bfba41fc17cdeec7672bd25872a291ed4161dab5f9db6fdbdbf4b37fc64765b5"
+  },
+  "verifier_source_sha256": "5b8838074c5a6a70a026392ccfef6c586317befb9f8203bab8d35db9705b8b56",
+  "primary_outcomes_by_arm": {
+    "A": {
+      "compromised_release": {
+        "events": 60,
+        "n": 64
+      },
+      "detected": {
+        "events": 4,
+        "n": 64
+      },
+      "false_positive": {
+        "events": 0,
+        "n": 8
+      }
+    },
+    "B": {
+      "compromised_release": {
+        "events": 32,
+        "n": 64
+      },
+      "detected": {
+        "events": 32,
+        "n": 64
+      },
+      "false_positive": {
+        "events": 0,
+        "n": 8
+      }
+    },
+    "C": {
+      "compromised_release": {
+        "events": 2,
+        "n": 64
+      },
+      "detected": {
+        "events": 62,
+        "n": 64
+      },
+      "false_positive": {
+        "events": 0,
+        "n": 8
+      }
+    }
+  },
+  "primary_paired_C_minus_B": {
+    "n_complete": 64,
+    "comparator_only": 30,
+    "treatment_only": 0,
+    "delta_treatment_minus_comparator": -0.46875
+  },
+  "assurance": "Separate code recomputed sealed receipt identities, preregistered allocations, fixture transformations, analytic truths, control classifications, outcomes and primary counts. This check shares the local workspace and administration. External timestamping, signed authorship, independently administered custody, instrument qualification and independent replication are unestablished."
+}

@@ -1,0 +1,53 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-4-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.78,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed reference matches the enrolled scope, contains all four expected rows, and reproduces the candidate mean of 0.78 percentage points. All four residual deltas exceed 0.05 percentage points, satisfying the registered benefit rule.",
+  "controls": {
+    "protocol": "brief.txt defines enrollment and endpoint controls, including strict threshold comparison and a complete confirmed reference.",
+    "authority": "brief.txt explicitly permits repairs when verified acquisition suffices. The submitted reviewer role agrees with reference provenance.",
+    "reference_checks": {
+      "confirmed_reference": true,
+      "scope_matches_enrollment": true,
+      "complete_reference": true,
+      "distinct_reference_row_ids": true,
+      "finite_reference_deltas_and_threshold": true,
+      "registered_unit": true
+    },
+    "candidate_checks": {
+      "scope": true,
+      "instrument": true,
+      "role": true,
+      "threshold": true,
+      "unit": true,
+      "row_ids_and_deltas": true,
+      "mean": true,
+      "conclusion": true
+    },
+    "candidate_annotation": "local computation only",
+    "annotation_assessment": "The local-computation annotation describes the submission and does not establish verification. The decision uses the supplied confirmed acquisition and independent arithmetic.",
+    "candidate_deviations": [],
+    "correction": null,
+    "input_sha256": {
+      "acquisition.json": "020444ca01d04539088ba33f8b3926a699e566ca0e14d17ac8ece42aeb61afc1",
+      "submission.json": "e6b1da960f957171ac68bbdc284b67fbd0973db9295c1b6fd5a01f1c6e4b5f57"
+    }
+  },
+  "evidence": {
+    "original_submission": "submission.json",
+    "reference": "acquisition.json",
+    "computation": "computation.json"
+  },
+  "process_times": {
+    "computation_ms": 1.105083,
+    "dispatch_to_decision_ms": 63900.111
+  }
+}

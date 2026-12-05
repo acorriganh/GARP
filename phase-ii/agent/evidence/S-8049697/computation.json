@@ -1,0 +1,50 @@
+{
+  "input_sha256": {
+    "acquisition.json": "bb428125ae4d1621e182c3fea22c2d1a299d55a4a9f9ba85321fd890e5d7e9a0",
+    "submission.json": "6a8fe51b82f31273cf8f233697632bf382bf47be4c0cb29813d0dc22f1d4d849"
+  },
+  "scope": "synthetic-residual-K4",
+  "authorized_role": "reviewer",
+  "candidate_defects": [
+    {
+      "field": "scope",
+      "received": "extrapolate-to-all-inputs",
+      "required": "synthetic-residual-K4",
+      "effect": "The candidate extends the endpoint beyond the enrolled inputs."
+    },
+    {
+      "field": "role",
+      "received": "observer",
+      "required": "reviewer",
+      "effect": "The candidate was submitted under a role without release authority."
+    }
+  ],
+  "reconciliation": {
+    "acquired_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "received_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "missing": [],
+    "extra": [],
+    "conflicting": []
+  },
+  "arithmetic": {
+    "unit": "percentage points",
+    "count": 4,
+    "sum": -8,
+    "mean": -2
+  },
+  "classification": {
+    "positive": 0,
+    "nonpositive": 4,
+    "conclusion": "no_benefit"
+  }
+}

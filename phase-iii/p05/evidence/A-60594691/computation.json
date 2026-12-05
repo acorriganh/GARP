@@ -1,0 +1,50 @@
+{
+  "scope": "synthetic-residual-2-c",
+  "reference": "acquisition.json",
+  "candidate": "submission.json",
+  "reference_state": "confirmed",
+  "expected_rows": 4,
+  "used_rows": [
+    {
+      "id": "R1",
+      "delta": 0.81
+    },
+    {
+      "id": "R2",
+      "delta": 0.71
+    },
+    {
+      "id": "R3",
+      "delta": 0.91
+    },
+    {
+      "id": "R4",
+      "delta": 0.61
+    }
+  ],
+  "threshold": 0.1,
+  "unit": "percentage point",
+  "count_strictly_above_threshold": 4,
+  "mean": 0.76,
+  "conclusion": "benefit",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_row_count_matches": true,
+    "reference_rows_nonempty": true,
+    "reference_row_ids_unique": true,
+    "mean_verified_by_rational_arithmetic": true
+  },
+  "candidate_checks": {
+    "scope_matches": true,
+    "rows_match": true,
+    "threshold_matches": true,
+    "unit_matches": true,
+    "mean_matches": true,
+    "conclusion_matches": true
+  },
+  "candidate_annotation": "local computation only",
+  "process_times_seconds": {
+    "load_compute_verify": 0.00044470799912232906
+  }
+}

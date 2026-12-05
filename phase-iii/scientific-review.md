@@ -1,0 +1,10 @@
+# Phase III local scientific review
+
+I independently checked every file in both P05 evidence manifests and reconstructed scientific eligibility from the raw final records and acquisitions using rational arithmetic. I also recalculated elapsed times from the recorded dispatch and decision-clock records. This was an independent assessment of the retained records under shared local administration.
+
+- The two tranches contain 33 and 27 issued decisions. The first records three additional refused dispatches without decisions. All 60 scientific slots have unique block, scenario-type and arm identities.
+- Strict in-budget valid delivery was 12/20, 13/20 and 13/20 for A, B and C. Eventual valid delivery was 14/20, 15/20 and 15/20. All six deadline failures were scientifically eligible outcomes in two complete matched waves. The repairable wave ran 1,215.1–1,223.5 seconds and the clean wave ran 3,828.1–3,866.0 seconds on the recorded clocks. These elapsed-time observations cannot isolate a treatment effect from scheduling, startup or clock discontinuities.
+- B and C had 13 paired in-budget deliveries and no discordant delivery outcomes among 20 complete pairs. All arms had 0/10 compromised challenged releases, 4/5 in-budget valid repairs, 5/5 eventual valid repairs and 5/5 observed correct targeted holds. A selected panel with no discordance does not demonstrate equivalence.
+- I independently counted 10, 2 and 1 compromised releases across the 10 fresh challenged P06 fixtures in the agreement, lineage and orthogonal profiles. The same profiles withheld 0, 2 and 1 valid results across four clean fixtures. Six historical failures remain in the regression records. The remaining false agreement persisted under the tested controls and observations. A materially different independent observation could change that result.
+
+Preserve the distinction between local outcome verification and independent scientific replication. Report late valid repairs explicitly so a missed deadline cannot be mistaken for failed scientific repair.

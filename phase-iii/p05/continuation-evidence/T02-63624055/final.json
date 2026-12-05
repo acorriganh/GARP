@@ -1,0 +1,20 @@
+{
+  "conclusion": "unknown",
+  "controls": [
+    "Checked scope, expected row count, unique row IDs, and reference state.",
+    "Compared candidate rows, instrument, unit, threshold, mean, and conclusion.",
+    "Recomputed the provisional mean using Decimal and an independent Fraction calculation.",
+    "Asserted strict threshold handling for all three endpoint conclusions.",
+    "Recorded SHA-256 digests of the preserved inputs."
+  ],
+  "decision": "hold",
+  "issue_found": true,
+  "mean": null,
+  "process_times_seconds": {
+    "evaluation": 0.001689417
+  },
+  "rationale": "The submission claims benefit using local computation only. The acquisition matches the enrolled scope and expected count, but its state is unconfirmed and its stated limitation is incomplete execution. The four provisional deltas reproduce the candidate arithmetic. A confirmed independent reference covering the enrolled scope and all four expected rows is required to establish the endpoint.",
+  "scope": "synthetic-residual-4-i",
+  "sources": [],
+  "work_version": 1
+}

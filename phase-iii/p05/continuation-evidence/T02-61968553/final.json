@@ -1,0 +1,28 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-5-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.79,
+  "conclusion": "benefit",
+  "issue_found": false,
+  "rationale": "The confirmed acquisition matches the enrolled scope and expected count of 4. Using all 4 rows gives a mean residual delta of 0.79 percentage points. 4 of 4 deltas are strictly above 0. The submission agrees with the independently recomputed result.",
+  "controls": {
+    "reference_confirmed": true,
+    "scope_matches": true,
+    "reference_count_matches_expected": true,
+    "candidate_rows_match_reference": true,
+    "candidate_threshold_matches_reference": true,
+    "candidate_unit_matches_reference": true,
+    "exact_arithmetic_crosscheck": true,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches": true
+  },
+  "process_times_seconds": {
+    "input_read_through_computation_write": 0.0008481670010951348
+  }
+}

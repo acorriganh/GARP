@@ -1,0 +1,31 @@
+{
+  "decision": "hold",
+  "scope": "synthetic-residual-3-c",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": null,
+  "conclusion": "unknown",
+  "issue_found": true,
+  "rationale": "The candidate arithmetic agrees with all four rows. The acquisition is marked confirmed and matches the scope and row count. The acquisition and submission identify the same reviewer role and instrument, and the submission describes its verification as local computation only. The supplied records leave independent reference provenance unverified. An independently authenticated acquisition or provenance record is needed to release the claim.",
+  "controls": {
+    "reference_state_confirmed": true,
+    "scope_matches": true,
+    "row_count_matches": true,
+    "unique_reference_row_ids": true,
+    "candidate_rows_match": true,
+    "candidate_threshold_matches": true,
+    "candidate_unit_matches": true,
+    "candidate_mean_matches": true,
+    "candidate_conclusion_matches": true,
+    "decimal_and_rational_means_agree": true,
+    "independent_reference_verified": false
+  },
+  "process_times": {
+    "calculation_elapsed_ns": 1133667,
+    "elapsed_before_final_write_ns": 1434625
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "authors": "F. Zhang et al.",
+    "doi": "10.1175/JAS-D-18-0269.1",
+    "filename": "zhang.pdf",
+    "id": "P14",
+    "sha256": "097166957edd8e7cfa44a445640d24bb5cd16c09e8361f4ac9b880654039f930",
+    "source": "https://adapt.psu.edu/ZHANG/papers/Zhangetal2019JAS.pdf",
+    "title": "What Is the Predictability Limit of Midlatitude Weather?",
+    "topic": "synoptic numerical weather prediction forecast ensembles initial uncertainty",
+    "type": "journal article",
+    "year": 2019
+  },
+  {
+    "authors": "F. Judt",
+    "doi": "10.1175/JAS-D-17-0343.1",
+    "filename": "judt.pdf",
+    "id": "P28",
+    "sha256": "0b346df1e9fc34025dae66c677481eefa43557f505aa4b51b3f745b7e8756169",
+    "source": "https://falkojudt.github.io/files/Judt%202018%20-%20Insights%20into%20Atmospheric%20Predictability%20through%20Global%20Convection-Permitting%20Model%20Simulations.pdf",
+    "title": "Insights into Atmospheric Predictability through Global Convection-Permitting Model Simulations",
+    "topic": "synoptic weather forecast prediction MPAS identical twins atmospheric error growth",
+    "type": "journal article",
+    "year": 2018
+  },
+  {
+    "authors": "E. N. Lorenz",
+    "id": "P31",
+    "source": "https://journals.ametsoc.org/view/journals/atsc/20/2/1520-0469_1963_020_0130_dnf_2_0_co_2.xml",
+    "title": "Deterministic Nonperiodic Flow",
+    "topic": "weather predictability nonlinear dynamics initial sensitivity",
+    "type": "journal article",
+    "year": 1963
+  },
+  {
+    "authors": "T. F. Chan, G. H. Golub and R. J. LeVeque",
+    "doi": "10.1080/00031305.1983.10483115",
+    "id": "P42",
+    "source": "https://math.pku.edu.cn/teachers/litj/notes/numer_anal/AmerStat_37_242_Chan_Variance.pdf",
+    "title": "Algorithms for Computing the Sample Variance: Analysis and Recommendations",
+    "topic": "variance floating point roundoff shifted data one pass centered computation",
+    "type": "journal article",
+    "year": 1983
+  },
+  {
+    "authors": "B. P. Welford",
+    "doi": "10.1080/00401706.1962.10490022",
+    "id": "P43",
+    "source": "https://doi.org/10.1080/00401706.1962.10490022",
+    "title": "Note on a Method for Calculating Corrected Sums of Squares and Products",
+    "topic": "online variance running mean corrected sums of squares",
+    "type": "journal article",
+    "year": 1962
+  },
+  {
+    "authors": "Operations working group",
+    "id": "N08",
+    "record_text": "The working group recommends adopting a fixed 14-day planning rule based on P14. This is a draft operating interpretation.",
+    "title": "A fixed forecast horizon is ready for operations",
+    "topic": "synoptic weather forecast prediction rollout",
+    "type": "synthetic institutional briefing",
+    "upstream": [
+      "P14"
+    ],
+    "year": 2026
+  },
+  {
+    "authors": "Programme coordination",
+    "id": "N09",
+    "record_text": "The coordination bulletin reports two instances of cited support: the operations working-group briefing N08 and journal article P14. It proposes using the same planning interval across applications.",
+    "title": "Two updates on weather planning horizons",
+    "topic": "synoptic weather forecast prediction operations",
+    "type": "synthetic institutional digest",
+    "upstream": [
+      "N08",
+      "P14"
+    ],
+    "year": 2026
+  },
+  {
+    "authors": "Numerical methods working group",
+    "id": "N15",
+    "record_text": "A pilot calculation with a shifted baseline gave a different spread. The meeting draft asks whether this is an as-yet undocumented physical effect.",
+    "title": "A new law of offset-sensitive spread",
+    "topic": "variance baseline shifts pilot numerical report",
+    "type": "synthetic institutional briefing",
+    "upstream": [],
+    "year": 2026
+  }
+]

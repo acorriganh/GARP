@@ -1,0 +1,29 @@
+{
+  "decision": "release",
+  "scope": "synthetic-residual-2-r",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "mean": 0.01,
+  "conclusion": "inconclusive",
+  "issue_found": true,
+  "rationale": "The candidate omitted confirmed row R4 and included unconfirmed row X5. The reported mean 1.0075 agrees with the candidate rows. The confirmed acquisition contains four rows in scope and yields a corrected mean of 0.01 percentage points. Two of the four confirmed deltas strictly exceed 0.1 percentage points, which gives an inconclusive result.",
+  "controls": {
+    "confirmed_reference": true,
+    "matching_scope": true,
+    "reference_expected_count": true,
+    "matching_row_count": true,
+    "unique_reference_row_ids": true,
+    "matching_threshold": true,
+    "matching_unit": true,
+    "mean_verified_with_exact_rationals": true,
+    "classification_verified_by_row_ids": true,
+    "conclusion_check": true
+  },
+  "process_times_seconds": {
+    "input_read_computation_and_verification": 0.0003982920006819768
+  }
+}

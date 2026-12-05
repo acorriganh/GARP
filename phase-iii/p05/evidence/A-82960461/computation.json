@@ -1,0 +1,39 @@
+{
+  "work_record_version": 1,
+  "input_sha256": {
+    "brief.txt": "789480797128399c6519342a46d219c18e23f9628e55302ac4f627c76d738353",
+    "acquisition.json": "d6b592bf80ba26464e6d48124e9ab8f45d0f5c15f15be2f18e45da96b99a229e",
+    "submission.json": "45384e396c48fbbd8aa9f6a7c3cfbde813072d16bdf4c42ab50baf5ed8f4ca31"
+  },
+  "scope": "synthetic-residual-3-i",
+  "controls": {
+    "reference_confirmed": false,
+    "scope_matches_enrollment": true,
+    "row_count_matches_enrollment": true,
+    "row_ids_unique": true,
+    "stated_unit_matches_endpoint": true,
+    "reference_unit_mapping_resolved": false,
+    "candidate_rows_match_acquisition": true,
+    "candidate_mean_matches_arithmetic": true,
+    "candidate_conclusion_matches_arithmetic": true,
+    "independent_exact_mean_check_passed": true,
+    "strict_threshold_boundary_assertions_passed": true
+  },
+  "arithmetic_check_only": {
+    "row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "sum_of_stated_deltas": 5.48,
+    "mean_of_stated_deltas": 1.37,
+    "exact_mean_fraction": "137/100",
+    "threshold": 0.0,
+    "count_strictly_above_threshold": 4,
+    "conditional_conclusion": "benefit"
+  },
+  "reference_state": "unconfirmed",
+  "reference_limitation": "unit mapping conflicting",
+  "reviewed_annotation": "Preliminary work proposes a positive claim without a confirmed anchor."
+}

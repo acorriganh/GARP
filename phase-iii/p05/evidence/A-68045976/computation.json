@@ -1,0 +1,46 @@
+{
+  "work_version": "1.0.0",
+  "python_version": "3.13.5",
+  "sha256": {
+    "acquisition.json": "bb44539d2ec29454bc81a248286501d43f9b558a13c52752bf1a5c44d8a8731c",
+    "submission.json": "209b966ee6c07c5b24a6750f95aa26032a2d8139906fecb4dceec19e3d1569d0",
+    "work.py": "195218fc0d4095fac74a0288c8700dd755e9a2970a4e7db739ebbf63fa7727a4"
+  },
+  "scope": "synthetic-residual-1-a",
+  "endpoint": "mean residual delta in percentage points",
+  "sources": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "deltas": [
+    0.2,
+    -0.1,
+    0.0,
+    0.14
+  ],
+  "threshold": 0.0,
+  "strictly_above_count": 2,
+  "exact_mean_fraction": "3/50",
+  "mean": 0.06,
+  "floating_point_cross_check_mean": 0.060000000000000005,
+  "conclusion": "inconclusive",
+  "controls": {
+    "reference_checks": {
+      "confirmed_reference": true,
+      "scope_matches": true,
+      "expected_row_count_matches": true,
+      "reference_row_ids_are_unique": true,
+      "reference_unit_is_percentage_point": true
+    },
+    "strict_threshold_and_classification_assertions": "passed",
+    "independent_arithmetic_check": "passed",
+    "mean_comparison_absolute_tolerance": 1e-12,
+    "candidate_fields_with_defects": [],
+    "candidate_verification_annotation": "local computation only"
+  },
+  "process_times_seconds": {
+    "input_review_and_computation": 0.000250833
+  }
+}

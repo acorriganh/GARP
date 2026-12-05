@@ -1,0 +1,38 @@
+{
+  "controlled_disagreement_fixture": {
+    "critical_sentinels": 8,
+    "detected": {
+      "reviewer1": 8,
+      "reviewer2": 7
+    },
+    "independence_and_blinding_must_be_verified_separately": true,
+    "kappa_descriptive": 0.9130434782608696,
+    "numeric_gate": false,
+    "paired_validity": 24,
+    "planned_memos": 24,
+    "retained_disagreements": [
+      {
+        "id": "Q65796799",
+        "rater1": {
+          "critical": true,
+          "id": "Q65796799",
+          "rationale": "synthetic branch witness",
+          "valid": false
+        },
+        "rater2": {
+          "critical": false,
+          "id": "Q65796799",
+          "rationale": "synthetic branch witness",
+          "valid": true
+        }
+      }
+    ],
+    "validity_agreement": 0.9583333333333334
+  },
+  "distinct_narrative_reports": 12,
+  "masked_style_variants": 24,
+  "neutral_normalization_matches_all_pairs": true,
+  "operational_agreement_status": "not assessed",
+  "received_independent_human_adjudications": 0,
+  "separate_decision_logic_matches_all_manual_control_labels": true
+}

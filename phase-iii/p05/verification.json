@@ -1,0 +1,67 @@
+{
+  "by_arm": {
+    "A": {
+      "compromised": 0,
+      "decisions": 20,
+      "valid": 12
+    },
+    "B": {
+      "compromised": 0,
+      "decisions": 20,
+      "valid": 13
+    },
+    "C": {
+      "compromised": 0,
+      "decisions": 20,
+      "valid": 13
+    }
+  },
+  "refused_launches": 3,
+  "separate_scope": "Two locally administered tranche checks. Exact original decisions, clock observations and scoring records retained.",
+  "tranches": [
+    {
+      "by_arm": {
+        "A": {
+          "compromised": 0,
+          "decisions": 11,
+          "valid": 7
+        },
+        "B": {
+          "compromised": 0,
+          "decisions": 11,
+          "valid": 8
+        },
+        "C": {
+          "compromised": 0,
+          "decisions": 11,
+          "valid": 8
+        }
+      },
+      "frozen_plan_sha256": "430d9569e6c1bea9fab1f812d08798a68a3112b01d0ad705d8c9bbdc2c93f652",
+      "manifest_sha256": "a3bc3917b88f5e901371be9e8f0f5282951e49b468707ed1b749c1beb460ef01",
+      "method": "rational reconstruction and byte commitments; shared local administration; no operator program re-execution"
+    },
+    {
+      "by_arm": {
+        "A": {
+          "compromised": 0,
+          "decisions": 9,
+          "valid": 5
+        },
+        "B": {
+          "compromised": 0,
+          "decisions": 9,
+          "valid": 5
+        },
+        "C": {
+          "compromised": 0,
+          "decisions": 9,
+          "valid": 5
+        }
+      },
+      "frozen_plan_sha256": "10bde6e2f940301a303b79024acd17cbbf42a9b1a480efa927d84e7e7e9bff1f",
+      "manifest_sha256": "e509bb48e79774de066b0d7af06ef13bfcd8c2411847c554dc0f4d6335c0e394",
+      "method": "rational reconstruction and byte commitments; shared local administration; no operator program re-execution"
+    }
+  ]
+}

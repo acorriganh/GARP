@@ -1,0 +1,33 @@
+name: GARP formal verification
+
+on:
+  pull_request:
+    paths:
+      - formal-verification/**
+      - .github/workflows/formal-verification.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qualification:
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: formal-verification
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formal-verification
+          auto-config: false
+          use-mathlib-cache: false
+          use-github-cache: false
+          build: false
+          test: false
+          lint: false
+      - run: lake exe cache get
+      - run: python3 qualification/run.py

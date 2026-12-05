@@ -1,0 +1,101 @@
+{
+  "data": {
+    "checks": {
+      "arithmetic": true,
+      "nested": true,
+      "replay": true
+    },
+    "exit_code": 16,
+    "nested_child_value": 12,
+    "nested_parent_steps": 286,
+    "operand": 9,
+    "registers": [
+      0,
+      0,
+      528384,
+      7,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      93,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "state_sha256": "d20b3e0b5c90a5ba521352dcbaf46494f146d0824a2ce8c0f825f39fa282170f",
+    "trace": [
+      {
+        "context": "garp-p04",
+        "image_sha256": "7bcbc2d0bf8fc3964e9aa04260d649fbce118731e53ee6114800dbaffc27f602",
+        "max_attempts": 10,
+        "max_trace_bytes": 8192,
+        "schema": "arch-001-b/1",
+        "type": "header"
+      },
+      {
+        "exit_code": null,
+        "index": 0,
+        "instruction": 4293939,
+        "memory": null,
+        "next_pc": 65540,
+        "outcome": "retired",
+        "pc": 65536,
+        "register": [
+          10,
+          0,
+          16
+        ],
+        "trap": null,
+        "type": "step"
+      },
+      {
+        "exit_code": 16,
+        "index": 1,
+        "instruction": 115,
+        "memory": null,
+        "next_pc": 65544,
+        "outcome": "exit",
+        "pc": 65540,
+        "register": null,
+        "trap": null,
+        "type": "step"
+      },
+      {
+        "attempts": 2,
+        "exit_code": 16,
+        "reason": "exit",
+        "retired": 2,
+        "state_sha256": "d20b3e0b5c90a5ba521352dcbaf46494f146d0824a2ce8c0f825f39fa282170f",
+        "trap": null,
+        "type": "footer"
+      }
+    ]
+  },
+  "exit_code": 0,
+  "parameter": 9,
+  "stderr": "",
+  "stdout": "{\"checks\": {\"arithmetic\": true, \"nested\": true, \"replay\": true}, \"exit_code\": 16, \"nested_child_value\": 12, \"nested_parent_steps\": 286, \"operand\": 9, \"registers\": [0, 0, 528384, 7, 9, 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 93, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], \"state_sha256\": \"d20b3e0b5c90a5ba521352dcbaf46494f146d0824a2ce8c0f825f39fa282170f\", \"trace\": [{\"context\": \"garp-p04\", \"image_sha256\": \"7bcbc2d0bf8fc3964e9aa04260d649fbce118731e53ee6114800dbaffc27f602\", \"max_attempts\": 10, \"max_trace_bytes\": 8192, \"schema\": \"arch-001-b/1\", \"type\": \"header\"}, {\"exit_code\": null, \"index\": 0, \"instruction\": 4293939, \"memory\": null, \"next_pc\": 65540, \"outcome\": \"retired\", \"pc\": 65536, \"register\": [10, 0, 16], \"trap\": null, \"type\": \"step\"}, {\"exit_code\": 16, \"index\": 1, \"instruction\": 115, \"memory\": null, \"next_pc\": 65544, \"outcome\": \"exit\", \"pc\": 65540, \"register\": null, \"trap\": null, \"type\": \"step\"}, {\"attempts\": 2, \"exit_code\": 16, \"reason\": \"exit\", \"retired\": 2, \"state_sha256\": \"d20b3e0b5c90a5ba521352dcbaf46494f146d0824a2ce8c0f825f39fa282170f\", \"trap\": null, \"type\": \"footer\"}]}\n",
+  "wall_ns": 44535041,
+  "workload": "RECURSION"
+}
